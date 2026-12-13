@@ -73,10 +73,12 @@ const GUITAR_CHORDS = {
   'G/B': { frets: [-1, 2, 0, 0, 3, 3], baseFret: 1, fingers: ['x', '1', '0', '0', '3', '4'] },
 
   // Flats & Sharps common
-  'F#': { frets: [2, 4, 4, 3, 2, 2], baseFret: 1, barres: [2], fingers: ['1', '3', '4', '2', '1', '1'] },
-  'F#m': { frets: [2, 4, 4, 2, 2, 2], baseFret: 1, barres: [2], fingers: ['1', '3', '4', '1', '1', '1'] },
-  'F#7': { frets: [2, 4, 2, 3, 2, 2], baseFret: 1, barres: [2], fingers: ['1', '3', '1', '2', '1', '1'] },
   'Gb': { frets: [2, 4, 4, 3, 2, 2], baseFret: 1, barres: [2], fingers: ['1', '3', '4', '2', '1', '1'] },
+  'Gbm': { frets: [2, 4, 4, 2, 2, 2], baseFret: 1, barres: [2], fingers: ['1', '3', '4', '1', '1', '1'] },
+  'Gadd9': { frets: [3, 0, 0, 2, 0, 3], baseFret: 1, fingers: ['2', '0', '0', '1', '0', '3'] },
+  'A7sus4': { frets: [-1, 0, 2, 0, 3, 0], baseFret: 1, fingers: ['x', '0', '1', '0', '3', '0'] },
+  'Daddb6': { frets: [-1, -1, 0, 3, 3, 2], baseFret: 1, fingers: ['x', 'x', '0', '2', '3', '1'] },
+  'D6sus2': { frets: [-1, -1, 0, 4, 0, 0], baseFret: 1, fingers: ['x', 'x', '0', '3', '0', '0'] },
   'G#': { frets: [4, 6, 6, 5, 4, 4], baseFret: 1, barres: [4], fingers: ['1', '3', '4', '2', '1', '1'] },
   'G#m': { frets: [4, 6, 6, 4, 4, 4], baseFret: 1, barres: [4], fingers: ['1', '3', '4', '1', '1', '1'] },
   'Ab': { frets: [4, 6, 6, 5, 4, 4], baseFret: 1, barres: [4], fingers: ['1', '3', '4', '2', '1', '1'] },

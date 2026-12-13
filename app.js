@@ -10,7 +10,7 @@ const DEFAULT_SONGS = [
     artist: 'Eagles',
     key: 'Bm',
     capo: '7th fret',
-    speed: 28,
+    speed: 3,
     youtube: 'https://www.youtube.com/watch?v=09839DpTctU',
     favorite: true,
     tags: ['Rock', 'Acoustic', 'Favorites'],
@@ -59,7 +59,7 @@ Any time of year (any time of year) you can find it here`
     artist: 'Ben E. King',
     key: 'A',
     capo: '2nd fret',
-    speed: 32,
+    speed: 3,
     youtube: 'https://www.youtube.com/watch?v=hwZNL7QVJjE',
     favorite: true,
     tags: ['Acoustic', 'Easy', 'Favorites'],
@@ -98,7 +98,7 @@ Just as long as you stand, stand by me`
     artist: 'Leonard Cohen / Jeff Buckley',
     key: 'C',
     capo: '5th fret',
-    speed: 25,
+    speed: 3,
     youtube: 'https://www.youtube.com/watch?v=y8AWFf7EAc4',
     favorite: true,
     tags: ['Acoustic', 'Favorites'],
@@ -129,7 +129,7 @@ Hallelujah, Hallelujah, Hallelujah, Hallelu-u-u-u-jah`
     artist: 'Oasis',
     key: 'Em',
     capo: '2nd fret',
-    speed: 35,
+    speed: 4,
     youtube: 'https://www.youtube.com/watch?v=6hzrDeceEKc',
     favorite: false,
     tags: ['Rock', 'Acoustic'],
@@ -504,7 +504,8 @@ class AuraTabsApp {
       const reader = new FileReader();
       reader.onload = (event) => {
         try {
-          const songs = JSON.parse(event.target.result);
+          const rawText = (event.target.result || '').replace(/^\uFEFF/, '').trim();
+          const songs = JSON.parse(rawText);
           this.importSongsBatch(songs);
         } catch (err) {
           alert('Could not parse JSON file. Please check format.');
@@ -747,27 +748,28 @@ class AuraTabsApp {
     const tokens = line.trim().split(/\s+/);
     if (tokens.length === 0) return false;
 
-    // Pattern for standard guitar chord notation
-    const chordRegex = /^[A-G][#b]?(m|maj|min|dim|aug|sus|add|M)?[0-9]?((\/|-)[A-G][#b]?)?$/;
+    // Pattern for standard guitar chord notation (including Gadd9, Daddb6, D6sus2, Cmaj7, F#m7b5, etc.)
+    const chordRegex = /^[A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M|[0-9]|[#b])*(?:[\/-][A-G][#b]?)?$/;
     let chordCount = 0;
 
     for (const token of tokens) {
-      if (chordRegex.test(token)) {
+      const cleanToken = token.replace(/^[|(]+|[|)]+$/g, '');
+      if (cleanToken && chordRegex.test(cleanToken)) {
         chordCount++;
       }
     }
 
-    // If at least 50% of words are chords or contains 1+ valid chords
+    // If at least 50% of words are chords or contains 2+ valid chords
     return (chordCount >= 1 && (chordCount / tokens.length) >= 0.5) || chordCount >= 2;
   }
 
   formatChordLine(line) {
-    // Regex that accurately matches sharps (#) and flats (b) without splitting at word boundary \b
-    const chordRegex = /\b([A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M)?[0-9]?(?:[\/-][A-G][#b]?)?)(?!\w|[#b])/g;
+    // Regex that accurately matches sharps (#), flats (b), and extended modifiers (Gadd9, Daddb6, D6sus2, slash chords)
+    const chordRegex = /(^|[\s|(])([A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M|[0-9]|[#b])*(?:[\/-][A-G][#b]?)?)(?=$|[\s|)])/g;
     
-    return line.replace(chordRegex, (match) => {
-      const transposed = window.AuraChords.transposeChord(match, this.transposeSemitones);
-      return `<span class="chord-badge" data-chord="${transposed}">${transposed}</span>`;
+    return line.replace(chordRegex, (full, prefix, chord) => {
+      const transposed = window.AuraChords.transposeChord(chord, this.transposeSemitones);
+      return `${prefix}<span class="chord-badge" data-chord="${transposed}">${transposed}</span>`;
     });
   }
 
@@ -997,6 +999,9 @@ class AuraTabsApp {
       return;
     }
 
+    const rawSpeed = Number(this.editSpeed.value);
+    const parsedSpeed = (!isNaN(rawSpeed) && rawSpeed >= 0 && rawSpeed <= 10) ? Math.round(rawSpeed) : 3;
+
     if (this.editingSongId) {
       // Update existing
       const song = this.songs.find(s => s.id === this.editingSongId);
@@ -1005,7 +1010,7 @@ class AuraTabsApp {
         song.artist = artist;
         song.key = this.editKey.value.trim();
         song.capo = this.editCapo.value.trim();
-        song.speed = parseInt(this.editSpeed.value, 10) || 30;
+        song.speed = parsedSpeed;
         song.youtube = this.editYoutube.value.trim();
         song.content = content;
         if (this.currentSong && this.currentSong.id === song.id) {
@@ -1020,7 +1025,7 @@ class AuraTabsApp {
         artist,
         key: this.editKey.value.trim(),
         capo: this.editCapo.value.trim(),
-        speed: parseInt(this.editSpeed.value, 10) || 30,
+        speed: parsedSpeed,
         youtube: this.editYoutube.value.trim(),
         content,
         favorite: true,
@@ -1066,7 +1071,7 @@ class AuraTabsApp {
             artist: item.artist || 'Ultimate Guitar',
             key: item.key || '',
             capo: item.capo || '',
-            speed: item.speed || 30,
+            speed: (item.speed !== undefined && item.speed <= 10) ? item.speed : 3,
             youtube: item.youtube || '',
             content: item.content || `[Verse 1]\n${item.title}\nVisit: ${item.url || ''}`,
             favorite: true,

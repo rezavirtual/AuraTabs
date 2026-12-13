@@ -1,0 +1,6 @@
+# Local utility scripts
+*.ps1
+
+# OS files
+.DS_Store
+Thumbs.db

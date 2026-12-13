@@ -453,7 +453,7 @@
         "id":  "ug_531303",
         "title":  "Here Without You",
         "artist":  "3 Doors Down",
-        "key":  null,
+        "key":  "Bbm",
         "capo":  null,
         "speed":  3,
         "youtube":  "https://www.youtube.com/watch?v=kPBzTxZQG5Q",
@@ -462,7 +462,7 @@
                      "Ultimate Guitar",
                      "Favorites"
                  ],
-        "content":  "[Verse 1]\nHere Without You - 3 Doors Down\n\n[Chorus]\nAdd chords for Here Without You"
+        "content":  "[Intro]\nBbm   Ab   Bbm   Gb   Ab\n\n[Verse 1]\nBbm\nA hundred days have made me older\nAb                      Bbm           Gb    Ab\nSince the last time that I saw your pretty face\nBbm\nA thousand lies have made me colder\nAb                  Bbm            Gb    Ab\nAnd I don\u0027t think I can look at this the same\n      Bbm                  Ab\nBut all the miles that separate\nGb                         Ab\nDisappear now when I\u0027m dreaming of your face\n\n[Chorus]\nDb                  Ab\nI\u0027m here without you baby\n               Bbm\nBut you\u0027re still on my lonely mind\n       Gb              Ab              Db    Ab\nI think about you baby and I dream about you all the time\nDb                  Ab\nI\u0027m here without you baby\n               Bbm\nBut you\u0027re still with me in my dreams\n    Gb         Ab             Bbm   Ab   Bbm   Gb   Ab\nAnd tonight it\u0027s only you and me\n\n[Verse 2]\nBbm\nThe miles just keep rollin\u0027\nAb                       Bbm            Gb    Ab\nAs the people leave their way to say hello\nBbm\nI\u0027ve heard this life is overrated\nAb                     Bbm             Gb    Ab\nBut I hope that it gets better as we go\n\n[Chorus]\nDb                  Ab\nI\u0027m here without you baby\n               Bbm\nBut you\u0027re still on my lonely mind\n       Gb              Ab              Db    Ab\nI think about you baby and I dream about you all the time\nDb                  Ab\nI\u0027m here without you baby\n               Bbm\nBut you\u0027re still with me in my dreams\n    Gb         Ab             Bbm\nAnd tonight it\u0027s only you and me\n\n[Bridge]\nBbm                 Db\nEverything I know, and anywhere I go\n   Ab                        Gb\nIt gets hard but it won\u0027t take away my love\nBbm                        Db\nAnd when the last one falls, when it\u0027s all said and done\n   Ab                        Gb               Ab\nIt gets hard but it won\u0027t take away my love, whoa\n\n[Outro]\nDb   Ab   Bbm   Gb   Ab   Bbm"
     },
     {
         "id":  "ug_344865",
@@ -513,7 +513,7 @@
         "id":  "ug_897474",
         "title":  "Seven Nation Army",
         "artist":  "The White Stripes",
-        "key":  null,
+        "key":  "Em",
         "capo":  null,
         "speed":  3,
         "youtube":  "https://www.youtube.com/watch?v=0J2QdDbelmY",
@@ -522,7 +522,7 @@
                      "Ultimate Guitar",
                      "Favorites"
                  ],
-        "content":  "[Verse 1]\nSeven Nation Army - The White Stripes\n\n[Chorus]\nAdd chords for Seven Nation Army"
+        "content":  "[Intro]\n| Em   | G  Em | D  C | B7   | (x4)\n\ne|---------------------------------|---------------------------------|\nB|---------------------------------|---------------------------------|\nG|---------------------------------|---------------------------------|\nD|---------------------------------|---------------------------------|\nA|-7---7---10--7---5---3---2-------|-7---7---10--7---5---3-5-3-2-----|\nE|---------------------------------|---------------------------------|\n\n[Verse 1]\nEm              G       Em      D     C    B7\nI\u0027m gonna fight \u0027em off\nEm            G          Em        D     C    B7\nA seven nation army couldn\u0027t hold me back\nEm              G       Em      D     C    B7\nThey\u0027re gonna rip it off\nEm             G         Em      D     C    B7\nTaking their time right behind my back\nEm                     G        Em          D     C    B7\nAnd I\u0027m talking to myself at night because I can\u0027t forget\nEm                     G        Em          D     C    B7\nBack and forth through my mind behind a cigarette\n\n[Pre-Chorus]\nG                        A\nAnd the message coming from my eyes\n          Em    G  Em  D  C  B7\nSays leave it alone\n\n[Chorus]\n| Em   | G  Em | D  C | B7   | (x4)\n| G    | A     |\n\n[Verse 2]\nEm               G        Em       D     C    B7\nDon\u0027t want to hear about it\nEm             G          Em          D     C    B7\nEvery single one\u0027s got a story to tell\nEm              G        Em       D     C    B7\nEveryone knows about it\nEm                  G        Em      D     C    B7\nFrom the Queen of England to the hounds of hell\nEm                G       Em        D     C    B7\nAnd if I catch it coming back my way I\u0027m gonna serve it to you\nEm                   G         Em            D     C    B7\nAnd that ain\u0027t what you want to hear, but that\u0027s what I\u0027ll do\n\n[Pre-Chorus]\nG                        A\nAnd the feeling coming from my bones\n          Em    G  Em  D  C  B7\nSays find a home\n\n[Outro]\n| Em   | G  Em | D  C | B7   | (x4)\n| Em   |"
     },
     {
         "id":  "ug_639930",

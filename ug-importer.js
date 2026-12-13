@@ -24,7 +24,7 @@ const UG_BOOKMARKLET_CODE = `
             url: t.tab_url || t.url || '',
             content: t.content || '',
             favorite: true,
-            speed: 30,
+            speed: 3,
             tags: ['Ultimate Guitar', 'Favorites']
           });
         });
@@ -46,7 +46,7 @@ const UG_BOOKMARKLET_CODE = `
           artist: parts.length > 1 ? parts[0].trim() : 'Various',
           url: href,
           favorite: true,
-          speed: 30,
+          speed: 3,
           tags: ['Ultimate Guitar', 'Favorites']
         });
       }
@@ -92,7 +92,7 @@ function parseUGTextContent(raw) {
         capo: json.capo ? `${json.capo} fret` : '',
         content: json.content || (json.tab_view && json.tab_view.wiki_tab ? json.tab_view.wiki_tab.content : raw),
         favorite: true,
-        speed: 30
+        speed: 3
       }];
     }
   } catch (e) {
@@ -128,7 +128,7 @@ function parseUGTextContent(raw) {
     capo,
     content: cleaned,
     favorite: true,
-    speed: 30,
+    speed: 3,
     tags: ['Imported']
   }];
 }
