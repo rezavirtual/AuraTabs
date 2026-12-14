@@ -1,0 +1,169 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures
+// for AuraTabs (personal guitar chords & tabs PWA with per-user sync):
+//
+// Collection: /users/{uid}/songs/{songId}
+// Document ID: {songId} (must match the document's `id` field)
+// Access: Owner-only (request.auth.uid == uid)
+// Fields:
+//   - id: string (required, immutable, 1..128 chars, must equal songId)
+//   - title: string (required, 1..300 chars)
+//   - artist: string (required, 0..300 chars)
+//   - content: string (required, 0..100000 chars)
+//   - favorite: bool (required)
+//   - speed: int | float (required, 0..10)
+//   - key: string | null (optional, 0..40 chars)
+//   - capo: string | null (optional, 0..60 chars)
+//   - youtube: string | null (optional, 0..500 chars)
+//   - url: string | null (optional, 0..500 chars)
+//   - tags: list | null (optional, size <= 20)
+//   - updatedAt: int | float | null (optional, >= 0 epoch ms)
+//
+// Collection: /users/{uid}/meta/{docId}
+// Document ID: 'sync' only
+// Access: Owner-only (request.auth.uid == uid)
+// Fields:
+//   - seeded: bool | null (optional)
+//   - lastSyncedAt: int | float | null (optional, >= 0 epoch ms)
+//   - songCount: int | float | null (optional, 0..10000)
+//   - version: string | null (optional, 0..80 chars)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function isNumber(val) {
+      return val is int || val is float;
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+             data[field] == null ||
+             isValidString(data[field], minLen, maxLen);
+    }
+
+    function isValidNumberRange(val, minVal, maxVal) {
+      return isNumber(val) && val >= minVal && val <= maxVal;
+    }
+
+    function isValidOptionalNumberRange(data, field, minVal, maxVal) {
+      return !(field in data) ||
+             data[field] == null ||
+             isValidNumberRange(data[field], minVal, maxVal);
+    }
+
+    function isValidOptionalNonNegativeNumber(data, field) {
+      return !(field in data) ||
+             data[field] == null ||
+             (isNumber(data[field]) && data[field] >= 0);
+    }
+
+    function isValidOptionalBool(data, field) {
+      return !(field in data) ||
+             data[field] == null ||
+             data[field] is bool;
+    }
+
+    function isValidOptionalList(data, field, maxSize) {
+      return !(field in data) ||
+             data[field] == null ||
+             (data[field] is list && data[field].size() <= maxSize);
+    }
+
+    // ===============================================================
+    // Domain Validators (used in BOTH create and update)
+    // ===============================================================
+
+    function isValidSong(data, songId) {
+      return hasOnlyAllowedFields(data, [
+               'id', 'title', 'artist', 'key', 'capo', 'speed',
+               'youtube', 'favorite', 'tags', 'content', 'url', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, [
+               'id', 'title', 'artist', 'content', 'favorite', 'speed'
+             ]) &&
+             isValidString(data.id, 1, 128) &&
+             data.id == songId &&
+             isValidString(data.title, 1, 300) &&
+             isValidString(data.artist, 0, 300) &&
+             isValidString(data.content, 0, 100000) &&
+             data.favorite is bool &&
+             isValidNumberRange(data.speed, 0, 10) &&
+             isValidOptionalString(data, 'key', 0, 40) &&
+             isValidOptionalString(data, 'capo', 0, 60) &&
+             isValidOptionalString(data, 'youtube', 0, 500) &&
+             isValidOptionalString(data, 'url', 0, 500) &&
+             isValidOptionalList(data, 'tags', 20) &&
+             isValidOptionalNonNegativeNumber(data, 'updatedAt');
+    }
+
+    function isValidSyncMeta(data) {
+      return hasOnlyAllowedFields(data, [
+               'seeded', 'lastSyncedAt', 'songCount', 'version'
+             ]) &&
+             isValidOptionalBool(data, 'seeded') &&
+             isValidOptionalNonNegativeNumber(data, 'lastSyncedAt') &&
+             isValidOptionalNumberRange(data, 'songCount', 0, 10000) &&
+             isValidOptionalString(data, 'version', 0, 80);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{uid}/songs/{songId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidSong(request.resource.data, songId);
+      allow update: if isOwner(uid) &&
+                       isValidSong(request.resource.data, songId) &&
+                       request.resource.data.id == resource.data.id;
+      allow delete: if isOwner(uid);
+    }
+
+    match /users/{uid}/meta/{docId} {
+      allow read: if isOwner(uid) && docId == 'sync';
+      allow create: if isOwner(uid) &&
+                       docId == 'sync' &&
+                       isValidSyncMeta(request.resource.data);
+      allow update: if isOwner(uid) &&
+                       docId == 'sync' &&
+                       isValidSyncMeta(request.resource.data);
+      allow delete: if isOwner(uid) && docId == 'sync';
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

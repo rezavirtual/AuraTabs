@@ -181,6 +181,7 @@ class AuraTabsApp {
     this.initDOM();
     this.loadLibrary();
     this.bindEvents();
+    this.initCloudSync();
     this.initPWA();
   }
 
@@ -278,6 +279,30 @@ class AuraTabsApp {
     this.diagramChordFingers = document.getElementById('diagram-chord-fingers');
     this.btnCloseChordDiagram = document.getElementById('btn-close-chord-diagram');
 
+    // Cloud Sync Modal
+    this.btnCloudSync = document.getElementById('btn-cloud-sync');
+    this.cloudSyncIcon = document.getElementById('cloud-sync-icon');
+    this.cloudSyncLabel = document.getElementById('cloud-sync-label');
+    this.cloudSyncModal = document.getElementById('cloud-sync-modal');
+    this.btnCloseCloudModal = document.getElementById('btn-close-cloud-modal');
+    this.cloudAuthSignedOut = document.getElementById('cloud-auth-signed-out');
+    this.cloudAuthSignedIn = document.getElementById('cloud-auth-signed-in');
+    this.authTabSignin = document.getElementById('auth-tab-signin');
+    this.authTabSignup = document.getElementById('auth-tab-signup');
+    this.cloudAuthForm = document.getElementById('cloud-auth-form');
+    this.authEmail = document.getElementById('auth-email');
+    this.authPassword = document.getElementById('auth-password');
+    this.cloudAuthError = document.getElementById('cloud-auth-error');
+    this.btnAuthSubmit = document.getElementById('btn-auth-submit');
+    this.btnAuthReset = document.getElementById('btn-auth-reset');
+    this.btnAuthGoogle = document.getElementById('btn-auth-google');
+    this.cloudUserEmail = document.getElementById('cloud-user-email');
+    this.cloudModalStatus = document.getElementById('cloud-modal-status');
+    this.btnCloudForceUpload = document.getElementById('btn-cloud-force-upload');
+    this.btnCloudSignout = document.getElementById('btn-cloud-signout');
+    this.authMode = 'signin';
+    this.speedSyncTimer = null;
+
     // Toast
     this.toast = document.getElementById('toast');
     this.toastMessage = document.getElementById('toast-message');
@@ -290,7 +315,7 @@ class AuraTabsApp {
 
   loadLibrary() {
     const defaultList = window.UG_DEFAULT_SONGS || DEFAULT_SONGS;
-    const CURRENT_VERSION = 'v9_premium_youtube_2026';
+    const CURRENT_VERSION = 'v11_cloud_sync_2026';
     const savedVer = localStorage.getItem('auratabs_version');
 
     if (savedVer !== CURRENT_VERSION) {
@@ -382,7 +407,9 @@ class AuraTabsApp {
     this.songFavBtn.addEventListener('click', () => {
       if (!this.currentSong) return;
       this.currentSong.favorite = !this.currentSong.favorite;
+      this.currentSong.updatedAt = Date.now();
       this.saveLibrary();
+      this.syncSongToCloud(this.currentSong);
       this.updatePlayerFavState();
       this.showToast(this.currentSong.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
     });
@@ -410,7 +437,9 @@ class AuraTabsApp {
       if (!this.currentSong) return;
       const url = this.youtubeUrlInput.value.trim();
       this.currentSong.youtube = url;
+      this.currentSong.updatedAt = Date.now();
       this.saveLibrary();
+      this.syncSongToCloud(this.currentSong);
       this.loadYouTubeVideo(url);
       this.showToast('YouTube track saved!');
     });
@@ -617,7 +646,9 @@ class AuraTabsApp {
         if (e.target.closest('.btn-card-fav')) {
           e.stopPropagation();
           song.favorite = !song.favorite;
+          song.updatedAt = Date.now();
           this.saveLibrary();
+          this.syncSongToCloud(song);
           this.renderSongsList();
           this.showToast(song.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
           return;
@@ -883,7 +914,14 @@ class AuraTabsApp {
     this.speedIndicator.textContent = this.scrollSpeed;
     if (this.currentSong) {
       this.currentSong.speed = this.scrollSpeed;
+      this.currentSong.updatedAt = Date.now();
       this.saveLibrary();
+      // Debounce cloud writes while dragging slider
+      if (this.speedSyncTimer) clearTimeout(this.speedSyncTimer);
+      const songRef = this.currentSong;
+      this.speedSyncTimer = setTimeout(() => {
+        this.syncSongToCloud(songRef);
+      }, 600);
     }
   }
 
@@ -1002,6 +1040,7 @@ class AuraTabsApp {
     const rawSpeed = Number(this.editSpeed.value);
     const parsedSpeed = (!isNaN(rawSpeed) && rawSpeed >= 0 && rawSpeed <= 10) ? Math.round(rawSpeed) : 3;
 
+    let savedSong = null;
     if (this.editingSongId) {
       // Update existing
       const song = this.songs.find(s => s.id === this.editingSongId);
@@ -1013,6 +1052,8 @@ class AuraTabsApp {
         song.speed = parsedSpeed;
         song.youtube = this.editYoutube.value.trim();
         song.content = content;
+        song.updatedAt = Date.now();
+        savedSong = song;
         if (this.currentSong && this.currentSong.id === song.id) {
           this.openSong(song);
         }
@@ -1029,12 +1070,15 @@ class AuraTabsApp {
         youtube: this.editYoutube.value.trim(),
         content,
         favorite: true,
-        tags: ['Custom', 'Favorites']
+        tags: ['Custom', 'Favorites'],
+        updatedAt: Date.now()
       };
       this.songs.unshift(newSong);
+      savedSong = newSong;
     }
 
     this.saveLibrary();
+    if (savedSong) this.syncSongToCloud(savedSong);
     this.renderSongsList();
     this.closeSongEditor();
     this.showToast('Tab saved successfully!');
@@ -1044,8 +1088,12 @@ class AuraTabsApp {
     if (!this.editingSongId) return;
     if (!confirm('Are you sure you want to delete this tab?')) return;
 
-    this.songs = this.songs.filter(s => s.id !== this.editingSongId);
+    const deletedId = this.editingSongId;
+    this.songs = this.songs.filter(s => s.id !== deletedId);
     this.saveLibrary();
+    if (window.AuraCloudSync) {
+      window.AuraCloudSync.deleteSong(deletedId);
+    }
     this.closeSongEditor();
     this.showLibraryView();
     this.showToast('Tab deleted.');
@@ -1060,12 +1108,13 @@ class AuraTabsApp {
     }
 
     let addedCount = 0;
+    const newlyAdded = [];
     importedList.forEach(item => {
       if (item.title && (item.content || item.url)) {
         // Prevent duplicate IDs
         const existing = this.songs.find(s => s.title.toLowerCase() === item.title.toLowerCase() && s.artist.toLowerCase() === (item.artist || '').toLowerCase());
         if (!existing) {
-          this.songs.unshift({
+          const newSong = {
             id: 'ug_' + Date.now() + Math.random().toString(36).substr(2, 4),
             title: item.title,
             artist: item.artist || 'Ultimate Guitar',
@@ -1075,18 +1124,219 @@ class AuraTabsApp {
             youtube: item.youtube || '',
             content: item.content || `[Verse 1]\n${item.title}\nVisit: ${item.url || ''}`,
             favorite: true,
-            tags: ['Ultimate Guitar', 'Favorites']
-          });
+            tags: ['Ultimate Guitar', 'Favorites'],
+            updatedAt: Date.now()
+          };
+          this.songs.unshift(newSong);
+          newlyAdded.push(newSong);
           addedCount++;
         }
       }
     });
 
     this.saveLibrary();
+    if (newlyAdded.length > 0 && window.AuraCloudSync) {
+      window.AuraCloudSync.syncManySongs(newlyAdded);
+    }
     this.renderSongsList();
     this.ugModal.classList.add('hidden');
     this.ugModal.classList.remove('flex');
     this.showToast(`Imported ${addedCount} songs from Ultimate Guitar! 🎉`);
+  }
+
+  // --- CLOUD SYNC INTEGRATION ---
+
+  syncSongToCloud(song) {
+    if (window.AuraCloudSync && window.AuraCloudSync.user && song) {
+      window.AuraCloudSync.syncSong(song);
+    }
+  }
+
+  initCloudSync() {
+    if (!this.btnCloudSync) return;
+
+    const openCloudModal = () => {
+      this.cloudSyncModal.classList.remove('hidden');
+      this.cloudSyncModal.classList.add('flex');
+      this.cloudAuthError.classList.add('hidden');
+      lucide.createIcons({ root: this.cloudSyncModal });
+    };
+    const closeCloudModal = () => {
+      this.cloudSyncModal.classList.add('hidden');
+      this.cloudSyncModal.classList.remove('flex');
+    };
+
+    this.btnCloudSync.addEventListener('click', openCloudModal);
+    this.btnCloseCloudModal.addEventListener('click', closeCloudModal);
+
+    // Switch Sign In / Create Account tabs
+    const setAuthMode = (mode) => {
+      this.authMode = mode;
+      this.cloudAuthError.classList.add('hidden');
+      if (mode === 'signin') {
+        this.authTabSignin.classList.add('border-indigo-500', 'text-indigo-400');
+        this.authTabSignin.classList.remove('border-transparent', 'text-slate-400');
+        this.authTabSignup.classList.remove('border-indigo-500', 'text-indigo-400');
+        this.authTabSignup.classList.add('border-transparent', 'text-slate-400');
+        this.btnAuthSubmit.textContent = 'Sign In & Sync';
+      } else {
+        this.authTabSignup.classList.add('border-indigo-500', 'text-indigo-400');
+        this.authTabSignup.classList.remove('border-transparent', 'text-slate-400');
+        this.authTabSignin.classList.remove('border-indigo-500', 'text-indigo-400');
+        this.authTabSignin.classList.add('border-transparent', 'text-slate-400');
+        this.btnAuthSubmit.textContent = 'Create Account & Sync';
+      }
+    };
+    this.authTabSignin.addEventListener('click', () => setAuthMode('signin'));
+    this.authTabSignup.addEventListener('click', () => setAuthMode('signup'));
+
+    const showAuthError = (msg) => {
+      this.cloudAuthError.textContent = msg;
+      this.cloudAuthError.classList.remove('hidden');
+    };
+
+    // Email/Password Submit
+    this.cloudAuthForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!window.AuraCloudSync) {
+        showAuthError('Cloud sync module is still loading. Please wait a second and try again.');
+        return;
+      }
+      const email = this.authEmail.value.trim();
+      const password = this.authPassword.value;
+      this.cloudAuthError.classList.add('hidden');
+      this.btnAuthSubmit.disabled = true;
+      const origText = this.btnAuthSubmit.textContent;
+      this.btnAuthSubmit.textContent = 'Connecting...';
+      try {
+        if (this.authMode === 'signin') {
+          await window.AuraCloudSync.signInEmail(email, password);
+          this.showToast('Signed in! Cloud sync active ☁️');
+        } else {
+          await window.AuraCloudSync.signUpEmail(email, password);
+          this.showToast('Account created! Syncing your tabs ☁️');
+        }
+        this.authPassword.value = '';
+        closeCloudModal();
+      } catch (err) {
+        const code = err.code || '';
+        if (code === 'auth/invalid-credential' || code === 'auth/wrong-password' || code === 'auth/user-not-found') {
+          showAuthError('Invalid email or password. If this is your first time, switch to "Create Account".');
+        } else if (code === 'auth/email-already-in-use') {
+          showAuthError('An account with this email already exists. Switch to "Sign In".');
+        } else {
+          showAuthError(err.message || 'Authentication failed.');
+        }
+      } finally {
+        this.btnAuthSubmit.disabled = false;
+        this.btnAuthSubmit.textContent = origText;
+      }
+    });
+
+    // Forgot Password
+    this.btnAuthReset.addEventListener('click', async () => {
+      const email = this.authEmail.value.trim();
+      if (!email) {
+        showAuthError('Enter your email address first, then click Forgot password.');
+        return;
+      }
+      try {
+        await window.AuraCloudSync.resetPassword(email);
+        this.showToast('Password reset email sent!');
+      } catch (err) {
+        showAuthError(err.message || 'Could not send reset email.');
+      }
+    });
+
+    // Google Sign-In
+    this.btnAuthGoogle.addEventListener('click', async () => {
+      if (!window.AuraCloudSync) return;
+      this.cloudAuthError.classList.add('hidden');
+      try {
+        await window.AuraCloudSync.signInGoogle();
+        this.showToast('Signed in with Google! ☁️');
+        closeCloudModal();
+      } catch (err) {
+        if (err.code === 'auth/unauthorized-domain') {
+          showAuthError('Google Sign-In needs this domain authorized. Use Email & Password above instead.');
+        } else if (err.code !== 'auth/popup-closed-by-user') {
+          showAuthError(err.message || 'Google Sign-In failed. Try Email & Password above.');
+        }
+      }
+    });
+
+    // Force Upload Local Library
+    this.btnCloudForceUpload.addEventListener('click', async () => {
+      if (!window.AuraCloudSync || !window.AuraCloudSync.user) return;
+      try {
+        await window.AuraCloudSync.forceUploadAllLocal(this.songs);
+        this.showToast(`Pushed ${this.songs.length} songs to cloud!`);
+      } catch (err) {
+        this.showToast('Upload failed: ' + (err.message || 'Error'));
+      }
+    });
+
+    // Sign Out
+    this.btnCloudSignout.addEventListener('click', async () => {
+      if (!window.AuraCloudSync) return;
+      await window.AuraCloudSync.logout();
+      this.showToast('Signed out of Cloud Sync');
+      closeCloudModal();
+    });
+
+    const connectCloud = () => {
+      if (!window.AuraCloudSync) return;
+      window.AuraCloudSync.init({
+        onAuth: (user) => {
+          if (user) {
+            this.cloudAuthSignedOut.classList.add('hidden');
+            this.cloudAuthSignedIn.classList.remove('hidden');
+            this.cloudUserEmail.textContent = user.email || user.displayName || 'Signed In';
+          } else {
+            this.cloudAuthSignedIn.classList.add('hidden');
+            this.cloudAuthSignedOut.classList.remove('hidden');
+          }
+          lucide.createIcons({ root: this.cloudSyncModal });
+        },
+        onStatusChange: (state, detail) => {
+          if (this.cloudModalStatus) this.cloudModalStatus.textContent = detail || state;
+          if (state === 'synced') {
+            this.btnCloudSync.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-semibold transition-all';
+            this.btnCloudSync.innerHTML = `<i data-lucide="cloud" class="w-4 h-4 text-emerald-400"></i><span class="hidden sm:inline">Synced</span>`;
+          } else if (state === 'syncing') {
+            this.btnCloudSync.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30 text-xs font-semibold transition-all';
+            this.btnCloudSync.innerHTML = `<i data-lucide="refresh-cw" class="w-4 h-4 animate-spin text-indigo-400"></i><span class="hidden sm:inline">Syncing</span>`;
+          } else if (state === 'error') {
+            this.btnCloudSync.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-red-500/15 text-red-400 border border-red-500/30 text-xs font-semibold transition-all';
+            this.btnCloudSync.innerHTML = `<i data-lucide="cloud-off" class="w-4 h-4 text-red-400"></i><span class="hidden sm:inline">Sync Error</span>`;
+          } else {
+            this.btnCloudSync.className = 'flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-semibold transition-all';
+            this.btnCloudSync.innerHTML = `<i data-lucide="cloud-off" class="w-4 h-4 text-slate-400"></i><span class="hidden sm:inline">Cloud Sync</span>`;
+          }
+          lucide.createIcons({ root: this.btnCloudSync });
+        },
+        onRemoteSongs: (remoteSongs) => {
+          if (!Array.isArray(remoteSongs) || remoteSongs.length === 0) return;
+          this.songs = remoteSongs;
+          this.saveLibrary();
+          this.renderSongsList();
+          // If currently viewing a song that was updated on another device, refresh metadata cleanly
+          if (this.currentSong) {
+            const updated = this.songs.find(s => s.id === this.currentSong.id);
+            if (updated) {
+              this.currentSong = updated;
+              this.updatePlayerFavState();
+            }
+          }
+        }
+      });
+    };
+
+    if (window.AuraCloudSync) {
+      connectCloud();
+    } else {
+      window.addEventListener('auratabs:cloud-ready', connectCloud, { once: true });
+    }
   }
 
   // --- NOTIFICATION TOAST ---

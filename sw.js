@@ -1,4 +1,4 @@
-const CACHE_NAME = 'auratabs-v10';
+const CACHE_NAME = 'auratabs-v11';
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const APP_SHELL = [
   './chords-db.js',
   './ug-importer.js',
   './songs-data.js',
+  './cloud-sync.js',
   './app.js',
   './manifest.json',
   './icons/icon.svg'
@@ -30,6 +31,9 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  // Do not intercept Firebase / Google API real-time streams
+  if (url.origin !== self.location.origin) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
