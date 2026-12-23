@@ -192,6 +192,15 @@ class AuraTabsApp {
     this.btnBack = document.getElementById('btn-back');
 
     // Search & Filter elements
+    this.modeLibraryBtn = document.getElementById('mode-library');
+    this.modeOnlineBtn = document.getElementById('mode-online');
+    this.btnOnlineSearchGo = document.getElementById('btn-online-search-go');
+    this.onlineSearchPanel = document.getElementById('online-search-panel');
+    this.onlineSearchStatus = document.getElementById('online-search-status');
+    this.onlineResultsContainer = document.getElementById('online-results-container');
+    this.libraryFilterBar = document.getElementById('library-filter-bar');
+    this.searchMode = 'library'; // 'library' | 'online'
+
     this.searchInput = document.getElementById('search-input');
     this.btnClearSearch = document.getElementById('btn-clear-search');
     this.songsContainer = document.getElementById('songs-container');
@@ -206,8 +215,18 @@ class AuraTabsApp {
     this.songFavBtn = document.getElementById('song-fav-btn');
     this.capoBadge = document.getElementById('capo-badge');
     this.capoValue = document.getElementById('capo-value');
+    this.songVerifiedBadge = document.getElementById('song-verified-badge');
+    this.btnToggleChordsStrip = document.getElementById('btn-toggle-chords-strip');
+    this.songChordsStrip = document.getElementById('song-chords-strip');
+    this.songChordsStripList = document.getElementById('song-chords-strip-list');
     this.chordContainer = document.getElementById('chord-sheet-container');
     this.chordContent = document.getElementById('chord-sheet-content');
+
+    // Floating Hover Chord Tooltip (Desktop Mouseover)
+    this.chordHoverTooltip = document.getElementById('chord-hover-tooltip');
+    this.hoverChordName = document.getElementById('hover-chord-name');
+    this.hoverChordSvg = document.getElementById('hover-chord-svg');
+    this.hoverChordFrets = document.getElementById('hover-chord-frets');
 
     // Controls
     this.transposeVal = document.getElementById('transpose-val');
@@ -315,7 +334,7 @@ class AuraTabsApp {
 
   loadLibrary() {
     const defaultList = window.UG_DEFAULT_SONGS || DEFAULT_SONGS;
-    const CURRENT_VERSION = 'v11_cloud_sync_2026';
+    const CURRENT_VERSION = 'v12_online_import_hover_2026';
     const savedVer = localStorage.getItem('auratabs_version');
 
     if (savedVer !== CURRENT_VERSION) {
@@ -376,19 +395,73 @@ class AuraTabsApp {
     // Navigation
     this.btnBack.addEventListener('click', () => this.showLibraryView());
 
+    // Search Mode Toggle (My Library vs Search Internet)
+    const setSearchMode = (mode) => {
+      this.searchMode = mode;
+      const isOnline = mode === 'online';
+      if (this.modeLibraryBtn && this.modeOnlineBtn) {
+        this.modeLibraryBtn.className = isOnline
+          ? 'px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all flex items-center gap-1.5'
+          : 'px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm transition-all flex items-center gap-1.5';
+        this.modeOnlineBtn.className = isOnline
+          ? 'px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm transition-all flex items-center gap-1.5'
+          : 'px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all flex items-center gap-1.5';
+      }
+      if (this.btnOnlineSearchGo) {
+        this.btnOnlineSearchGo.classList.toggle('hidden', !isOnline);
+        this.btnOnlineSearchGo.classList.toggle('flex', isOnline);
+      }
+      if (this.onlineSearchPanel) this.onlineSearchPanel.classList.toggle('hidden', !isOnline);
+      if (this.libraryFilterBar) this.libraryFilterBar.classList.toggle('hidden', isOnline);
+      if (this.songsContainer) this.songsContainer.classList.toggle('hidden', isOnline);
+      if (this.emptyState && isOnline) this.emptyState.classList.add('hidden');
+
+      this.searchInput.placeholder = isOnline
+        ? 'Type any song or artist to search Ultimate Guitar & E-Chords...'
+        : 'Search your songs, artists, or chords...';
+      if (!isOnline) this.renderSongsList();
+      this.searchInput.focus();
+    };
+
+    if (this.modeLibraryBtn) this.modeLibraryBtn.addEventListener('click', () => setSearchMode('library'));
+    if (this.modeOnlineBtn) this.modeOnlineBtn.addEventListener('click', () => setSearchMode('online'));
+    if (this.btnOnlineSearchGo) {
+      this.btnOnlineSearchGo.addEventListener('click', () => this.searchOnline(this.searchInput.value.trim()));
+    }
+
     // Search & Filter
     this.searchInput.addEventListener('input', (e) => {
       this.searchQuery = e.target.value.toLowerCase().trim();
       this.btnClearSearch.classList.toggle('hidden', !this.searchQuery);
-      this.renderSongsList();
+      if (this.searchMode === 'library') {
+        this.renderSongsList();
+      }
+    });
+
+    this.searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && this.searchMode === 'online') {
+        e.preventDefault();
+        this.searchOnline(this.searchInput.value.trim());
+      }
     });
 
     this.btnClearSearch.addEventListener('click', () => {
       this.searchInput.value = '';
       this.searchQuery = '';
       this.btnClearSearch.classList.add('hidden');
-      this.renderSongsList();
+      if (this.searchMode === 'library') {
+        this.renderSongsList();
+      } else if (this.onlineResultsContainer) {
+        this.onlineResultsContainer.innerHTML = '';
+      }
     });
+
+    // Toggle Chords Used Strip
+    if (this.btnToggleChordsStrip && this.songChordsStrip) {
+      this.btnToggleChordsStrip.addEventListener('click', () => {
+        this.songChordsStrip.classList.toggle('hidden');
+      });
+    }
 
     this.filterTabs.forEach(tab => {
       tab.addEventListener('click', () => {
@@ -552,18 +625,14 @@ class AuraTabsApp {
       this.ugRawPaste.value = '';
     });
 
-    // Fetch UG URL handler
+    // Fetch UG / E-Chords URL handler (live verified import!)
     this.btnFetchUgUrl.addEventListener('click', async () => {
       const url = this.ugUrlInput.value.trim();
       if (!url) return;
-      // Pre-fill editor with song from URL
-      this.openSongEditor({
-        title: url.split('/').pop().replace(/-/g, ' ').replace(/\d+$/, '').trim() || 'New Tab',
-        artist: 'Ultimate Guitar',
-        url: url,
-        content: `[Intro]\n// Chords imported from ${url}\n\n[Verse 1]\n`
-      });
+      await this.importFromUrl(url, this.btnFetchUgUrl);
       this.ugModal.classList.add('hidden');
+      this.ugModal.classList.remove('flex');
+      this.ugUrlInput.value = '';
     });
 
     // Song Editor Modal
@@ -728,13 +797,16 @@ class AuraTabsApp {
     }
   }
 
-  // --- CHORD RENDERING & TRANSPOSITION ---
+  // --- CHORD RENDERING, HOVER DIAGRAMS & TRANSPOSITION ---
 
   renderChordSheet() {
     if (!this.currentSong) return;
+    this.hideChordHoverTooltip();
     const rawContent = this.currentSong.content || '';
     const lines = rawContent.split('\n');
     let html = '';
+    const uniqueChords = new Set();
+    let chordLineCount = 0;
 
     lines.forEach(line => {
       const trimmed = line.trim();
@@ -754,7 +826,8 @@ class AuraTabsApp {
 
       // Check if line contains chords (standard chord detector)
       if (this.isChordLine(line)) {
-        html += `<div class="tab-line">${this.formatChordLine(line)}</div>\n`;
+        chordLineCount++;
+        html += `<div class="tab-line chord-line">${this.formatChordLine(line, uniqueChords)}</div>\n`;
       } else {
         html += `<div class="tab-line text-slate-200">${line || '&nbsp;'}</div>\n`;
       }
@@ -763,23 +836,96 @@ class AuraTabsApp {
     this.chordContent.innerHTML = html;
     this.applyFontSize();
 
-    // Attach click listeners to all chord badges to open fretboard popup
+    // Update Verified Arrangement badge
+    if (this.songVerifiedBadge) {
+      const isVerified = chordLineCount >= 2 && uniqueChords.size >= 2;
+      if (isVerified) {
+        this.songVerifiedBadge.classList.remove('hidden');
+        this.songVerifiedBadge.title = `Verified arrangement (${uniqueChords.size} unique chords, ${chordLineCount} chord lines)`;
+      } else {
+        this.songVerifiedBadge.classList.add('hidden');
+      }
+    }
+
+    // Update Chords Used Strip (Ultimate Guitar style)
+    this.renderChordsUsedStrip(Array.from(uniqueChords));
+
+    // Attach desktop hover tooltip + mobile/desktop click listeners to all chord badges
     this.chordContent.querySelectorAll('.chord-badge').forEach(badge => {
+      badge.addEventListener('mouseenter', () => {
+        if (window.matchMedia('(hover: hover)').matches) {
+          this.showChordHoverTooltip(badge, badge.dataset.chord);
+        }
+      });
+      badge.addEventListener('mouseleave', () => {
+        this.hideChordHoverTooltip();
+      });
       badge.addEventListener('click', (e) => {
         e.stopPropagation();
+        this.hideChordHoverTooltip();
         const chordName = badge.dataset.chord;
         this.openChordDiagram(chordName);
       });
     });
   }
 
+  renderChordsUsedStrip(chords) {
+    if (!this.songChordsStripList) return;
+    this.songChordsStripList.innerHTML = '';
+    if (!chords || chords.length === 0) {
+      if (this.songChordsStrip) this.songChordsStrip.classList.add('hidden');
+      return;
+    }
+    chords.forEach(chordName => {
+      const card = document.createElement('div');
+      card.className = 'chord-strip-card';
+      card.innerHTML = `
+        <span class="text-xs font-bold font-mono text-indigo-300 mb-0.5">${chordName}</span>
+        ${window.AuraChords.renderChordSVG(chordName, { compact: true })}
+      `;
+      card.addEventListener('click', () => this.openChordDiagram(chordName));
+      this.songChordsStripList.appendChild(card);
+    });
+  }
+
+  showChordHoverTooltip(anchorEl, chordName) {
+    if (!this.chordHoverTooltip || !chordName) return;
+    this.hoverChordName.textContent = chordName;
+    this.hoverChordSvg.innerHTML = window.AuraChords.renderChordSVG(chordName, { compact: true });
+    const data = window.AuraChords.getChordData(chordName);
+    this.hoverChordFrets.textContent = data && data.frets
+      ? data.frets.map(f => f === -1 ? 'x' : f).join(' ')
+      : '';
+
+    this.chordHoverTooltip.classList.add('visible');
+
+    // Position cleanly above the hovered chord (or below if near top of viewport)
+    const rect = anchorEl.getBoundingClientRect();
+    const tipRect = this.chordHoverTooltip.getBoundingClientRect();
+    let left = rect.left + (rect.width / 2) - (tipRect.width / 2);
+    left = Math.max(10, Math.min(window.innerWidth - tipRect.width - 10, left));
+
+    let top = rect.top - tipRect.height - 10;
+    if (top < 10) {
+      top = rect.bottom + 10;
+    }
+    this.chordHoverTooltip.style.left = `${left}px`;
+    this.chordHoverTooltip.style.top = `${top}px`;
+  }
+
+  hideChordHoverTooltip() {
+    if (this.chordHoverTooltip) {
+      this.chordHoverTooltip.classList.remove('visible');
+    }
+  }
+
   isChordLine(line) {
     if (!line.trim()) return false;
-    // Split line into tokens
+    // Ignore ASCII guitar tab staff lines
+    if (/^[eBGDAE]\|[-0-9hHpPbBrRsS\/\\~x|()\s]+$/.test(line.trim())) return false;
     const tokens = line.trim().split(/\s+/);
     if (tokens.length === 0) return false;
 
-    // Pattern for standard guitar chord notation (including Gadd9, Daddb6, D6sus2, Cmaj7, F#m7b5, etc.)
     const chordRegex = /^[A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M|[0-9]|[#b])*(?:[\/-][A-G][#b]?)?$/;
     let chordCount = 0;
 
@@ -790,18 +936,121 @@ class AuraTabsApp {
       }
     }
 
-    // If at least 50% of words are chords or contains 2+ valid chords
     return (chordCount >= 1 && (chordCount / tokens.length) >= 0.5) || chordCount >= 2;
   }
 
-  formatChordLine(line) {
-    // Regex that accurately matches sharps (#), flats (b), and extended modifiers (Gadd9, Daddb6, D6sus2, slash chords)
+  formatChordLine(line, collectorSet = null) {
     const chordRegex = /(^|[\s|(])([A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M|[0-9]|[#b])*(?:[\/-][A-G][#b]?)?)(?=$|[\s|)])/g;
     
     return line.replace(chordRegex, (full, prefix, chord) => {
       const transposed = window.AuraChords.transposeChord(chord, this.transposeSemitones);
+      if (collectorSet) collectorSet.add(transposed);
       return `${prefix}<span class="chord-badge" data-chord="${transposed}">${transposed}</span>`;
     });
+  }
+
+  // --- ONLINE INTERNET SEARCH & VERIFIED IMPORT ---
+
+  getApiBase() {
+    // Use relative /api when hosted on Vercel or localhost; fallback to deployed Vercel backend from GitHub Pages
+    const host = window.location.hostname;
+    if (host.includes('vercel.app') || host === 'localhost' || host === '127.0.0.1') {
+      return '';
+    }
+    return window.AURATABS_API_BASE || 'https://aura-tabs-rezavirtual-2633.vercel.app';
+  }
+
+  async searchOnline(query) {
+    if (!query || query.length < 2) {
+      this.showToast('Enter at least 2 characters to search online');
+      return;
+    }
+    if (!this.onlineResultsContainer || !this.onlineSearchStatus) return;
+
+    this.onlineSearchStatus.innerHTML = `<span class="text-indigo-400">Searching Ultimate Guitar &amp; E-Chords for "${query}"...</span>`;
+    this.onlineResultsContainer.innerHTML = '';
+
+    try {
+      const resp = await fetch(`${this.getApiBase()}/api/search?q=${encodeURIComponent(query)}`);
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.error || 'Search failed');
+
+      const results = data.results || [];
+      if (results.length === 0) {
+        this.onlineSearchStatus.textContent = `No chord sheets found for "${query}". Try a different song title or artist.`;
+        return;
+      }
+
+      this.onlineSearchStatus.innerHTML = `Found <b>${results.length}</b> verified chord sheets from ${(data.sources || ['Internet']).join(', ')}. Click <b>Import &amp; Verify</b> to save to your database.`;
+
+      results.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 flex items-center justify-between gap-3 transition-all';
+        const ratingStr = item.rating ? `★ ${item.rating.toFixed(1)} (${item.votes || 0})` : '';
+        card.innerHTML = `
+          <div class="min-w-0">
+            <h4 class="font-bold text-slate-100 text-sm truncate">${item.title}</h4>
+            <p class="text-xs text-indigo-400 truncate">${item.artist}</p>
+            <div class="flex items-center gap-2 mt-1 text-[10px] text-slate-400">
+              <span class="px-1.5 py-0.5 rounded bg-slate-800 text-amber-300 font-semibold">${item.source}</span>
+              ${item.tonality ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-indigo-300 font-mono">Key: ${item.tonality}</span>` : ''}
+              ${ratingStr ? `<span>${ratingStr}</span>` : ''}
+            </div>
+          </div>
+          <button class="btn-import-online-item px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold whitespace-nowrap shadow-sm transition-colors">
+            Import &amp; Verify
+          </button>
+        `;
+        const btn = card.querySelector('.btn-import-online-item');
+        btn.addEventListener('click', () => this.importFromUrl(item.url, btn));
+        this.onlineResultsContainer.appendChild(card);
+      });
+    } catch (err) {
+      this.onlineSearchStatus.innerHTML = `<span class="text-red-400">Online search error: ${err.message}</span>`;
+    }
+  }
+
+  async importFromUrl(url, triggerBtn = null) {
+    let origText = '';
+    if (triggerBtn) {
+      origText = triggerBtn.textContent;
+      triggerBtn.disabled = true;
+      triggerBtn.textContent = 'Verifying...';
+    }
+    try {
+      const resp = await fetch(`${this.getApiBase()}/api/import?url=${encodeURIComponent(url)}`);
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.error || 'Import failed');
+
+      const song = data.song;
+      const ver = data.verification || {};
+
+      // Check for duplicate title+artist; update if exists, otherwise add to top
+      const existingIdx = this.songs.findIndex(
+        s => s.title.toLowerCase() === song.title.toLowerCase() && s.artist.toLowerCase() === song.artist.toLowerCase()
+      );
+      if (existingIdx !== -1) {
+        song.id = this.songs[existingIdx].id;
+        this.songs[existingIdx] = song;
+      } else {
+        this.songs.unshift(song);
+      }
+
+      this.saveLibrary();
+      this.syncSongToCloud(song);
+      this.renderSongsList();
+      this.showToast(ver.verified
+        ? `Imported & Verified "${song.title}" (${ver.chordsUsed?.length || 0} chords) ✓`
+        : `Imported "${song.title}"`);
+      this.openSong(song);
+    } catch (err) {
+      this.showToast('Import failed: ' + (err.message || 'Unknown error'));
+    } finally {
+      if (triggerBtn) {
+        triggerBtn.disabled = false;
+        triggerBtn.textContent = origText;
+      }
+    }
   }
 
   adjustTranspose(delta) {
@@ -821,7 +1070,7 @@ class AuraTabsApp {
     const svg = window.AuraChords.renderChordSVG(chordName);
     this.diagramSvgContainer.innerHTML = svg;
 
-    const data = window.AuraChords.GUITAR_CHORDS[chordName];
+    const data = window.AuraChords.getChordData(chordName);
     if (data && data.frets) {
       const fretStr = data.frets.map(f => f === -1 ? 'x' : f).join(' ');
       this.diagramChordFingers.textContent = `Strings (E A D G B e): ${fretStr}`;

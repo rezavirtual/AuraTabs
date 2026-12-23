@@ -111,6 +111,46 @@ html, body {
   line-height: 1.65;
 }
 
+.tab-line.chord-line {
+  white-space: pre;
+  overflow-x: auto;
+  line-height: 1.8;
+}
+
+/* Desktop Mouseover Floating Chord Diagram Tooltip (Ultimate Guitar Style) */
+#chord-hover-tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px) scale(0.97);
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+#chord-hover-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Chords Used Strip cards */
+.chord-strip-card {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(51, 65, 85, 0.8);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.chord-strip-card:hover {
+  border-color: #6366f1;
+  transform: translateY(-2px);
+}
+
 /* Glow animation for scrolling indicator */
 @keyframes pulse-subtle {
   0%, 100% { opacity: 1; transform: scale(1); }

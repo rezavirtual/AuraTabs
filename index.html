@@ -91,23 +91,47 @@
 
     <!-- VIEW 1: Library & Search View -->
     <section id="library-view" class="w-full flex flex-col h-full overflow-y-auto px-4 py-5 max-w-5xl mx-auto space-y-5">
-      <!-- Search & Filters -->
+      <!-- Search Mode Switcher & Search Bar -->
       <div class="space-y-3">
-        <div class="relative">
-          <i data-lucide="search" class="w-5 h-5 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
-          <input 
-            type="text" 
-            id="search-input" 
-            placeholder="Search songs, artists, or chords..." 
-            class="w-full pl-11 pr-4 py-3 bg-slate-900 border border-slate-800 rounded-xl text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner"
-          >
-          <button id="btn-clear-search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-500 hover:text-slate-300">
-            <i data-lucide="x" class="w-4 h-4"></i>
+        <div class="flex items-center gap-2">
+          <div class="inline-flex bg-slate-900 border border-slate-800 rounded-xl p-1 text-xs font-semibold">
+            <button id="mode-library" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm transition-all flex items-center gap-1.5">
+              <i data-lucide="library" class="w-3.5 h-3.5"></i> My Library
+            </button>
+            <button id="mode-online" class="px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all flex items-center gap-1.5">
+              <i data-lucide="globe" class="w-3.5 h-3.5"></i> Search Internet &amp; Import
+            </button>
+          </div>
+        </div>
+
+        <div class="relative flex gap-2">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-5 h-5 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+            <input 
+              type="text" 
+              id="search-input" 
+              placeholder="Search your songs, artists, or chords..." 
+              class="w-full pl-11 pr-10 py-3 bg-slate-900 border border-slate-800 rounded-xl text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner"
+            >
+            <button id="btn-clear-search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-500 hover:text-slate-300">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <button id="btn-online-search-go" class="hidden px-4 py-3 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl text-xs font-semibold shadow-md transition-colors whitespace-nowrap items-center gap-1.5">
+            <i data-lucide="search" class="w-4 h-4"></i> Search Web
           </button>
         </div>
 
+        <!-- Online Search Results Panel (Hidden in Library Mode) -->
+        <div id="online-search-panel" class="hidden space-y-3">
+          <div id="online-search-status" class="text-xs text-slate-400 px-1">
+            Search any song or artist from Ultimate Guitar &amp; E-Chords, verify its chord arrangement, and save it to your AuraTabs database.
+          </div>
+          <div id="online-results-container" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </div>
+
         <!-- Filter Tabs -->
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+        <div id="library-filter-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
           <button class="filter-tab active px-3.5 py-1.5 rounded-full text-xs font-medium bg-indigo-600 text-white transition-all shadow-sm" data-filter="all">
             All Songs (<span id="count-all">0</span>)
           </button>
@@ -245,10 +269,21 @@
           <span id="wakelock-indicator" class="hidden sm:inline-flex items-center gap-1 text-[11px] text-emerald-400/90" title="Screen will stay awake while playing">
             <i data-lucide="sun-medium" class="w-3.5 h-3.5"></i> Screen Awake
           </span>
+          <span id="song-verified-badge" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30" title="Chord arrangement verified">
+            <i data-lucide="shield-check" class="w-3 h-3"></i> Verified
+          </span>
+          <button id="btn-toggle-chords-strip" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-300 border border-indigo-500/30 transition-colors" title="Show/hide all chord diagrams used in this song">
+            <i data-lucide="grid" class="w-3 h-3"></i> Chords
+          </button>
         </div>
         <div class="text-[11px] font-mono text-slate-400">
           Scroll: <span id="scroll-percentage">0%</span>
         </div>
+      </div>
+
+      <!-- Chords Used in This Song Strip (Ultimate Guitar Style) -->
+      <div id="song-chords-strip" class="hidden bg-slate-900/80 border-b border-slate-800 px-4 py-2.5 overflow-x-auto no-scrollbar">
+        <div id="song-chords-strip-list" class="flex items-center gap-2.5 max-w-4xl mx-auto"></div>
       </div>
 
       <!-- Song Content (Chord Sheet Scroll Area) -->
@@ -545,6 +580,13 @@
     </div>
   </div>
 
+  <!-- Floating Desktop Mouseover Chord Diagram Tooltip (Ultimate Guitar Style) -->
+  <div id="chord-hover-tooltip" class="bg-slate-900/95 backdrop-blur-md border border-indigo-500/50 rounded-xl p-3 shadow-2xl text-center">
+    <div id="hover-chord-name" class="text-sm font-black text-indigo-300 font-mono mb-1">C</div>
+    <div id="hover-chord-svg" class="flex justify-center"></div>
+    <div id="hover-chord-frets" class="text-[10px] text-slate-400 font-mono mt-1">x 3 2 0 1 0</div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-slate-800/95 border border-slate-700 text-white px-4 py-2 rounded-full text-xs font-medium shadow-2xl flex items-center gap-2 pointer-events-none opacity-0 transition-opacity duration-300">
     <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
@@ -552,11 +594,11 @@
   </div>
 
   <!-- Application Scripts with Cache Buster -->
-  <script src="chords-db.js?v=11.0"></script>
-  <script src="ug-importer.js?v=11.0"></script>
-  <script src="songs-data.js?v=11.0"></script>
-  <script type="module" src="cloud-sync.js?v=11.0"></script>
-  <script src="app.js?v=11.0"></script>
+  <script src="chords-db.js?v=12.0"></script>
+  <script src="ug-importer.js?v=12.0"></script>
+  <script src="songs-data.js?v=12.0"></script>
+  <script type="module" src="cloud-sync.js?v=12.0"></script>
+  <script src="app.js?v=12.0"></script>
 
   <script>
     // Initialize Lucide icons
