@@ -205,6 +205,7 @@ class AuraTabsApp {
     this.alphaScrubBubble = document.getElementById('alpha-scrub-bubble');
     this.searchMode = 'library'; // 'library' | 'online'
     this.sortBy = localStorage.getItem('auratabs_sort_by') || 'song'; // 'song' | 'artist'
+    this.selectedArtist = null; // When in 'artist' mode and user drills into one artist
     this.alphaBubbleTimer = null;
 
     this.searchInput = document.getElementById('search-input');
@@ -480,6 +481,7 @@ class AuraTabsApp {
     if (this.sortBySongBtn) {
       this.sortBySongBtn.addEventListener('click', () => {
         this.sortBy = 'song';
+        this.selectedArtist = null;
         localStorage.setItem('auratabs_sort_by', 'song');
         applySortUI();
         this.renderSongsList();
@@ -489,6 +491,7 @@ class AuraTabsApp {
     if (this.sortByArtistBtn) {
       this.sortByArtistBtn.addEventListener('click', () => {
         this.sortBy = 'artist';
+        this.selectedArtist = null;
         localStorage.setItem('auratabs_sort_by', 'artist');
         applySortUI();
         this.renderSongsList();
@@ -759,22 +762,186 @@ class AuraTabsApp {
 
     const byArtist = this.sortBy === 'artist';
 
-    // Sort alphabetically by Artist (then Song) OR by Song (then Artist)
+    // Helper to build a single song card
+    const createSongCard = (song) => {
+      const card = document.createElement('div');
+      card.className = 'group bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 transition-all duration-200 cursor-pointer shadow-sm hover:shadow-md flex flex-col justify-between gap-3 relative';
+      const favClass = song.favorite ? 'text-amber-400 fill-amber-400' : 'text-slate-600 hover:text-amber-400';
+
+      card.innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base">${song.title}</h3>
+            <p class="text-xs text-indigo-400 font-medium truncate mt-0.5">${song.artist}</p>
+          </div>
+          <button class="btn-card-fav p-1.5 -mr-1.5 -mt-1.5 rounded-lg transition-colors z-10" data-id="${song.id}">
+            <i data-lucide="star" class="w-4 h-4 ${favClass}"></i>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between text-xs text-slate-400 pt-1 border-t border-slate-800/60">
+          <div class="flex items-center gap-2">
+            ${song.key ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] font-mono text-indigo-300 font-semibold">Key: ${song.key}</span>` : ''}
+            ${song.capo ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[10px]">Capo ${song.capo}</span>` : ''}
+          </div>
+          ${song.youtube ? `
+            <span class="flex items-center gap-1 text-[11px] text-red-400 font-medium">
+              <i data-lucide="youtube" class="w-3.5 h-3.5"></i> Video
+            </span>` : ''}
+        </div>
+      `;
+
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('.btn-card-fav')) {
+          e.stopPropagation();
+          song.favorite = !song.favorite;
+          song.updatedAt = Date.now();
+          this.saveLibrary();
+          this.syncSongToCloud(song);
+          this.renderSongsList();
+          this.showToast(song.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
+          return;
+        }
+        this.openSong(song);
+      });
+      return card;
+    };
+
+    // VIEW MODE B: BY ARTIST -> Artist Directory (A-Z) OR Selected Artist's Songs
+    if (byArtist) {
+      // Group songs by normalized artist name
+      const artistMap = new Map();
+      filtered.forEach(song => {
+        const artistName = (song.artist || 'Unknown Artist').trim();
+        const key = artistName.toLowerCase();
+        if (!artistMap.has(key)) {
+          artistMap.set(key, { name: artistName, songs: [] });
+        }
+        artistMap.get(key).songs.push(song);
+      });
+
+      // If user clicked an Artist, show that Artist's songs with a Back to Artists bar
+      if (this.selectedArtist) {
+        const entry = artistMap.get(this.selectedArtist.toLowerCase());
+        if (!entry) {
+          this.selectedArtist = null;
+        } else {
+          entry.songs.sort((a, b) => (a.title || '').localeCompare(b.title || '', undefined, { sensitivity: 'base', numeric: true }));
+
+          const headerBar = document.createElement('div');
+          headerBar.className = 'flex items-center justify-between gap-3 bg-slate-900 border border-indigo-500/40 rounded-xl p-3.5 shadow-sm';
+          headerBar.innerHTML = `
+            <div class="flex items-center gap-3 min-w-0">
+              <button id="btn-back-to-artists" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold flex items-center gap-1.5 transition-colors flex-shrink-0">
+                <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> All Artists
+              </button>
+              <div class="min-w-0">
+                <h3 class="font-bold text-slate-100 text-sm sm:text-base truncate">${entry.name}</h3>
+                <p class="text-[11px] text-indigo-400">${entry.songs.length} ${entry.songs.length === 1 ? 'song' : 'songs'}</p>
+              </div>
+            </div>
+          `;
+          headerBar.querySelector('#btn-back-to-artists').addEventListener('click', () => {
+            this.selectedArtist = null;
+            this.renderSongsList();
+          });
+          this.songsContainer.appendChild(headerBar);
+
+          const grid = document.createElement('div');
+          grid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3';
+          entry.songs.forEach(song => grid.appendChild(createSongCard(song)));
+          this.songsContainer.appendChild(grid);
+
+          // Hide A-Z rail while viewing a single artist's songs
+          if (this.alphaIndexRail) this.alphaIndexRail.classList.add('hidden');
+          lucide.createIcons({ root: this.songsContainer });
+          return;
+        }
+      }
+
+      // Otherwise show Alphabetical A-Z list of unique Artists
+      const artists = Array.from(artistMap.values()).sort((a, b) =>
+        a.name.localeCompare(b.name, undefined, { sensitivity: 'base', numeric: true })
+      );
+
+      const artistGroups = new Map();
+      artists.forEach(artistObj => {
+        const letter = this.getAlphaBucket(artistObj.name);
+        if (!artistGroups.has(letter)) artistGroups.set(letter, []);
+        artistGroups.get(letter).push(artistObj);
+      });
+
+      const orderedLetters = Array.from(artistGroups.keys()).sort((a, b) => {
+        if (a === '#') return -1;
+        if (b === '#') return 1;
+        return a.localeCompare(b);
+      });
+
+      orderedLetters.forEach(letter => {
+        const groupArtists = artistGroups.get(letter);
+        const section = document.createElement('div');
+        section.className = 'alpha-group space-y-2.5';
+        section.id = `alpha-group-${letter === '#' ? 'NUM' : letter}`;
+        section.dataset.letter = letter;
+
+        const header = document.createElement('div');
+        header.className = 'alpha-group-header bg-slate-950/85 border-b border-slate-800/80 py-1.5 px-1 flex items-center justify-between';
+        header.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-indigo-600/20 border border-indigo-500/40 text-indigo-300 font-black font-mono text-sm flex items-center justify-center">${letter}</span>
+            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Artists — ${letter}</span>
+          </div>
+          <span class="text-[11px] font-mono text-slate-500">${groupArtists.length}</span>
+        `;
+        section.appendChild(header);
+
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5';
+
+        groupArtists.forEach(artistObj => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'w-full text-left group bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 rounded-xl px-4 py-3.5 transition-all duration-150 flex items-center justify-between gap-3 shadow-sm';
+          card.innerHTML = `
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-full bg-indigo-600/15 border border-indigo-500/30 text-indigo-300 font-bold text-sm flex items-center justify-center flex-shrink-0">
+                ${artistObj.name.charAt(0).toUpperCase()}
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm">${artistObj.name}</h3>
+                <p class="text-[11px] text-slate-400 mt-0.5">${artistObj.songs.length} ${artistObj.songs.length === 1 ? 'song' : 'songs'}</p>
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-indigo-400 flex-shrink-0 transition-transform group-hover:translate-x-0.5"></i>
+          `;
+          card.addEventListener('click', () => {
+            this.selectedArtist = artistObj.name;
+            this.renderSongsList();
+            this.libraryView.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+          grid.appendChild(card);
+        });
+
+        section.appendChild(grid);
+        this.songsContainer.appendChild(section);
+      });
+
+      this.renderAlphaRail(new Set(orderedLetters));
+      this.updateActiveAlphaOnScroll();
+      lucide.createIcons({ root: this.songsContainer });
+      return;
+    }
+
+    // VIEW MODE A: BY SONG -> Alphabetical A-Z grouped by Song Title
     filtered.sort((a, b) => {
-      const primaryA = (byArtist ? a.artist : a.title) || '';
-      const primaryB = (byArtist ? b.artist : b.title) || '';
-      const cmp = primaryA.localeCompare(primaryB, undefined, { sensitivity: 'base', numeric: true });
+      const cmp = (a.title || '').localeCompare(b.title || '', undefined, { sensitivity: 'base', numeric: true });
       if (cmp !== 0) return cmp;
-      const secondaryA = (byArtist ? a.title : a.artist) || '';
-      const secondaryB = (byArtist ? b.title : b.artist) || '';
-      return secondaryA.localeCompare(secondaryB, undefined, { sensitivity: 'base', numeric: true });
+      return (a.artist || '').localeCompare(b.artist || '', undefined, { sensitivity: 'base', numeric: true });
     });
 
-    // Group into alphabetical buckets (#, A..Z)
     const groups = new Map();
     filtered.forEach(song => {
-      const keyStr = byArtist ? song.artist : song.title;
-      const letter = this.getAlphaBucket(keyStr);
+      const letter = this.getAlphaBucket(song.title);
       if (!groups.has(letter)) groups.set(letter, []);
       groups.get(letter).push(song);
     });
@@ -797,7 +964,7 @@ class AuraTabsApp {
       header.innerHTML = `
         <div class="flex items-center gap-2">
           <span class="w-7 h-7 rounded-lg bg-indigo-600/20 border border-indigo-500/40 text-indigo-300 font-black font-mono text-sm flex items-center justify-center">${letter}</span>
-          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">${byArtist ? 'Artists' : 'Songs'} starting with ${letter}</span>
+          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Songs — ${letter}</span>
         </div>
         <span class="text-[11px] font-mono text-slate-500">${groupSongs.length}</span>
       `;
@@ -805,57 +972,7 @@ class AuraTabsApp {
 
       const grid = document.createElement('div');
       grid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3';
-
-      groupSongs.forEach(song => {
-        const card = document.createElement('div');
-        card.className = 'group bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 transition-all duration-200 cursor-pointer shadow-sm hover:shadow-md flex flex-col justify-between gap-3 relative';
-        const favClass = song.favorite ? 'text-amber-400 fill-amber-400' : 'text-slate-600 hover:text-amber-400';
-
-        // Emphasize Artist on top in "By Artist" mode, or Song Title on top in "By Song" mode
-        const headingHtml = byArtist
-          ? `<p class="text-xs text-indigo-400 font-bold truncate">${song.artist}</p>
-             <h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base mt-0.5">${song.title}</h3>`
-          : `<h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base">${song.title}</h3>
-             <p class="text-xs text-indigo-400 font-medium truncate mt-0.5">${song.artist}</p>`;
-
-        card.innerHTML = `
-          <div class="flex items-start justify-between gap-2">
-            <div class="min-w-0">
-              ${headingHtml}
-            </div>
-            <button class="btn-card-fav p-1.5 -mr-1.5 -mt-1.5 rounded-lg transition-colors z-10" data-id="${song.id}">
-              <i data-lucide="star" class="w-4 h-4 ${favClass}"></i>
-            </button>
-          </div>
-
-          <div class="flex items-center justify-between text-xs text-slate-400 pt-1 border-t border-slate-800/60">
-            <div class="flex items-center gap-2">
-              ${song.key ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] font-mono text-indigo-300 font-semibold">Key: ${song.key}</span>` : ''}
-              ${song.capo ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[10px]">Capo ${song.capo}</span>` : ''}
-            </div>
-            ${song.youtube ? `
-              <span class="flex items-center gap-1 text-[11px] text-red-400 font-medium">
-                <i data-lucide="youtube" class="w-3.5 h-3.5"></i> Video
-              </span>` : ''}
-          </div>
-        `;
-
-        card.addEventListener('click', (e) => {
-          if (e.target.closest('.btn-card-fav')) {
-            e.stopPropagation();
-            song.favorite = !song.favorite;
-            song.updatedAt = Date.now();
-            this.saveLibrary();
-            this.syncSongToCloud(song);
-            this.renderSongsList();
-            this.showToast(song.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
-            return;
-          }
-          this.openSong(song);
-        });
-
-        grid.appendChild(card);
-      });
+      groupSongs.forEach(song => grid.appendChild(createSongCard(song)));
 
       section.appendChild(grid);
       this.songsContainer.appendChild(section);
