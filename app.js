@@ -199,7 +199,13 @@ class AuraTabsApp {
     this.onlineSearchStatus = document.getElementById('online-search-status');
     this.onlineResultsContainer = document.getElementById('online-results-container');
     this.libraryFilterBar = document.getElementById('library-filter-bar');
+    this.sortBySongBtn = document.getElementById('sort-by-song');
+    this.sortByArtistBtn = document.getElementById('sort-by-artist');
+    this.alphaIndexRail = document.getElementById('alpha-index-rail');
+    this.alphaScrubBubble = document.getElementById('alpha-scrub-bubble');
     this.searchMode = 'library'; // 'library' | 'online'
+    this.sortBy = localStorage.getItem('auratabs_sort_by') || 'song'; // 'song' | 'artist'
+    this.alphaBubbleTimer = null;
 
     this.searchInput = document.getElementById('search-input');
     this.btnClearSearch = document.getElementById('btn-clear-search');
@@ -414,6 +420,7 @@ class AuraTabsApp {
       if (this.onlineSearchPanel) this.onlineSearchPanel.classList.toggle('hidden', !isOnline);
       if (this.libraryFilterBar) this.libraryFilterBar.classList.toggle('hidden', isOnline);
       if (this.songsContainer) this.songsContainer.classList.toggle('hidden', isOnline);
+      if (this.alphaIndexRail) this.alphaIndexRail.classList.toggle('hidden', isOnline);
       if (this.emptyState && isOnline) this.emptyState.classList.add('hidden');
 
       this.searchInput.placeholder = isOnline
@@ -455,6 +462,69 @@ class AuraTabsApp {
         this.onlineResultsContainer.innerHTML = '';
       }
     });
+
+    // Sort By Song vs By Artist switcher
+    const applySortUI = () => {
+      const byArtist = this.sortBy === 'artist';
+      if (this.sortBySongBtn && this.sortByArtistBtn) {
+        this.sortBySongBtn.className = byArtist
+          ? 'px-3 py-1 rounded-lg text-slate-400 hover:text-white transition-all flex items-center gap-1'
+          : 'px-3 py-1 rounded-lg bg-indigo-600 text-white transition-all flex items-center gap-1';
+        this.sortByArtistBtn.className = byArtist
+          ? 'px-3 py-1 rounded-lg bg-indigo-600 text-white transition-all flex items-center gap-1'
+          : 'px-3 py-1 rounded-lg text-slate-400 hover:text-white transition-all flex items-center gap-1';
+      }
+    };
+    applySortUI();
+
+    if (this.sortBySongBtn) {
+      this.sortBySongBtn.addEventListener('click', () => {
+        this.sortBy = 'song';
+        localStorage.setItem('auratabs_sort_by', 'song');
+        applySortUI();
+        this.renderSongsList();
+        this.libraryView.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+    if (this.sortByArtistBtn) {
+      this.sortByArtistBtn.addEventListener('click', () => {
+        this.sortBy = 'artist';
+        localStorage.setItem('auratabs_sort_by', 'artist');
+        applySortUI();
+        this.renderSongsList();
+        this.libraryView.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // Track active letter on A-Z rail during normal library scrolling
+    if (this.libraryView) {
+      this.libraryView.addEventListener('scroll', () => {
+        if (this.searchMode !== 'library') return;
+        this.updateActiveAlphaOnScroll();
+      }, { passive: true });
+    }
+
+    // Touch-scrubbing on A-Z rail (iPhone / iPad)
+    if (this.alphaIndexRail) {
+      const handleRailTouch = (e) => {
+        const touch = e.touches && e.touches[0];
+        if (!touch) return;
+        const el = document.elementFromPoint(touch.clientX, touch.clientY);
+        if (el && el.classList.contains('alpha-index-btn') && !el.classList.contains('disabled')) {
+          e.preventDefault();
+          const letter = el.dataset.letter;
+          if (letter && letter !== this.lastScrubbedLetter) {
+            this.lastScrubbedLetter = letter;
+            this.jumpToLetter(letter, true, false);
+          }
+        }
+      };
+      this.alphaIndexRail.addEventListener('touchstart', handleRailTouch, { passive: false });
+      this.alphaIndexRail.addEventListener('touchmove', handleRailTouch, { passive: false });
+      this.alphaIndexRail.addEventListener('touchend', () => {
+        this.lastScrubbedLetter = null;
+      });
+    }
 
     // Toggle Chords Used Strip
     if (this.btnToggleChordsStrip && this.songChordsStrip) {
@@ -652,22 +722,27 @@ class AuraTabsApp {
     });
   }
 
-  // --- RENDERING LIBRARY ---
+  // --- RENDERING LIBRARY (A-Z BY SONG OR ARTIST) ---
+
+  getAlphaBucket(str) {
+    const clean = String(str || '').trim().replace(/^[^a-zA-Z0-9]+/, '');
+    if (!clean) return '#';
+    const ch = clean[0].toUpperCase();
+    return (ch >= 'A' && ch <= 'Z') ? ch : '#';
+  }
 
   renderSongsList() {
     this.songsContainer.innerHTML = '';
-    
+
     let filtered = this.songs.filter(song => {
-      // Filter tab
       if (this.currentFilter === 'favorites' && !song.favorite) return false;
       if (this.currentFilter === 'acoustic' && !(song.tags && song.tags.includes('Acoustic'))) return false;
       if (this.currentFilter === 'rock' && !(song.tags && song.tags.includes('Rock'))) return false;
       if (this.currentFilter === 'easy' && !(song.tags && song.tags.includes('Easy'))) return false;
 
-      // Search query
       if (this.searchQuery) {
-        const titleMatch = song.title.toLowerCase().includes(this.searchQuery);
-        const artistMatch = song.artist.toLowerCase().includes(this.searchQuery);
+        const titleMatch = (song.title || '').toLowerCase().includes(this.searchQuery);
+        const artistMatch = (song.artist || '').toLowerCase().includes(this.searchQuery);
         const contentMatch = song.content && song.content.toLowerCase().includes(this.searchQuery);
         return titleMatch || artistMatch || contentMatch;
       }
@@ -676,59 +751,187 @@ class AuraTabsApp {
 
     if (filtered.length === 0) {
       this.emptyState.classList.remove('hidden');
+      this.renderAlphaRail(new Set());
       return;
     }
 
     this.emptyState.classList.add('hidden');
 
-    filtered.forEach(song => {
-      const card = document.createElement('div');
-      card.className = 'group bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 transition-all duration-200 cursor-pointer shadow-sm hover:shadow-md flex flex-col justify-between gap-3 relative';
-      
-      const favClass = song.favorite ? 'text-amber-400 fill-amber-400' : 'text-slate-600 hover:text-amber-400';
+    const byArtist = this.sortBy === 'artist';
 
-      card.innerHTML = `
-        <div class="flex items-start justify-between gap-2">
-          <div class="min-w-0">
-            <h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base">${song.title}</h3>
-            <p class="text-xs text-indigo-400 font-medium truncate mt-0.5">${song.artist}</p>
-          </div>
-          <button class="btn-card-fav p-1.5 -mr-1.5 -mt-1.5 rounded-lg transition-colors z-10" data-id="${song.id}">
-            <i data-lucide="star" class="w-4 h-4 ${favClass}"></i>
-          </button>
-        </div>
-
-        <div class="flex items-center justify-between text-xs text-slate-400 pt-1 border-t border-slate-800/60">
-          <div class="flex items-center gap-2">
-            ${song.key ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] font-mono text-indigo-300 font-semibold">Key: ${song.key}</span>` : ''}
-            ${song.capo ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[10px]">Capo ${song.capo}</span>` : ''}
-          </div>
-          ${song.youtube ? `
-            <span class="flex items-center gap-1 text-[11px] text-red-400 font-medium">
-              <i data-lucide="youtube" class="w-3.5 h-3.5"></i> Video
-            </span>` : ''}
-        </div>
-      `;
-
-      // Open song on click
-      card.addEventListener('click', (e) => {
-        if (e.target.closest('.btn-card-fav')) {
-          e.stopPropagation();
-          song.favorite = !song.favorite;
-          song.updatedAt = Date.now();
-          this.saveLibrary();
-          this.syncSongToCloud(song);
-          this.renderSongsList();
-          this.showToast(song.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
-          return;
-        }
-        this.openSong(song);
-      });
-
-      this.songsContainer.appendChild(card);
+    // Sort alphabetically by Artist (then Song) OR by Song (then Artist)
+    filtered.sort((a, b) => {
+      const primaryA = (byArtist ? a.artist : a.title) || '';
+      const primaryB = (byArtist ? b.artist : b.title) || '';
+      const cmp = primaryA.localeCompare(primaryB, undefined, { sensitivity: 'base', numeric: true });
+      if (cmp !== 0) return cmp;
+      const secondaryA = (byArtist ? a.title : a.artist) || '';
+      const secondaryB = (byArtist ? b.title : b.artist) || '';
+      return secondaryA.localeCompare(secondaryB, undefined, { sensitivity: 'base', numeric: true });
     });
 
+    // Group into alphabetical buckets (#, A..Z)
+    const groups = new Map();
+    filtered.forEach(song => {
+      const keyStr = byArtist ? song.artist : song.title;
+      const letter = this.getAlphaBucket(keyStr);
+      if (!groups.has(letter)) groups.set(letter, []);
+      groups.get(letter).push(song);
+    });
+
+    const orderedLetters = Array.from(groups.keys()).sort((a, b) => {
+      if (a === '#') return -1;
+      if (b === '#') return 1;
+      return a.localeCompare(b);
+    });
+
+    orderedLetters.forEach(letter => {
+      const groupSongs = groups.get(letter);
+      const section = document.createElement('div');
+      section.className = 'alpha-group space-y-2.5';
+      section.id = `alpha-group-${letter === '#' ? 'NUM' : letter}`;
+      section.dataset.letter = letter;
+
+      const header = document.createElement('div');
+      header.className = 'alpha-group-header bg-slate-950/85 border-b border-slate-800/80 py-1.5 px-1 flex items-center justify-between';
+      header.innerHTML = `
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-lg bg-indigo-600/20 border border-indigo-500/40 text-indigo-300 font-black font-mono text-sm flex items-center justify-center">${letter}</span>
+          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">${byArtist ? 'Artists' : 'Songs'} starting with ${letter}</span>
+        </div>
+        <span class="text-[11px] font-mono text-slate-500">${groupSongs.length}</span>
+      `;
+      section.appendChild(header);
+
+      const grid = document.createElement('div');
+      grid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3';
+
+      groupSongs.forEach(song => {
+        const card = document.createElement('div');
+        card.className = 'group bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 transition-all duration-200 cursor-pointer shadow-sm hover:shadow-md flex flex-col justify-between gap-3 relative';
+        const favClass = song.favorite ? 'text-amber-400 fill-amber-400' : 'text-slate-600 hover:text-amber-400';
+
+        // Emphasize Artist on top in "By Artist" mode, or Song Title on top in "By Song" mode
+        const headingHtml = byArtist
+          ? `<p class="text-xs text-indigo-400 font-bold truncate">${song.artist}</p>
+             <h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base mt-0.5">${song.title}</h3>`
+          : `<h3 class="font-bold text-slate-100 group-hover:text-indigo-300 transition-colors truncate text-sm sm:text-base">${song.title}</h3>
+             <p class="text-xs text-indigo-400 font-medium truncate mt-0.5">${song.artist}</p>`;
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              ${headingHtml}
+            </div>
+            <button class="btn-card-fav p-1.5 -mr-1.5 -mt-1.5 rounded-lg transition-colors z-10" data-id="${song.id}">
+              <i data-lucide="star" class="w-4 h-4 ${favClass}"></i>
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-slate-400 pt-1 border-t border-slate-800/60">
+            <div class="flex items-center gap-2">
+              ${song.key ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] font-mono text-indigo-300 font-semibold">Key: ${song.key}</span>` : ''}
+              ${song.capo ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[10px]">Capo ${song.capo}</span>` : ''}
+            </div>
+            ${song.youtube ? `
+              <span class="flex items-center gap-1 text-[11px] text-red-400 font-medium">
+                <i data-lucide="youtube" class="w-3.5 h-3.5"></i> Video
+              </span>` : ''}
+          </div>
+        `;
+
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.btn-card-fav')) {
+            e.stopPropagation();
+            song.favorite = !song.favorite;
+            song.updatedAt = Date.now();
+            this.saveLibrary();
+            this.syncSongToCloud(song);
+            this.renderSongsList();
+            this.showToast(song.favorite ? 'Added to Favourites ★' : 'Removed from Favourites');
+            return;
+          }
+          this.openSong(song);
+        });
+
+        grid.appendChild(card);
+      });
+
+      section.appendChild(grid);
+      this.songsContainer.appendChild(section);
+    });
+
+    this.renderAlphaRail(new Set(orderedLetters));
+    this.updateActiveAlphaOnScroll();
     lucide.createIcons({ root: this.songsContainer });
+  }
+
+  renderAlphaRail(availableSet) {
+    if (!this.alphaIndexRail) return;
+    const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
+    this.alphaIndexRail.innerHTML = '';
+
+    letters.forEach(letter => {
+      const btn = document.createElement('button');
+      const hasSongs = availableSet.has(letter);
+      btn.type = 'button';
+      btn.dataset.letter = letter;
+      btn.textContent = letter;
+      btn.className = `alpha-index-btn${hasSongs ? '' : ' disabled'}`;
+      if (hasSongs) {
+        btn.title = `Jump to ${letter}`;
+        btn.addEventListener('click', () => this.jumpToLetter(letter, true, true));
+      } else {
+        btn.disabled = true;
+      }
+      this.alphaIndexRail.appendChild(btn);
+    });
+
+    const shouldHide = this.searchMode !== 'library' || !this.playerView.classList.contains('hidden');
+    this.alphaIndexRail.classList.toggle('hidden', shouldHide);
+  }
+
+  jumpToLetter(letter, showBubble = true, smooth = true) {
+    const targetId = `alpha-group-${letter === '#' ? 'NUM' : letter}`;
+    const el = document.getElementById(targetId);
+    if (!el || !this.libraryView) return;
+
+    const topOffset = el.offsetTop - 8;
+    this.libraryView.scrollTo({ top: Math.max(0, topOffset), behavior: smooth ? 'smooth' : 'auto' });
+    this.highlightAlphaButton(letter);
+
+    if (showBubble && this.alphaScrubBubble) {
+      this.alphaScrubBubble.textContent = letter;
+      this.alphaScrubBubble.classList.add('visible');
+      if (this.alphaBubbleTimer) clearTimeout(this.alphaBubbleTimer);
+      this.alphaBubbleTimer = setTimeout(() => {
+        this.alphaScrubBubble.classList.remove('visible');
+      }, 650);
+    }
+  }
+
+  highlightAlphaButton(letter) {
+    if (!this.alphaIndexRail) return;
+    this.alphaIndexRail.querySelectorAll('.alpha-index-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.letter === letter);
+    });
+  }
+
+  updateActiveAlphaOnScroll() {
+    if (!this.libraryView || !this.songsContainer) return;
+    const groups = this.songsContainer.querySelectorAll('.alpha-group');
+    if (groups.length === 0) return;
+
+    const scrollTop = this.libraryView.scrollTop + 40;
+    let activeLetter = groups[0].dataset.letter;
+    for (const g of groups) {
+      if (g.offsetTop <= scrollTop) {
+        activeLetter = g.dataset.letter;
+      } else {
+        break;
+      }
+    }
+    this.highlightAlphaButton(activeLetter);
   }
 
   // --- OPEN & VIEW SONG ---
@@ -760,6 +963,7 @@ class AuraTabsApp {
 
     // Switch View
     this.libraryView.classList.add('hidden');
+    if (this.alphaIndexRail) this.alphaIndexRail.classList.add('hidden');
     this.playerView.classList.remove('hidden');
     this.btnBack.classList.remove('hidden');
 
@@ -779,6 +983,9 @@ class AuraTabsApp {
     this.playerView.classList.add('hidden');
     this.btnBack.classList.add('hidden');
     this.libraryView.classList.remove('hidden');
+    if (this.alphaIndexRail && this.searchMode === 'library') {
+      this.alphaIndexRail.classList.remove('hidden');
+    }
     this.renderSongsList();
   }
 
