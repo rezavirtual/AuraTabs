@@ -957,7 +957,7 @@ class AuraTabsApp {
     if (host.includes('vercel.app') || host === 'localhost' || host === '127.0.0.1') {
       return '';
     }
-    return window.AURATABS_API_BASE || 'https://aura-tabs-rezavirtual-2633.vercel.app';
+    return window.AURATABS_API_BASE || 'https://auratabs-rezavirtual-2633.vercel.app';
   }
 
   async searchOnline(query) {
