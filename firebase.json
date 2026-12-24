@@ -1,5 +1,13 @@
 {
   "auth": {
+    "authorizedDomains": [
+      "localhost",
+      "auratabs-rezavirtual.firebaseapp.com",
+      "auratabs-rezavirtual.web.app",
+      "auratabs.vercel.app",
+      "auratabs-rezavirtual-2633.vercel.app",
+      "rezavirtual.github.io"
+    ],
     "providers": {
       "emailPassword": true,
       "googleSignIn": {
@@ -7,6 +15,7 @@
         "supportEmail": "rezavirtual@gmail.com",
         "authorizedRedirectUris": [
           "https://auratabs-rezavirtual.firebaseapp.com/__/auth/handler",
+          "https://auratabs.vercel.app/",
           "https://rezavirtual.github.io/AuraTabs/"
         ]
       }
