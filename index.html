@@ -45,7 +45,7 @@
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
   
-  <link rel="stylesheet" href="styles.css?v=4.0">
+  <link rel="stylesheet" href="styles.css?v=16.0">
 </head>
 <body class="bg-slate-950 text-slate-100 h-full flex flex-col font-sans select-none antialiased overflow-hidden">
 
@@ -303,7 +303,15 @@
       </div>
 
       <!-- Song Content (Chord Sheet Scroll Area) -->
-      <div id="chord-sheet-container" class="flex-1 overflow-y-auto px-4 sm:px-8 py-6 max-w-4xl mx-auto w-full font-mono text-sm sm:text-base leading-relaxed tracking-wide select-text">
+      <div id="chord-sheet-container" class="flex-1 overflow-y-auto px-4 sm:px-8 pb-6 max-w-4xl mx-auto w-full font-mono text-sm sm:text-base leading-relaxed tracking-wide select-text">
+        <!-- Top Auto-Scroll Buffer Space so Intro & Verse 1 stay on screen while you start playing -->
+        <div id="chord-top-buffer" class="chord-top-buffer flex flex-col justify-end pb-4">
+          <div class="flex items-center gap-2 text-[10px] font-sans uppercase tracking-widest text-slate-600 select-none">
+            <span class="h-px flex-1 bg-slate-800/80"></span>
+            <span>Scroll Buffer · Start Playing ↓</span>
+            <span class="h-px flex-1 bg-slate-800/80"></span>
+          </div>
+        </div>
         <div id="chord-sheet-content" class="space-y-4 pb-48">
           <!-- Dynamically parsed chord lines go here -->
         </div>
@@ -610,11 +618,11 @@
   </div>
 
   <!-- Application Scripts with Cache Buster -->
-  <script src="chords-db.js?v=15.0"></script>
-  <script src="ug-importer.js?v=15.0"></script>
-  <script src="songs-data.js?v=15.0"></script>
-  <script type="module" src="cloud-sync.js?v=15.0"></script>
-  <script src="app.js?v=15.0"></script>
+  <script src="chords-db.js?v=16.0"></script>
+  <script src="ug-importer.js?v=16.0"></script>
+  <script src="songs-data.js?v=16.0"></script>
+  <script type="module" src="cloud-sync.js?v=16.0"></script>
+  <script src="app.js?v=16.0"></script>
 
   <script>
     // Initialize Lucide icons

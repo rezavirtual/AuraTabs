@@ -17,6 +17,11 @@ html, body {
   scroll-behavior: auto !important; /* smooth behavior interferes with frame-by-frame auto-scrolling */
 }
 
+/* Top lead-in buffer space so top chords & lyrics stay visible while starting to play */
+.chord-top-buffer {
+  height: clamp(140px, 28vh, 240px);
+}
+
 .safe-top {
   padding-top: max(0.75rem, var(--safe-top));
 }
