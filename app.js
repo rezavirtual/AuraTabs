@@ -1319,12 +1319,12 @@ class AuraTabsApp {
   // --- ONLINE INTERNET SEARCH & VERIFIED IMPORT ---
 
   getApiBase() {
-    // Use relative /api when hosted on Vercel or localhost; fallback to deployed Vercel backend from GitHub Pages
+    // Use relative /api when hosted on Vercel or localhost; use public Vercel production API from GitHub Pages
     const host = window.location.hostname;
-    if (host.includes('vercel.app') || host === 'localhost' || host === '127.0.0.1') {
+    if (host === 'auratabs.vercel.app' || host === 'localhost' || host === '127.0.0.1') {
       return '';
     }
-    return window.AURATABS_API_BASE || 'https://auratabs-rezavirtual-2633.vercel.app';
+    return window.AURATABS_API_BASE || 'https://auratabs.vercel.app';
   }
 
   normalizeForMatch(str) {
