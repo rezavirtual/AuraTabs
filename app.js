@@ -212,6 +212,8 @@ class AuraTabsApp {
     this.btnClearSearch = document.getElementById('btn-clear-search');
     this.songsContainer = document.getElementById('songs-container');
     this.emptyState = document.getElementById('empty-state');
+    this.btnEmptySearchOnline = document.getElementById('btn-empty-search-online');
+    this.emptySearchOnlineLabel = document.getElementById('empty-search-online-label');
     this.filterTabs = document.querySelectorAll('.filter-tab');
     this.countAll = document.getElementById('count-all');
     this.countFavs = document.getElementById('count-favs');
@@ -442,6 +444,13 @@ class AuraTabsApp {
     if (this.modeOnlineBtn) this.modeOnlineBtn.addEventListener('click', () => setSearchMode('online'));
     if (this.btnOnlineSearchGo) {
       this.btnOnlineSearchGo.addEventListener('click', () => this.searchOnline(this.searchInput.value.trim()));
+    }
+    if (this.btnEmptySearchOnline) {
+      this.btnEmptySearchOnline.addEventListener('click', () => {
+        const q = this.searchInput.value.trim();
+        setSearchMode('online');
+        if (q) this.searchOnline(q);
+      });
     }
 
     // Search & Filter
@@ -775,6 +784,17 @@ class AuraTabsApp {
 
     if (filtered.length === 0) {
       this.emptyState.classList.remove('hidden');
+      if (this.btnEmptySearchOnline) {
+        const q = this.searchInput ? this.searchInput.value.trim() : '';
+        if (q.length >= 2) {
+          this.btnEmptySearchOnline.classList.remove('hidden');
+          if (this.emptySearchOnlineLabel) {
+            this.emptySearchOnlineLabel.textContent = `Search Internet for "${q}"`;
+          }
+        } else {
+          this.btnEmptySearchOnline.classList.add('hidden');
+        }
+      }
       this.renderAlphaRail(new Set());
       return;
     }

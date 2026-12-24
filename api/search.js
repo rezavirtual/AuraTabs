@@ -36,6 +36,8 @@ async function searchUltimateGuitar(query) {
   const data = JSON.parse(decodeHtmlEntities(match[1]));
   const rawResults = data?.store?.page?.data?.results || [];
 
+  const qLower = query.toLowerCase().trim();
+
   return rawResults
     .filter((item) => {
       if (!item || !item.tab_url) return false;
@@ -43,19 +45,38 @@ async function searchUltimateGuitar(query) {
       const type = String(item.type || '');
       return type === 'Chords' || type === 'Ukulele Chords';
     })
-    .map((item) => ({
-      title: String(item.song_name || 'Unknown Song').trim(),
-      artist: String(item.artist_name || 'Unknown Artist').trim(),
-      rating: Number(item.rating || 0),
-      votes: Number(item.votes || 0),
-      version: Number(item.version || 1),
-      type: String(item.type || 'Chords'),
-      tonality: String(item.tonality_name || ''),
-      source: 'Ultimate Guitar',
-      url: String(item.tab_url)
-    }))
-    .sort((a, b) => (b.rating * Math.log10(b.votes + 10)) - (a.rating * Math.log10(a.votes + 10)))
-    .slice(0, 15);
+    .map((item, idx) => {
+      const title = String(item.song_name || 'Unknown Song').trim();
+      const artist = String(item.artist_name || 'Unknown Artist').trim();
+      const aLower = artist.toLowerCase();
+      const tLower = title.toLowerCase();
+
+      // Prioritize exact artist/title matches while preserving UG's own relevance order
+      let matchTier = 0;
+      if (aLower === qLower || tLower === qLower) matchTier = 3;
+      else if (aLower.startsWith(qLower) || tLower.startsWith(qLower)) matchTier = 2;
+      else if (aLower.includes(qLower) || tLower.includes(qLower)) matchTier = 1;
+
+      return {
+        title,
+        artist,
+        rating: Number(item.rating || 0),
+        votes: Number(item.votes || 0),
+        version: Number(item.version || 1),
+        type: String(item.type || 'Chords'),
+        tonality: String(item.tonality_name || ''),
+        source: 'Ultimate Guitar',
+        url: String(item.tab_url),
+        _tier: matchTier,
+        _idx: idx
+      };
+    })
+    .sort((a, b) => {
+      if (b._tier !== a._tier) return b._tier - a._tier;
+      return a._idx - b._idx;
+    })
+    .slice(0, 25)
+    .map(({ _tier, _idx, ...rest }) => rest);
 }
 
 async function searchEChords(query) {

@@ -192,8 +192,12 @@
         <div class="w-16 h-16 mx-auto rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-600">
           <i data-lucide="music" class="w-8 h-8"></i>
         </div>
-        <h3 class="text-base font-medium text-slate-400">No songs found</h3>
-        <p class="text-xs text-slate-500 max-w-xs mx-auto">Try a different search query or add a new tab to your collection.</p>
+        <h3 class="text-base font-medium text-slate-400">No songs found in My Library</h3>
+        <p class="text-xs text-slate-500 max-w-xs mx-auto">Not saved yet? Search the internet to import and verify it into your library.</p>
+        <button id="btn-empty-search-online" type="button" class="hidden mx-auto px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md transition-colors inline-flex items-center gap-2">
+          <i data-lucide="globe" class="w-4 h-4"></i>
+          <span id="empty-search-online-label">Search Internet</span>
+        </button>
       </div>
     </section>
 
@@ -622,11 +626,11 @@
   </div>
 
   <!-- Application Scripts with Cache Buster -->
-  <script src="chords-db.js?v=17.0"></script>
-  <script src="ug-importer.js?v=17.0"></script>
-  <script src="songs-data.js?v=17.0"></script>
-  <script type="module" src="cloud-sync.js?v=17.0"></script>
-  <script src="app.js?v=17.0"></script>
+  <script src="chords-db.js?v=18.0"></script>
+  <script src="ug-importer.js?v=18.0"></script>
+  <script src="songs-data.js?v=18.0"></script>
+  <script type="module" src="cloud-sync.js?v=18.0"></script>
+  <script src="app.js?v=18.0"></script>
 
   <script>
     // Initialize Lucide icons
