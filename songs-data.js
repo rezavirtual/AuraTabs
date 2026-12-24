@@ -1853,5 +1853,5474 @@ window.UG_DEFAULT_SONGS = [
       "Verified"
     ],
     "content": "[Intro]\nC Em Dm F G\n\n[Verse 1]\nC\nMalam bulan dipagar bintang\n                  G\nMakin indah jika dipandang\nG\nBagai gadis beri senyuman\n              C\nPada bujang idaman\nC\nDuhai kasih ingin dimanja\nA             Dm\nDengan cumbuan mesra\nF              C\nUntuk pelipur lara\nDm       G       C\nPenawar dik asmara\n\nMmm... mmm...\n\nC\nMalam bulan dipagar bintang\n                  G\nMakin indah jika dipandang\nG\nBagai gadis beri senyuman\n              C\nPada bujang idaman\nC\nDuhai kasih ingin dimanja\nA             Dm\nDengan cumbuan mesra\nF              C\nUntuk pelipur lara\nDm       G       C\nPenawar dik asmara\n\n[Verse 2]\nC\nMalam bulan dipagar bintang\n                 G\nTambah seri cuaca malam\nG\nMurni sungguh ciptaan Tuhan\n                    C\nBulan bintang lampu alam\nC\nAndai kata bintang menyepi\nA         Dm\nBulan tidak berseri\nF                C\nMalam menjadi sunyi\nDm          G    C\nTidak berseri lagi"
+  },
+  {
+    "id": "ug_rz_2_bqeg",
+    "title": "Isabella",
+    "artist": "ST12",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IB9qCd5_CVQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/st12/isabella-chords-915217",
+    "content": "ST 12 - Isabella\n\n[Intro: Am Dm E Am E-F-E]\n\n  Am       Dm\nisabela adalah\n           G       C\nkisah cinta dua dunia\n    Am            Dm\nmengapa kita berjumpa\n          G        E\nnamun akhirnya terpisah\n\nIntro Am Dm E Am E\n\n    Am           Dm\nterbayang lambaiannya\n           G          C\nsaatku terbakar kehangatan\n   Am      Dm\ndunia dipenuhi\n          G           E\nwarna berseri bunga cinta\n\nF              Dm   G             C\nkita yang terlena hingga musim berubah\n    Dm      G             E\nmentari menyepi menyalakan api cinta\n\n[Reff:]\n Dm      G\ndia isabella\n          C           Am\nlambang cinta dan prahara\n  Dm        G\nterpisah karena\n    F         C\nadat yang berbeda\n     Dm          G E\ncinta gugur bersama daun-daun kekeringan\n\n   Am      Dm\nhaluan hidupku\n           G         C\nterpisah dengan isabella\n    Am            Dm\nterbayang lambaiannya\n           G          E\nsaatku terbakar kehangatan\n\nF            Dm     G               C\nsiang jadi hilang ditelan kegelapan malam\nDm             G               E\nalam yang terpisah melenyapkan sebuah kisah\n\n[Interlude: Dm G C F  Dm A# E 2x]\n\n[Reff 2x]\n\n[Ending: Am Dm E Am Am-E]",
+    "updatedAt": 1798155759072
+  },
+  {
+    "id": "ug_rz_3_4u9q",
+    "title": "Just The Way You Are",
+    "artist": "Bruno Mars",
+    "key": "F",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=E-UJTGXof6Q",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bruno-mars/just-the-way-you-are-chords-970416",
+    "content": "[Intro]\n\nD         Bm7\nAh, ah ah ah\n      G            D\nAh ah ah ah, ah ah ah\n\n[Verse 1]\n\n  D\nOh her eyes, her eyes, make the stars look like they're not shining\nBm7\n Her hair, her hair, falls perfectly without her trying\nG                                        D\n She's so beautiful, and I tell her every day\n\n     D\nYeah, I know, I know when I compliment her she won't believe me\nBm7\n And it's so, it's so sad to think that she don't see what I see\nG                                             D\n But every time she asks me do I look okay, I say\n\n[Chorus]\n\n                D                   Bm7\nWhen I see your face, there's not a thing that I would change\n              G                        D\nCause you're amazing, just the way you are\n             D                      Bm7\nAnd when you smile, the whole world stops and stares for a while\n                   G                        D\nCause girl you're amazing, just the way you are, (yeah)\n\n[Verse 2]\n\nD\n Her lips, her lips, I could kiss them all day if she'd let me\nBm7\n Her laugh, her laugh, she hates but I think it's so sexy\nG                                         D\n She's so beautiful, and I tell her every day\n\n        D\nOh, you know, you know, you know I'd never ask you to change\n   Bm7\nIf perfect is what you're searching for, then just stay the same\nG                                                            D\nSo, don't even bother asking if you look okay, you know I'll say\n\n[Chorus]\n\n                D                   Bm7\nWhen I see your face, there's not a thing that I would change\n              G                        D\nCause you're amazing, just the way you are\n             D                      Bm7\nAnd when you smile, the whole world stops and stares for a while\n                   G                        D\nCause girl you're amazing, just the way you are\n\n[Interlude]\n\n            D                Bm7\nThe way you are, the way you are\n             G                        D\nGirl you're amazing, just the way you are\n\n[Chorus]\n\n                D                   Bm7\nWhen I see your face, there's not a thing that I would change\n              G                        D\nCause you're amazing, just the way you are\n             D                      Bm7\nAnd when you smile, the whole world stops and stares for a while\n                   G                        D\nCause girl you're amazing, just the way you are",
+    "updatedAt": 1798155759129
+  },
+  {
+    "id": "ug_rz_1_ln1v",
+    "title": "Im Yours",
+    "artist": "Jason Mraz",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=EkHTsc9PU2A",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jason-mraz/im-yours-chords-392130",
+    "content": "Song: I'm Yours\nArtist: Jason Mraz\n\nI watched him play this so I'm quite sure about it!\n\nOriginal key is B (capo 2nd fret) but I made it lower coz it's harder!\n\n    A   E  F#m  D   C#m  Bm\ne|--5---7---9---10---9---7--|\nB|--5---7---10--10---9---7--|\nG|--6---9---11--11---9---7--|\nD|--7---9---11--12---11--9--|\nA|--7---7---9---12---11--9--|\nE|--5---7---9---10---9---7--|\n\n[Intro]\n\nA   E   F#m   D\n\ne|-5/7-5----------5/7-4---------------------------------------5/7-5----------|\nB|-5/7-5----------5/7-5----------5/7-2----------2-2h3---------5/7-5----------|\nG|-------------------------------4/6-2----------2-2--------------------------|\nD|---------------------------------------------------------------------------|\nA|---------------------------------------------------------------------------|\nE|---------------------------------------------------------------------------|\n\n[Verse 1]\n\n     A\nWell you done done me in, you bet I felt it\n   E\nI tried to be chill but you're so hot that I melted,\n  F#m\nI fell right through the cracks,\nD\nAnd now I'm tryin' to get back...\n            A\nBefore the cool done run out, I'll be givin' it my bestest\n      E\nAnd nothing's going to stop me but divine intervention\n    F#m\nI reckon it's again my turn,\n    D\nTo win some or learn some...\n\n[Chorus 1]\n\nA                E\nBut I won't hesitate\n            F#m\nNo more, no more\n            D\nIt can not wait, I'm yours\n\nA   E   F#m   D\n\n[Verse 2]\n\nA                                   E\nWell open up your mind and see like me\n                                     F#m\nopen up your plans and then you're free\n                                     D\nlook into your heart and you'll find love love love\nA                                                          E\nListen to the music of the moment come and sing/dance with me\n                    F#m\nWe're just one big family\n                                       D                       B7\nAnd it's our God-forsaken right to be loved loved loved loved loved\n\n[Chorus 2]\n\nA               E\nSo I won't hesitate\n            F#m\nNo more, no more\n            D\nIt can not wait, I'm sure\n\n            A             E\nThere's no need to complicate\n              F#m\nOur time is short\n             D        Dmaj7\nThis is our fate, I'm yours\n\n[Adlib]\n\nA  E  F#m  C#m  D     B7    x2\n\n[Verse 3]\n\n     A\nI've been spending way too long checking my tongue in the mirror\n   E\nAnd bending over backwards just to try to see it clearer\n  F#m\nBut my breath fogged up the glass,\nD\nAnd so I drew a new face and I laughed\n            A\nI guess what I be saying is there ain't no better reason\n      E\nTo rid yourself of vanity and just go with the seasons\n    F#m\nIt's what we aim to do\n    D\nOur name is our virtue\n\n[Chorus 1]\n\nA               E\nBut I won't hesitate\n            F#m\nNo more, no more\n            D\nIt cannot wait, I'm yours\n\nA   E   F#m   D\n\n[Verse 4]\n\nA                                   E\nWell, open up your mind and see like me\n                                     F#m\nOpen up your plans and damn you're free\n                                     D             B7\nLook into your heart and you'll find the sky is yours\n\n[Outro]\n\nA               E\nSo please don't&mdash;please&mdash;don't&mdash;please don't&mdash;\n            A             E\nThere's no need to complicate\n              F#m\n'Cause our time is short\n             D        Dmaj7\nThis o&mdash;this o&mdash;this is our fate, I'm yours\n\n| /  Slide up\n| h  Hammer-on",
+    "updatedAt": 1798155759131
+  },
+  {
+    "id": "ug_rz_4_ymw0",
+    "title": "Grenade",
+    "artist": "Bruno Mars",
+    "key": "Dm",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=SR6iYWJxHqs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bruno-mars/grenade-chords-993953",
+    "content": "[Verse 1]\nDm\nEasy come, easy go,\nDm\nThat's just how you live, oh,\nAm\nTake, take, take it all,\nAm\nBut you never give.\nDm\nShould've known you was trouble\nDm\nFrom the first kiss,\n         Am\nHad your eyes wide open.\nA7 N.C.\n  Why were they open?\n\n[Refrain]\nDm\nGave you all I had and you tossed it in the trash,\n     Am\nYou tossed it in the trash, you did.\n    Dm\nTo give me all your love is all I ever asked, 'cause\nBb                    A N.C.\n  What you don't understand is\n\n[Chorus]\n                Dm         Bb    F\nI'd catch a grenade for ya yeah, yeah\n         C         Dm           Bb    F\nThrow my hand on a blade for ya yeah, yeah\n            C            Dm         Bb    F\nI'd jump in front of a train for ya yeah, yeah\n             C       Dm         Bb    F\nYou know I'd do anything for ya yeah, yeah\n    C           Bb                  C\nOh, oh, I would go through all this pain,\n       F               A           Dm\nTake a bullet straight through my brain!\nC               Bb\nYes, I would die for ya, baby,\nA N.C.\n   But you won't do the same.\n\n[Interlude]\nDm  Dm  Am  Am\n          No, no no\n\n[Verse 2]\nDm\nBlack, black, black and blue, beat me 'til I'm numb,\n          Am\nTell the devil I said \"hey\" when you get back to where you're from.\nDm\nMad woman, bad woman, that's just what you are,\n               Am                            A7 N.C.\nYeah, you'll smile in my face then rip the brakes out my car\n\n[Refrain]\nDm\nGave you all I had and you tossed it in the trash,\n     Am\nYou tossed it in the trash, yes you did.\n    Dm\nTo give me all your love is all I ever asked, 'cause\nBb                    A N.C.\n  What you don't understand is\n\n[Chorus]\n                Dm         Bb    F\nI'd catch a grenade for ya yeah, yeah\n         C         Dm           Bb    F\nThrow my hand on a blade for ya yeah, yeah\n            C            Dm         Bb    F\nI'd jump in front of a train for ya yeah, yeah\n             C       Dm         Bb    F\nYou know I'd do anything for ya yeah, yeah\n    C           Bb                  C\nOh, oh, I would go through all this pain,\n       F               A           Dm\nTake a bullet straight through my brain!\nC               Bb\nYes, I would die for ya, baby,\nA N.C.\n   But you won't do the same.\n\n[Bridge]\nGm\n  If my body was on fire,\nDm\n  Ooh, you'd watch me burn down in flames.\nGm\n  You said you loved me, you're a liar,\n            A\n'cause you never, ever, ever did, baby!\n\nDm  Dm  Bb      A N.C.\n           But, darling\n\n[Chorus]\n                      Dm         Bb    F\nI'd still catch a grenade for ya yeah, yeah\n         C         Dm           Bb    F\nThrow my hand on a blade for ya yeah, yeah\n            C            Dm         Bb    F\nI'd jump in front of a train for ya yeah, yeah\n             C       Dm         Bb    F\nYou know I'd do anything for ya yeah, yeah\n    C           Bb                  C\nOh, oh, I would go through all this pain,\nF               A                   Dm\n  Take a bullet straight through my brain!\nC               Bb\nYes, I would die for ya, baby,\nA N.C.\n   But you won't do the same.\n\n[Outro]\nDm  Dm\n       No, you won't do the same\nAm  Am\n       You wouldn't do the same\nDm  Dm\n  Ooh, you'd never do the same\nAm  Am\n   No no no no",
+    "updatedAt": 1798155759144
+  },
+  {
+    "id": "ug_rz_9_lp5v",
+    "title": "See You Again",
+    "artist": "Charlie Puth",
+    "key": "Gm",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=oLbG1HmfBIk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/charlie-puth/see-you-again-chords-2567316",
+    "content": "To listen to the song go to this link https://www.youtube.com/watch?v=oLbG1HmfBIk\n\n[Verse]\n             Em   G       C          G\nIt's been a long day without you my friend,\n         Em          G                C        G\nand I'll tell you all about it when I see you again.\n              Em  G        C          G\nWe've come a long way from where we began.\n        Em          G                C        G\nOh I'll tell you all about it when I see you again.\n\nEm                          G\nWhy do you have to leave so soon?\nC                  G\nWhy do you have to go?\nEm                 G               C              G\nWhy do you have to leave me when I needed you the most?\nEm                               G                       C    G\nCause I don't really know how to tell ya without feeling much worse.\nEm                 G                     C            G\nI know you're in a better place but it's always gonna hurt.\nEm     G  C                          G\nCarry on, give me all the strength I need.\nEm G   C G\nTo carry on.\n\n[Chorus]\n              Em   G       C          G\nIt's been a long day without you my friend,\n         Em          G                C        G\nand I'll tell you all about it when I see you again.\n              Em  G        C          G\nWe've come a long way from where we began.\n        Em          G                C        G\nOh I'll tell you all about it when I see you again.\n\n[Interlude]\nEm  G  C  G\nEm  G  C  G\n\n[Verse]\nEm              G\nHow do I breath without ya?\nC          G\nFeeling so cold.\nEm              G                 C                   G\nI'll be waiting right here for ya till the day you're home.\nEm     G  C                          G\nCarry on, give me all the strength I need.\nEm G   C G\nTo carry on.\n           C       G      D      C            G            D\nSo let the light guide your way, hold every memory as you go.\n          C           G G    Em C   G     D  C\nAnd every road you take will always lead you home.\nD G\nuhhhhoooo\n\n[Chorus]\n             Em   G       C          G\nIt's been a long day without you my friend,\n         Em          G                C        G\nand I'll tell you all about it when I see you again.\n              Em  G        C          G\nWe've come a long way from where we began.\n         Em         G                 C        G\nOh I'll tell you all about it when I see you again, when I see you again.\n        C       G     G\nWhen I see you again, see you again.\n        C       G\nWhen I see you again",
+    "updatedAt": 1798155759431
+  },
+  {
+    "id": "ug_rz_5_2ssf",
+    "title": "The Lazy Song",
+    "artist": "Bruno Mars",
+    "key": "B",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=fLexgOxsZu0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bruno-mars/the-lazy-song-chords-999755",
+    "content": "[Chorus 1]\n\nG                  D         C\nToday I don't feel like doing anything\nG            D        C\nI just wanna lay in my bed\nG                       D\nDon't feel like picking up my phone\nC\nSo leave a message at the tone\nG                       B7        C\nCause today I swear I'm not doing anything\n\n[Verse 1]\n\n              G                   D\nUh, I'm gonna kick my feet up and stare at the fan\nC\nTurn the TV on, throw my hand in my pants\nG              D          C\nNobody's gonna tell me I can't, nah\n        G                           D\nI'll be loungin' on the couch, just chillin' in my snuggie\nC\nClick to MTV so they can teach me how to dougie\n      G            D              C\nCause in my castle I'm the freakin man\n\n[Pre-Chorus 1]\n\n       Am\nOh oh, yes I said it\nBm\nI said it\nC                 D\nI said it cause I can\n\n[Chorus 2]\n\nG                  D         C\nToday I don't feel like doing anything\nG            D        C\nI just wanna lay in my bed\nG                       D\nDon't feel like picking up my phone\nC\nSo leave a message at the tone\nG                       B7\nCause today I swear I'm not doing anything\nC\nNothing at all\nG       D\nOoh hoo ooh hoo\nC\nHoo ooh ooh, nothing at all\nG       D\nOoh hoo ooh hoo\nC\nHoo ooh ooh\n\n[Verse 2]\n\nG                              D\nTomorrow I'll wake up, do some P90X\nC\nMeet a really nice girl, have some really nice sex\nG                      D              C\nAnd she's gonna scream out, \"this is great\" (Oh my god, this is great)\nG                              D\nI might mess around and get my college degree\nC\nI bet my old man will be so proud of me\nG                   D           C\nI'm sorry pops, you just have to wait\n\n[Pre-Chorus 2]\n\n       Am\nOh oh, yes I said it\nBm\nI said it\nC                 D\nI said it cause I can\n\n[Chorus 3]\n\nG                  D         C\nToday I don't feel like doing anything\nG            D        C\nI just wanna lay in my bed\nG                       D\nDon't feel like picking up my phone\nC\nSo leave a message at the tone\nG                       B7       C\nCause today I swear I'm not doing anything\n\n[Bridge]\n\n      Am                 D\nNo, I ain't gonna comb my hair\n        Em\nCause I ain't going anywhere\nAm          D          Em\nNo no no no no no no no nooo\n          Am                  D\nI'll just strut in my birthday suit\n    Em\nAnd let everything hang loose\nAm                  D                   Em\nYeah yeah yeah yeah yeah yeah yeah yeah yeahhh\n\n[Chorus 4]\n\n     G                  D         C\nOhh, today I don't feel like doing anything\nG            D        C\nI just wanna lay in my bed\nG                       D\nDon't feel like picking up my phone\nC\nSo leave a message at the tone\nG                       B7\nCause today I swear I'm not doing anything\n C\nNothing at all\nG       D\nOoh hoo ooh hoo\nC\nHoo ooh ooh, nothing at all\nG       D\nOoh hoo ooh hoo\nC\nHoo ooh ooh\n           G\nNothing at all",
+    "updatedAt": 1798155759449
+  },
+  {
+    "id": "ug_rz_10_7jkh",
+    "title": "Aisyah",
+    "artist": "Projector Band",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/projector-band/aisyah-chords-1998535",
+    "content": "Am F- E\nAm F- E\n\n[Intro]\nAm Dm G C F Dm E\nLalaalala\n\n[Verse]\nAm                Dm\nMula mula mula ku happy\nG                 C\nTiba-tiba dia sakitkan hatiku\nF                 Dm\nTak apalah terima kasihlah jadi\nE\nkekasihku\n\nAm                Dm\nSatu dua tiga ku cintamu\nG                 C\nKau hanya satu menjadi kekasihku\nF                 Dm\nBerjanjilah padaku sayangku\nE\nKau akan setia\n\n[Chorus]\n    Am\nAishah\n              Dm                G\nJangan ragu-ragu dengan cinta ini\n              C                 F\nJangan kau ragu-ragu ku jadi kekasihmu\nDm\nPercaya padaku\nE\nKu akan jadi yang terbaik untuk cintamu\n\n    Am\nAishah\n              Dm            G\nAku sayang kamu aku rindu kamu\n              C                      F\nTidur malamku sentiasaku mimpikan kamu\n              Dm\nKau hanya milikku untuk selamanya\nE                            Am\nAku sayang ku rindu aku cintamu\n\nDm G C F Dm E\n\nAm                  Dm\nMula mula mula ku happy\nG                   C\nTiba-tiba dia sakitkan hatiku\nF                   Dm\nTak apalah terima kasihlah jadi\nE\nkekasihku\n\nAm                   Dm\nSatu dua tiga ku cintamu\nG                   C\nKau hanya satu menjadi kekasihku\nF                   Dm\nBerjanjilah padaku sayangku\nE\nKau akan setia\n\n    Am\nAishah\n              Dm                G\nJangan ragu-ragu dengan cinta ini\n              C                 F\nJangan kau ragu-ragu ku jadi kekasihmu\nDm\nPercaya padaku\nE\nKu akan jadi yang terbaik untuk cintamu\n\n    Am\nAishah\n              Dm            G\nAku sayang kamu aku rindu kamu\n              C                      F\nTidur malamku sentiasaku mimpikan kamu\n              Dm\nKau hanya milikku untuk selamanya\n\n    Am\nAishah\n              Dm                G\nJangan ragu-ragu dengan cinta ini\n              C                 F\nJangan kau ragu-ragu ku jadi kekasihmu\nDm\nPercaya padaku\nE\nKu akan jadi yang terbaik untuk cintamu\n\n    Am\nAishah\n              Dm            G\nAku sayang kamu aku rindu kamu\n              C                      F\nTidur malamku sentiasaku mimpikan kamu\n              Dm\nKau hanya milikku untuk selamanya\n\nE                            Am\nAku sayang ku rindu aku cintamu\n\nAm Dm G C F Dm E\nLalaalala",
+    "updatedAt": 1798155760792
+  },
+  {
+    "id": "ug_rz_6_26lu",
+    "title": "I Do",
+    "artist": "Colbie Caillat",
+    "key": "",
+    "capo": "7 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/colbie-caillat/i-do-chords-1028437",
+    "content": "I DO &ndash; Colbie Caillat\n\nStandard tuning\nCapo on 7th fret!\n\n    D = xx0232   A7 = x02020   A7* = x02023\n    A = x02220   Em = 022000   F#7 = 242322\n    G = 320033   Bm = x24432    Gm = 355333\nDsus4 = xx0233\n[www.ultimate-guitar.com] [profile.ultimate-guitar.com/Kengus]\n\n[Intro]\n\nD  A  D  G  D Dsus4 D A7\n\n[Verse 1]\n\n     D                 G\nIt's always been about me myself and I\nEm                               A\n    I thought relationships were nothing but a waste of time\nD                       G\n   I never wanted to be anybody's other half\nEm                     A\n    I was happy saying I'd a love that wouldn't last\nBm                    D                  G\nThat was the only way I knew 'til I met you\nA7*\n      You make we wanna say\n\n[Chorus]\n\n  D           G                 Em      A\nI do, I do, I do do do do do do do doo\n        D           G                 Em      A\nYeah, I do, I do, I do do do do do do do doo\n       Bm                               D\n'Cause every time before it's been like maybe yes and maybe no\nG                        A\n   I can live without it,   I could let it go\nBm              D           Em\nOoh, what did I get myself into?\nA7*                        D       A     D     G     D Dsus4 D A7\n    You make we wanna say I do, I do, I do, I do, I do,      I do\n\n[Verse 2]\n\nD                  G\nTell me is it only me, do you feel the same\nEm                            A\n   You know me well enough to know that I'm not playing games\nD                          G\n  I promise I won't turn around and I won't let you down\nEm                          A\n   You can trust I've never felt it like I feel it now\nBm                            D                      G\nBaby there's nothing, there's nothing we can't get through\nA7*\n      So can we say\n\n[Chorus]\n\n  D          G                 Em      A\nI do, I do I do do do do do do do doo\n           D           G                 Em      A\nOh baby, I do, I do, I do do do do do do do doo\n       Bm                               D\n'Cause every time before it's been like maybe yes and maybe no\nG                         A\n   I won't live without it,  I won't let it go\nBm              D            Em\nWhat more can I get myself into?\nA7*\n    You make we wanna say\n\n[Bridge]\n\nEm             A\nMeet my family, how's your family?\nF#7             Bm\n    Ooh, can we be a family?\nEm                           A                       Bm  A  G\n   And when I'm eighty years old I'm sitting next to you\nGm\n   And will remember when we said\n\n[Chorus]\n\n   D          G                 Em     A\nI do, I do, I do do do do do do do doo\n            D          G                 Em      A\nOh baby, I do, I do, I do do do do do do do doo\n       Bm                               D\n'Cause every time before it's been like maybe yes and maybe no\nG                             A\n   No I won't live without it,   I won't let us go\nBm                     D             Em\nJust look at what we got ourselves into\nA7*                        D       A     D     G Gm  D Dsus4 D A7\n    You make we wanna say I do, I do, I do, I do, I do,      I do\n      D\nLove you.\n\nComment, rate, appreciate!",
+    "updatedAt": 1798155760792
+  },
+  {
+    "id": "ug_rz_8_7097",
+    "title": "Dance Monkey",
+    "artist": "Tones And I",
+    "key": "F#m",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/tones-and-i/dance-monkey-chords-2787730",
+    "content": "* = hold a single strum and don't follow the strumming pattern - listen to the song for a better\n    understanding.\n\n[Intro]\nF#m D E C#m\n\n[Verse 1]\nN.C.      F#m                            D\nThey say, Oh, my God, I see the way you shine\n          E                                     C#m\nTake your hand, my dear, and place them both in mine\n              F#m                                  D\nYou know, you stopped me dead while I was passing by\n           E*                               C#m\nAnd now I beg to see you dance just one more time\n\n[Pre-Chorus]\n       F#m                              D\nOoh, I see you, see you, see you every time\n             E                 C#m\nAnd oh, my I-I, I-I like your style\n         F#m                              D\nYou, you make me, make me, make me wanna cry\n           E                                  N.C.\nAnd now I beg to see you dance just one  more time\n\n[Chorus]\nN.C.      F#m                                            D\nSo I say dance for me, dance for me, dance for me, oh-oh-oh\n         E                                   C#m\nI never seen anybody do the things you do before\n         F#m                                          D\nThey say move for me, move for me, move for me, ay-ay-ay\n                  E                              C#m\nAnd when you're done I'll make you do it all again\n\n[Verse 2]\n       F#m                             D\nI said, oh, my God, I see you walking by\n         E                                   C#m\nTake my hands, my dear, and look me in my  eyes\n             F#m                                 D\nJust like a monkey I've been dancing my whole life\n              E                                    C#m\nAnd you just beg to see me dance just one  more time\n\n[Pre-Chorus]\n     F#m                             D\nOh, I see you, see you, see you every time\n          E                     C#m\nAnd oh, my, I, I, I, I like your style\n         F#m                              D\nYou, you make me, make me, make me wanna cry\n           E                                    N.C.\nAnd now I beg to see you dance just one more time\n\n[Chorus]\nN.C.     F#m                                             D\nSo I say dance for me, dance for me, dance for me, oh-oh-oh\n            E                                   C#m\nI've never seen anybody do the things you do before\n         F#m                                          D\nThey say move for me, move for me, move for me, ay-ay-ay\n                  E                              C#m\nAnd when you're done I'll make you do it all again\n\n[Chorus]\nN.C.     F#m                                             D\nThey say dance for me, dance for me, dance for me, oh-oh-oh\n            E                                   C#m\nI've never seen anybody do the things you do before\n         F#m                                          D\nThey say move for me, move for me, move for me, ay-ay-ay\n                  E                              C#m\nAnd when you're done I'll make you do it all again\n\n[Bridge]\nF#m         D        E\nOoh (all again, all again)\n     C#m\nWoah-oh, woah-oh, oh\nF#m         D        E\nOoh (all again, all again)\n N.C.\nAh ah, ah ah, ay\n\n[Chorus]\nN.C.     F#m                                             D\nThey say dance for me, dance for me, dance for me, oh-oh-oh\n            E                                   C#m\nI've never seen anybody do the things you do before\n         F#m                                          D\nThey say move for me, move for me, move for me, ay ay ay\n                  E                              C#m\nAnd when you're done I'll make you do it all again\n\n[Chorus]\nN.C.     F#m                                             D\nThey say dance for me, dance for me, dance for me, oh-oh-oh\n            E                                   C#m\nI've never seen anybody do the things you do before\n         F#m                                          D\nThey say move for me, move for me, move for me, ay ay ay\n                  E                              C#m\nAnd when you're done I'll make you do it all again\n\n[Outro]\nN.C.\nAll again",
+    "updatedAt": 1798155760792
+  },
+  {
+    "id": "ug_rz_11_9b77",
+    "title": "Always",
+    "artist": "Bon Jovi",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bon-jovi/always-chords-194951",
+    "content": "[Intro]\nE A C#m B A (A)\n\n[Verse 1]\nC#m\n   This Romeo is bleeding\nB\n  But you can't see his blood\nA\n  It's nothing but some feelings\n          G#m  G#m\nThat this old dog\n       A  B\nKicked up\n\n[Verse 2]\nC#m\n   It's been raining since you left me\n          B\nNow I'm drowning, in the flood\nA\n  You see I've always been a fighter\n     G#m        G#m\nBut without you\n         A  B\nI'd give up\n\n[Pre-chorus 1]\nC#m\n   Now I can't sing a love song\n          B\nLike the way it's meant to be\n         A\nWell I guess I'm not that good anymore\n     B     B          A B\nBut baby that's just me\n\n[Chorus 1]\n E\nYeah...I\n      B\nWill love you\n   F#m\nBaby\nC#m B       E\nAlways, and I'll be there\n   B           A\nForever and a day\nC#m B\nAlways\nE\nI'll be there\nTill the stars don't shine\n          B\nTill the heavens burst\nAnd the words don't rhyme\n         A\nI know when I die\nYou'll be on my mind\n          B    B\nAnd I'll love you\nA B C#m A A A B\nAlways\n\n[Verse 3]\n         C#m\nNow the pictures that\nYou left behind\n          B\nAre just memories\nFrom a different life\n           A\nSome that made us laugh\nSome that made us cry\n          G#m     G#m\nOne that made you\n         A       B\nHave to say goodbye\n\n[Verse 4]\n          C#m\nWhat I'd give to run my fingers\nThrought your hair\nB\n  Touch your lips\nTo hold you near\n          A\nWhen you say your prayers\nTry to understand\n      G#m     G#m\nI've made mistakes\n     A      B\nI'm just a man\n\n[Pre-chorus 2]\n         C#m\nWhen he holds you close\nWhen he pulls your near\n         B\nWhen he says the words\nYou've been needing to hear\n        A\nI wish, I was him\n'Cause these words are mine\n    B      B\nTo say to you\n         A       B\nTill the end of time\n\n[Chorus 2]\n E\nYeah...I\n      B\nWill love you\n   F#m\nBaby\nC#m B       E\nAlways, and I'll be there\n   B           A\nForever and a day\nC#m B\nAlways\n\n[Bridge]\nD                     G\n  If you told me to cry for you\n A\n  I could\nD                    G       A\n  If you told me to die for you\n   Bm\nI would\n        A          G\nTake a look at my face\n           D/F#          A\nThere's no price I won't pay\n    A\nTo say these words to you\n\n[Solo]\nE B F#m C#m B E B A B B A B\n\n[Outro]\n           A\nWell there ain't no luck\nIn these loaded dice\n     B\nBut baby if you give me just one more try\n        C#m\nWe can pack up our own dreams and our own lives\n           B\nWe'll find a place\n  A A                 B B\nWhere the sun still shines\n\n[Chorus 3]\n E\nYeah...I\n      B\nWill love you\n   F#m\nBaby\nC#m B       E\nAlways, and I'll be there\n   B           A\nForever and a day\nC#m B\nAlways\nE\nI'll be there\nTill the stars don't shine\n          B\nTill the heavens burst\nAnd the words don't rhyme\n         A\nI know when I die\nYou'll be on my mind\n          B    B\nAnd I'll love you\nA B E*\nAlways\n\n[Outro]\nE B C#m B A\n(Repeat x4, fading out)\n\n[Vocalisation in Outro]\nAlways\nOh baby, who do you love?\nBaby, who do you love?\nOh baby, who do you love?\nCome on...\nOh Ooohh, yeah, yeah...\nOh, yeah yeah yeah yeah yeah yeah...\n\nTranscrito por Rafael Librenz\nlibrenz@gmail.com\nLocal: Iju&iacute;, RS, Brasil\nData: Agosto/2003",
+    "updatedAt": 1798155760793
+  },
+  {
+    "id": "ug_rz_7_jkdn",
+    "title": "Aqilah",
+    "artist": "Floor 88",
+    "key": "Am",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/floor-88/aqilah-chords-2348943",
+    "content": "*capo 3th original version*\nchords by Dany Delezra Daut\n\n[Verse 1]\n              Am\nIni sambungannya cerita si Zalikha\n                Am                    E\nBukan tentang dia tentang adik tirinya\n                G\nApa yang ku tahu nama dia Aqilah\n              E                  Am  E\nSemangat hatiku mencuba kali kedua (HAH!)\n\n[Verse 2]\n          Am\nRambut ikal mayang hitam manis orangnya\n                Am                   E\nSekali ku pandang berdesup aku tergoda\n            G\nBagaimana aku ingin mendapatkannya\n             E                       Am\nFikiran celaru dan hati tak tentu arah\n\n[Pre-Chorus]\n                Dm             G\nBenar kata mereka mabuk bercinta\n             Am\nAkan lupa semuanya\n             Dm              F\nMandi tak basah, tidur tak lena\n              E\nMakan tak berselera! Uo oh oh oh oo.. :p\n\n[Chorus]\n       Am\nOh Aqilah cinta hatiku\n       Am                 G\nOh Aqilah I said I love you\n       G\nOh Aqilah tolonglah aku\n        E              Am E\nTerima ku jadi kekasihmu\n\n        Am\nOh Aqilah dengarkan aku\n       Am                 G\nHati ini hanya untuk dirimu\n       G\nOh Aqilah percayalah kataku\n       E                   Am\nHati ini dah tertulis namamu\n\n       F            G        Am\nBelahlah dada dan lihat hatiku\n      F          G         Am\nSucinya cintaku kepada kamu\n\n[Music]\nF\n(Aqilah... Aqilah...)\nAm\n(Aqilah... Aqilah...)\n\nDm G E\nDm G E\n\n[Pre-Chorus]\n                Dm             G\nBenar kata mereka mabuk bercinta\n             Am\nAkan lupa semuanya\n             Dm              F\nMandi tak basah, tidur tak lena\n              E          E#\nMakan tak berselera!! WUOOHH!!\n\n[Chorus]\n       A#m\nOh Aqilah cinta hatiku\n       A#m                G#\nOh Aqilah I said I love you\n       G#\nOh Aqilah tolonglah aku\n        F              A#m F\nTerima ku jadi kekasihmu\n\n        A#m\nOh Aqilah dengarkan aku\n       A#m                G#\nHati ini hanya untuk dirimu\n       G#\nOh Aqilah percayalah kataku\n       F                   A#m\nHati ini dah tertulis namamu\n\n       F#           G#       A#m\nBelahlah dada dan lihat hatiku\n      F#         G#        A#m\nSucinya cintaku kepada kamu!\n\nn.c\n-TERIMAH KASIH-\ncontact ig @danyezra",
+    "updatedAt": 1798155760793
+  },
+  {
+    "id": "ug_rz_15_2xru",
+    "title": "Biar Putih Tulang",
+    "artist": "Dinamik",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=hwgGDtJ2TuI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dinamik/biar-putih-tulang-chords-1504738",
+    "content": "Dm\n  Langkah terhenti\n    C                Dm\n  degup jantung berderai\nDm\n  Terus menanti\n    C           Dm\n  seribu tahun lagi\n\nGm          C            F      Dm\n  Rela aku begini dalam suasana yang sepi\nGm             C             A             Dm\n  Walaupun tersembunyi di malam gelap gelita\n\nDm\n  Mendung hadiri\n     C               Dm\n  bumbung telah ku bina\nDm\n  Yakin diriku\n    C               Dm\n  tahu engkau menjelma\n\nGm            C\n  Terbakar dalam hujan\n      F          Dm\n  mustahil bagi diriku\nGm              C\n  Banjir dalam kemarau\n         A           Dm\n  takdir yang akan memastikan\n\n   Dm       Gm        A              Dm\n***Hajat di hatiku ingin mencapai bintang\n  A             Dm    A             Dm\n  Biar beribu batu, daya aku tak mampu\n  Dm        Gm\n  Patah pujangga\n               Dm                  Bb\n  biar putih tulang, jangan putih mata\n          A\n  dan kecewa\n  Dm        G                 Dm\n  Biar pun hilang, ke mana pun jua\n                Bb              A\n  namun semangatku tetap bersamamu\n\nrepeat from ***",
+    "updatedAt": 1798155761411
+  },
+  {
+    "id": "ug_rz_14_ld0b",
+    "title": "Tak Suka Tak Apa",
+    "artist": "Screen",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=-BxqYAmkd70",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/screen/tak-suka-tak-apa-chords-2544348",
+    "content": "[Intro]\nAm E F C Dm Am F E\n\n[Verse 1]\n\nAm                        G\nJikalau orang tak suka tak apa\nDm                               Am\nTapi janganlah kau mengata\nDm                   Am\nSudah menjadi adat di dunia\nF                                              E\nAda rupa dan berharta orang suka\n\n[Verse 2]\n\nAm                         G\nJikalau orang tak suka tak apa\nDm                               Am\nBiarlah ku mengundur diri\nDm                        Am\nMungkin kau rasa aku tak sepadan\n  F              E\nDengan dirimu\n\n[Chorus 1]\n\nDm          G\nKu sedar diri ini\nC                                F\nAku hanyalah insan biasa\nDm                          E\nTapi aku ada harga diri\n\n[Chorus 2]\n\n          Am                    Dm\nWalaupun terguris hati ini\n    G                         C\nHingga menitis air mata\n   F                                 E\nNamun semuanya tak bererti\nAm\nBagimu....\n\n[Chorus 3]\n\nAm                                          Dm\nWaktu orang suka semuanya indah\nG                                                 C\nWaktu dah tak suka oh ada-ada saja\nF\nSukarnya nak ku temui\n  E                                 Am      E\nCinta yang sejati dan bahagia..........\n\n[Last Verse]\n\nAm                        G\nJikalau orang tak suka tak apa\nDm                             Am\nTuhan masih menyayangiku\nDm              Am\nMoga suatu hari akan tiba\nF                                  E\nJodoh buatku dengan insan\n           Am\nYang ikhlas cintanya\n\n[Solo]\nDm G C F Dm F E Am B C G Am E Am G Dm Am Dm Am F E",
+    "updatedAt": 1798155761451
+  },
+  {
+    "id": "ug_rz_16_29hz",
+    "title": "Antara Gadis",
+    "artist": "Dinamik",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=WdUQI1GARWc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dinamik/antara-gadis-chords-1878360",
+    "content": "[Intro]\nAm D G C\nAm B Em Em\n\n[Verse 1]\n    Em               Am\nAntara gadis yang ku temui\n      D             G\nKau saja kini dalam renungan\n        C             Am\nMungkin kerana dengan senyuman\n   C         B\nTerpegun diriku ...\n\n[Verse 2]\n    Em           Am\nKetika bayu mencium pipi\n    D           G\nSuria pula terasa hati\n    C                Am\nKerana dikau sungguh rupawan\n   B         Em\nTerpaku diriku\n\n[Chorus]\n       B             Em\nMengapakah kau melangkah pergi\n       B            Em\nKetika ku masih perlu\n        B          Em\nMenatap wajahmu kali akhir\n           B           Em\nDan lantas menyelam rindu\n\n       Am   D            G     C\nAntara bebunga yang menyeri hidup\nAm     B    Em\nKau jadi ratu\n       Am   D            G     C\nAntara delima yang menyinar lama\nAm     B    Em\nKau berkilauan\n\n[Solo]\nEm Am D G\nC Am F# B\nEm Am D G",
+    "updatedAt": 1798155761489
+  },
+  {
+    "id": "ug_rz_13_5uak",
+    "title": "Human",
+    "artist": "Christina Perri",
+    "key": "",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=r5yaoMjaAmE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/christina-perri/human-chords-1433388",
+    "content": "www.liveloveguitar.com\n\nSTANDARD TUNING w/\nCAPO ON 1\n\nDsus4 [x20233]\n(*single strums)\n\n[Intro]\n\nG* Dsus4* Cadd9*\n\n[Verse]\n\nG*    Dsus4*  Cadd9*\nI can hold my breath\nG*    Dsus4*  Cadd9*\nI can bite my tongue\nG           Dsus4            Cadd9\nI can stay awake for days if that's what you want\nG       Dsus4  Cadd9\nBe your number one\n\nG     Dsus4  Cadd9\nI can fake a smile\nG     Dsus4   Cadd9\nI can force a laugh\nG               Dsus4            Cadd9\nI can dance and play the part if that's what you ask\nG        Dsus4 Cadd9\nGive you all I am\n\n[Pre-Chorus]\n\n      Em7\nI can do it\n      Dsus4\nI can do it\n      Cadd9\nI can do it\n\n[Chorus]\n\n             Em7  Cadd9\nBut I'm only human\n      G                 Dsus4\nAnd I bleed when I fall down\n         Em7  Cadd9\nI'm only human\n      G                 Dsus4\nAnd I crash and I break down\n                 Em7                Cadd9\nYour words in my head, knives in my heart\n             G                   Dsus4\nYou build me up and then I fall apart\n         Em7 Cadd9 G Dsus4 Cadd9\nI'm only huma--------------n\n\n[Verse]\n\nG     Dsus4   Cadd9\nI can turn it on\nG    Dsus4  Cadd9\nBe a good machine\nG              Dsus4               Cadd9\nI can hold the weight of worlds if that's what you need\nG       Dsus4 Cadd9\nBe your every-thing\n\n[Pre-Chorus]\n\n      Em7\nI can do it\n      Dsus4\nI can do it\n         Cadd9\nI'll get through it\n\n[Chorus]\n\n             Em7  Cadd9\nBut I'm only human\n      G                 Dsus4\nAnd I bleed when I fall down\n         Em7  Cadd9\nI'm only human\n      G                 Dsus4\nAnd I crash and I break down\n                 Em7                Cadd9\nYour words in my head, knives in my heart\n             G                   Dsus4\nYou build me up and then I fall apart\n         Em7 Cadd9 G Dsus4 Cadd9\nI'm only huma--------------n\n\n[Post-Chorus]\n\n         Em7\nI'm only human\n         Dsus4\nI'm only human\n             Cadd9        G* Dsus4* Cadd9*\nJust a little huma--------n\n\n[Bridge]\n\nG*    Dsus4*  Cadd9*\nI can take so much\n G*       Dsus4* Cadd9*\n'Til I've had   enough\n\n[Chorus]\n\n               Em7  Cadd9\nCause I'm only human\n      G                 Dsus4\nAnd I bleed when I fall down\n         Em7  Cadd9\nI'm only human\n      G                 Dsus4\nAnd I crash and I break down\n                 Em7                Cadd9\nYour words in my head, knives in my heart\n             G                   Dsus4\nYou build me up and then I fall apart\n         Em7 Cadd9 G Dsus4 Cadd9\nI'm only huma--------------n\n\nwww.liveloveguitar.com",
+    "updatedAt": 1798155761495
+  },
+  {
+    "id": "ug_rz_12_wzc0",
+    "title": "Meraung",
+    "artist": "New Boyz",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=EoVeeirUoS4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/new-boyz/meraung-chords-1875889",
+    "content": "[Intro]\nA Dm A Dm F# G# C#\n\n[Verse 1]\nF#m         Bm\nMenggigil tubuh ini\nE              A\nMelihat kau bersamanya\nD                Bm\nTergamam aku tak terkata\nC#\nMeraung di jiwa\n\n[Verse 2]\nF#m        Bm\nPuas ku pertahankan\nE            A\nCinta kita sejak dulu\nD\nTapi sayang\n      Bm\nSikit pun tidak\nC#\nMenghargai cintaku\n\n[Verse 3]\nF#m   Bm\nSia-sia saja\n  E             A        F#m\nPengorbanan dan kesetiaanku ini\nBm                 C#\nKu sangka kau permata\n        F#m         F#\nRupanya duri paling berbisa\n\n[Verse 4]\nBm            E\nKu pasrah dan berdoa\nA            F#m\nSemoga tabah jiwaku\nBm         D\nOh&hellip; tetapi bagaimana\n       C#\nNak ku lawan jiwa yang siksa\n\n[Chorus]\nF#m                 Bm\nKe mana arah hendak ku tuju\nE                 A\nBila hatiku rindu padamu\nD                  Bm\nHendakku cari tapi tak guna\n      C#               F#m\nKau bahagia dengan si dia\n\nF#m              Bm\nDikamar sepi aku termenung\nE                      A\nTerbayang bayang kenangan kita\nD\nTidak ku sangka kau\nBm\nTergamak pergi\nC#                     F#m\nSaat ku masih perlukan mu\n\n[Solo]\nBm G A Bm C# F#\n\nBm E\nAh&hellip;ah&hellip;ah&hellip;\nA F#m\nAh&hellip;ah&hellip;ah&hellip;\n\n    A        F#m\nMeraung di jiwa\nD               C#\nApalah daya kiranya\n             F#m\nOrang dah benci\n\nBm\nAh&hellip;ah&hellip;ah&hellip;\nE\nAh&hellip;ah&hellip;ah&hellip;\n    A        F#m\nMeraung di jiwa\nD                     C#\nTapi tak pernah ku benci\n         F#m\nDirimu sayang",
+    "updatedAt": 1798155761554
+  },
+  {
+    "id": "ug_rz_20_hiqw",
+    "title": "Nothing Compares 2 U",
+    "artist": "Chris Cornell",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IuUDRU9-HRk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/chris-cornell/nothing-compares-2-u-chords-1770100",
+    "content": "[Intro]\n\nC  G/B  Am  C G x2\n\n[Verse 1]\n\nC                           G/B\n  It's been seven hours and fifteen days\nAm                              C  G\n  since you took your love away\nC                        G/B\n  I go out all night and sleep all day\nAm7                             C  G\n  since you took your love away\n\nC                                  G/B\n  Since you been gone I can do whatever I want\nAm7                          C  G\n  I can see whoever I choose\nC                                G/B              Am7\n  I can eat my dinner in a fancy restaurant - but nothing\nAm                E               E7\nNothing can take away these blues\n\n[Chorus]\n\n       Bb         F\n'Cause nothing compares\nBb          F     G\n  Nothing compares to you\n\n[Verse 2]\n\nC                         G/B\n  It's been so lonely without you here\nAm7                         C  G\n  like a bird without a song\nC                               G/B\n  Nothing can stop these lonely tears from falling\n       Am7              F   Fsus4\nTell me, where did I go wrong?\n\nC                                G/B\n  I could put my arms around any girl I choose\nAm7                             C  G\n  but it just reminds me of you\nC                                        G/B\n  I went to the doctor and guess what he told me\n        Am7\nHe said boy, you better try to have fun\n          E\nno matter what you do,\n           E7\nbut he's a fool\n\n[Chorus]\n\n       Bb         F\n'Cause nothing compares\nAm           G\n  Nothing compares to you\n\n[Instrumental]\n\nC G/B Am C G\nC G/B Am E\nBb F Am G Em G\n\n[Verse 3]\n\nC                                    G/B\nAll the flowers that you planted mama, in your backyard\nAm7                          C  G\n  all died when you went away\nC                               G/B\n  I know living with me baby is sometimes hard\nAm7                                  E\n  but I'm willing to give it another try\n\n[Chorus]\n\n       Bb         F\n'Cause nothing compares\nAm           G\n  Nothing compares to you\nBb         F\nNothing compares\nAm           G\n  Nothing compares to you\nEm        G\n   To you",
+    "updatedAt": 1798155761772
+  },
+  {
+    "id": "ug_rz_19_dx7o",
+    "title": "Everybodys Changing",
+    "artist": "Keane",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/keane/everybodys-changing-chords-111685",
+    "content": "[Intro]\nC    Cmaj7  C      Cmaj7\nF    F(b5)  Fmaj7  F(b5)\nDm7  Dm6    G7     G\nC    Cmaj7  C      Cmaj7\n\n[Verse]\nC                        F\nYou say you wander your own land\n    Dm\nBut when I think about it\n  G                    C   Cmaj7   C   Cmaj7\nI don't see how you can\n\n       C\nYou're aching, you're breaking\n     F\nAnd I can see the pain in your eyes\n     Dm\nSays everybody's changing\n    G               Am  Asus2  Am  Asus2\nAnd I don't know why\n\n[Chorus]\nF           G\n So little time\nC                       F\nTry to understand that I'm\nDm                            G\nTrying to make a move just to stay in the game\n  Em                      A\nI try to stay awake and remember my name\n    Dm                       G                   C  Cmaj7  C  Cmaj7\nBut everybody's changing and I don't feel the same\n\n[Instrumental]\nEm7 Em7 Em7 G7\n\n[Verse]\n       C               Cmaj7\nYou're gone from here, soon you will disappear\nF\nFading into beautiful light\n     Dm\n'cos everybody's changing\n    G               Am  Asus2  Am  Asus2\nAnd I don't feel right\n\n[Chorus]\nF           G\n So little time\nC                       F\nTry to understand that I'm\nDm                            G\nTrying to make a move just to stay in the game\n  Em                      A\nI try to stay awake and remember my name\n    Dm                       G\nBut everybody's changing and I don't feel the same\n\n[Solo]\nC    Cmaj7  C      Cmaj7\nF    F(b5)  Fmaj7  F(b5)\nDm7  Dm6    G7     G\nAm   Asus2  Am     Asus2\n\n[Chorus]\nF           G\nSo little time\nC4             C        F6  F\nTry to understand that I'm\nDm                            G\nTrying to make a move just to stay in the game\n  Em                      A\nI try to stay awake and remember my name\n    Dm                       G                   Am  Asus2  Am\nBut everybody's changing and I don't feel the same\n\n[Outro]\n Asus2  Dm                       G                   C\nOh,     everybody's changing and I don't feel the same.",
+    "updatedAt": 1798155763770
+  },
+  {
+    "id": "ug_rz_21_numu",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "key": "G",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/coldplay/yellow-chords-114080",
+    "content": "[Intro]\nG    G\nG    D    C    G\n\n[Verse 1]\nG\n  Look at the stars\n                       D\nLook how they shine for you\n                     Cmaj7\nAnd everything you do\n\nYeah, they were all yellow\nG\n  I came along\n                  D\nI wrote a song for you\n                         Cmaj7\nAnd all the things you do\n\nAnd it was called \"Yellow\"\nG                  D\n  So then I took my turn\n                             Cmaj7\nOh, what a thing to have done\n                      G  Gsus4\nAnd it was all yellow\n\n[Chorus 1]\nCmaj7        Em7          D\n      Your skin, oh yeah, your skin and bones\nCmaj7       Em7     D\n      Turn into something beautiful\nCmaj7       Em7          D\n      You know, you know I love you so\nCmaj7\n      You know I love you so\n\n[Instrumental]\nG    D    C    G  Gsus4\n\n[Verse 2]\nG\n  I swam across\n                   D\nI jumped across for you\n                      Cmaj7\nOh, what a thing to do\n\n'Cause you were all yellow\nG\n  I drew a line\n                 D\nI drew a line for you\n                      Cmaj7\nOh, what a thing to do\n                      G  Gsus4\nAnd it was all yellow\n\n[Chorus 2]\nCmaj7        Em7          D\n      Your skin, oh yeah, your skin and bones\nCmaj7       Em7     D\n      Turn into something beautiful\nCmaj7           Em7         D              Cmaj7\n      And you know, for you I bleed myself dry\n\nFor you I bleed myself dry\n\n[Instrumental]\nG    D    C    G  Gsus4\n\n[Bridge]\n     G                             D\nIt's true, look how they shine for you\n                        Cmaj7\nLook how they shine for you\n                        G\nLook how they shine for\n                        D\nLook how they shine for you\n                        Cmaj7\nLook how they shine for you\n\nLook how they shine\n\n[Outro]\nG\n  Look at the stars\n                       Dm7\nLook how they shine for you\n                          Cmaj7\nAnd all the things that you do",
+    "updatedAt": 1798155763771
+  },
+  {
+    "id": "ug_rz_22_l0xd",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "key": "Eb",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/coldplay/fix-you-chords-202594",
+    "content": "[Intro]\nC   Em   Am7   Em/G   x2\n\n[Verse 1]\n          C                     Em       Am7           Em/G\nWhen you try your best, but you don't succeed\n          C                     Em           Am7        Em/G\nWhen you get what you want, but not what you need\n          C                     Em       Am7          Em/G\nWhen you feel so tired, but you can't sleep\n               C Em Am7   Em/G\nStuck in re - ver - se.\n\n[Verse 2]\n          C                     Em       Am7           Em/G\nWhen the tears come streaming down your face\n          C                 Em       Am7          Em/G\nWhen you lose something you can't replace\n          C                     Em       Am7          Em/G\nWhen you love someone, but it goes to waste\n             C Em Am7 Em/G\nCould it be  wo - rse?\n\n[Chorus]\nF        C    G  Gsus4         F\n  Lights will gu  -  ide you home\n    C    G  Gsus4        F\nAnd ig - n -it- e your bones\n      C    G  Gsus4\nAnd I will try to fix you\n\n[Instrumental]\nC   Em   Am7   G   x2\n\n[Verse 3]\n     C              Em       Am7      Em/G\nAnd high up above or down below\n             C             Em     Am7    Em/G\nWhen you're too in love to let it go\n        C                     Em    Am7    Em/G\nIf you never try, then you'll never know\n                 C Em Am7 Em/G\nJust what you're wor - th\n\n[Chorus]\nF        C    G  Gsus4         F\n  Lights will gu  -  ide you home\n    C    G  Gsus4        F\nAnd ig - n -it- e your bones\n      C    G  Gsus4\nAnd I will try     to fix you\n\n[Solo]\nC    F    C    G\nAm7  F    C    G\nC    F    C    G\nAm7  F    C    G\n\n[Bridge]\nC             F\nTears stream,    down your face\nC                      G\nWhen you lose something you cannot replace\nAm7            F\nTears stream down your face\nC       G\nAnd I.........\n\nC             F\nTears stream,    down your face\nC                    Em\nI promise you I will learn from my mistakes\nAm7            F\nTears stream down your face\nC       G\nAnd I.........\n\n[Chorus]\nF        C    G  Gsus4         F\n  Lights will gu  -  ide you home\n    C    G  Gsus4        F\nAnd ig - n -it- e your bones\n      C    G  Gsus4        C\nAnd I will try     to fix you",
+    "updatedAt": 1798155763771
+  },
+  {
+    "id": "ug_rz_18_de94",
+    "title": "To Love Somebody",
+    "artist": "Bee Gees",
+    "key": "A",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bee-gees/to-love-somebody-chords-16887",
+    "content": "\"To Love Somebody\"\n                       (Barry Gibb / Robin Gibb)\n\nNote: Barry Gibb plays in open D tuning (D-A-D-F#-A-D, low to high). For players who would like to emulate\nBarry's way of playing, the chord formations used in this song:\n\n        A       777777\n        Bm      020020\n        D       000000\n        E       222222\n        G       555555\n\n[Intro] (w/ harp arranged for guitar)\n\n     A                   G                  D        A\ne|-------------------|-------------------|---------------|\nB|-------------------|---3-------3-------|--7--------5---|\nG|---6-------6-------|---4-------4-------|--7--------6---|\nD|---7-------7-------|-------5-------5---|---------------|\nA|-------7-------7---|-------------------|--5------------|\nE|---5---------------|---3---------------|-----------5---|\n\n    A\ne|-----------------5--9--12--9--5--------------------|\nB|--------------5------------------5-----------------|\nG|-----------6------------------------6--------------|\nD|--------7------------------------------7-----------|\nA|-----7------------------------------------7--------|\nE|--5------------------------------------------5-----|\n\n    A\ne|-----------------5--9--12--9--5--------------------|\nB|--------------5------------------5-----------------|\nG|-----------6------------------------6--------------|\nD|--------7------------------------------7-----------|\nA|-----7------------------------------------7--------|\nE|--5------------------------------------------5-----|\n\n[Intro]\n        (acoustic guitar w/bass and strings)\n        A   G    D A\n        / / / /  / / . .\n        A        A          [A chords arpeggiated on harp]\n        / . . .  / . . .\n\n[Verse 1]\n                    A\n        There's a light\n        Bm\n        A certain kind of light\n        D                   A\n        That never shone on me\n        G                 A\n        I want my life to be\n                      E\n        To live with you\n                      D7\n        To live with you\n\n                    A\n        There's a way\n        Bm\n        Everybody says\n        D                   A\n        To do each and every little thing\n        G                 A\n        But what does it bring\n                      E\n        If I ain't got you\n                      D7\n        Ain't got... baby\n\n[Chorus]\n         A                        E\n        You don't know what it's like\n               D                        A   N.C.\n        Baby, you don't know what it's like\n                     E\n        To love somebody\n                     D\n        To love somebody\n                   A\n        The way I love you\n\n[Instrumental](w/ harp arranged for guitar)\n\n     A                   G                  D        A\ne|-------------------|-------------------|---------------|\nB|-------------------|---3-------3-------|--7--------5---|\nG|---6-------6-------|---4-------4-------|--7--------6---|\nD|---7-------7-------|-------5-------5---|---------------|\nA|-------7-------7---|-------------------|--5------------|\nE|---5---------------|---3---------------|-----------5---|\n\n    A\ne|-----------------5--9--12--9--5--------------------|\nB|--------------5------------------5-----------------|\nG|-----------6------------------------6--------------|\nD|--------7------------------------------7-----------|\nA|-----7------------------------------------7--------|\nE|--5------------------------------------------5-----|\n\n    A\ne|-----------------5--9--12--9--5--------------------|\nB|--------------5------------------5-----------------|\nG|-----------6------------------------6--------------|\nD|--------7------------------------------7-----------|\nA|-----7------------------------------------7--------|\nE|--5------------------------------------------5-----|\n\n[Instrumental]\n\n        (acoustic guitar w/bass and strings):\n        A   G    D A\n        / / / /  / / . .\n        A        A          [A chords arpeggiated on harp]\n        / . . .  / . . .\n\n[Verse 2]\n                    A\n        Mmm, in my brain\n        Bm\n        I see your face again\n        D                   A\n        I know my frame of mind\n        G                     A\n        You ain't got to be so blind\n                      E                   D7\n        And I'm blind, so so so very blind\n\n                    A         Bm\n        I'm a man, can't you see what I am\n         D                   A\n        I live and I breathe for you\n       G                 A\n        But what good does it do\n                       E\n        If I ain't got you\n               D\n        Ain't got... baby\n\n[Chorus]\n         A                        E\n        You don't know what it's like\n               D7                       A   N.C.\n        Baby, you don't know what it's like\n                     E\n        To love somebody\n                     D\n        To love somebody\n                   A\n        The way I love you\n        E         (A)\n        I... love you\n\n[Chorus]\n         A                        E\n        You don't know what it's like\n               D                        A   N.C.\n        Baby, you don't know what it's like\n                     E\n        To love somebody\n                     D\n        To love somebody\n                   A\n        The way I love you\n        E             (A)\n        No-no-no-no-no-no\n\n[Outro]\n         A                        E\n        You don't know what it's like\n               D                        A   N.C.\n        Baby, you don't know what it's like\n                     E\n        To love somebody\n                     D\n        To love somebody\n                   A\n        The way I love you",
+    "updatedAt": 1798155763772
+  },
+  {
+    "id": "ug_rz_17_rmxk",
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "key": "B",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/maroon-5/memories-chords-2831476",
+    "content": "Partial chords\nG   3x00xx\nD   x002xx (or play D/A as defined here for bassier sound)\nEm  0220xx\nBm  x244xx\nC   x320xx\n\nCapo 4th fret, standard tuning\n\n[Intro]\n    G          D             Em         Bm            C          G             C          D\ne|------------------------|------------------------|------------------------|------------------------|\nB|--------0-x--------3-x--|------------------------|------------------------|-------------------3-x--|\nG|--------0-x--------2-x--|--------0-x--------4-x--|--------0-x--------0-x--|--------0-x--------2-x--|\nD|-----0-------0----------|--------2-x--------4-x--|-----2--2-x--------0-x--|-----2--2-x--0----------|\nA|------------------------|-----2-------2----------|--3---------------------|--3---------------------|\nE|--3---------------------|--0---------------------|-------------3----------|------------------------|\nx = mute string\n\n[Intro Chorus]\nG                  D\nHere's to the ones that we got\nEm                 Bm\nCheers to the wish you were here but you're not\n           C                 G\n'Cause the drinks bring back all the memories\n   C                D\nOf everything we've been through\n\nG                 D\nToast to the ones here today\nEm                Bm\nToast to the ones that we lost on the way\n           C                 G\n'Cause the drinks bring back all the memories\n        C              D                    N.C.\nAnd the memories bring back memories, bring back you\n\n[Verse 1]\n          G             D              Em              Bm\nThere's a time that I remember, when I did not know no pain\n       C              G              C                    D\nWhen I believed in forever, and everything would stay the same\n       G                 D                Em            Bm\nNow my heart feel like December, when somebody say your name\n         C                  G               C               D\n'Cause I can't reach out to call you, but I know I will one day, ayy\n\n[Pre-Chorus 1]\nG      D                     Em              Bm\n  Everybody hurts sometimes, everybody hurts someday, ayy-ayy\nC          G                      C                    D\n  But everything gon' be alright, go and raise a glass and say, ayy\n\n[Chorus 1]\nG                  D\nHere's to the ones that we got\nEm                 Bm\nCheers to the wish you were here but you're not\n           C                 G\n'Cause the drinks bring back all the memories\n   C                D\nOf everything we've been through\n\nG                 D\nToast to the ones here today\nEm                Bm\nToast to the ones that we lost on the way\n           C                 G\n'Cause the drinks bring back all the memories\n        C              D                         G\nAnd the memories bring back memories, bring back you\n\n[Post-Chorus 1]\n        D\n   Doo-dooo doo-doo-doo-do\nEm             Bm\n   Doo-doo-do dooo doo-doo-dooo-do\nC              G\n   Doo-doo-do-dooo doo-doo-dooo\nC              D                    N.C.\nMemories bring back memories, bring back you\n\n[Verse 2]\n          G             D              Em            Bm\nThere's a time that I remember, when I never felt so lost\n       C               G               C            D\nWhen I felt all of the hatred, was too powerful to stop (ooh yeah)\n       G                  D               Em              Bm\nNow my heart feel like an ember, and it's lighting up the dark\n        C                G               C            D\nI'll carry these torches for ya, and you know I never drop, yeah\n\n[Pre-Chorus 2]\nG      D                     Em              Bm\n  Everybody hurts sometimes, everybody hurts someday, ayy-ayy\nC      G                      C                    D\n  Everything gon' be alright, go and raise a glass and say, ayy\n\n[Chorus 2]\nG                  D\nHere's to the ones that we got (oh-oh)\nEm                 Bm\nCheers to the wish you were here but you're not\n           C                 G\n'Cause the drinks bring back all the memories\n   C                D\nOf everything we've been through (no no)\n\nG                 D\nToast to the ones here today (ay-ayy)\nEm                Bm\nToast to the ones that we lost on the way\n           C                 G\n'Cause the drinks bring back all the memories (yeah)\n        C              D                         G\nAnd the memories bring back memories, bring back you\n\n[Post-Chorus 2]\n        D\n   Doo-dooo doo-doo-doo-do\nEm             Bm\n   Doo-doo-do dooo doo-doo-dooo-do\nC              G\n   Doo-doo-do-dooo doo-doo-dooo\nC              D                         G\nMemories bring back memories, bring back you\n\n        D\n   Doo-dooo doo-doo-doo-do\nEm             Bm\n   Doo-doo-do dooo doo-doo-dooo-do\nC              G\n   Doo-doo-do-dooo doo-doo-dooo (ooh yeah)\nC              D                         G\nMemories bring back memories, bring back you\n\n[Outro]\nD                Em   Bm\n  Yeah-yeah yeah yeah\n                  C          G\n  Yeah-yeah yeah yeah, yeah-no\nC              D                    N.C.\nMemories bring back memories, bring back you",
+    "updatedAt": 1798155763773
+  },
+  {
+    "id": "ug_rz_23_jif2",
+    "title": "Viva La Vida",
+    "artist": "Coldplay",
+    "key": "Ab",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=dvgZkm1xWPE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/coldplay/viva-la-vida-chords-675427",
+    "content": "[Intro]\nC   Dadd11   G   Em   x2\n\n[Verse 1]\n          C        Dadd11\nI used to rule the world\n           G                    Em\nSeas would rise when I gave the word\n                     C      Dadd11\nNow in the morning I sleep alone\n          G                 Em\nSweep the streets I used to own\n\n[Interlude]\nC   Dadd11   G   Em   x2\n\n[Verse 2]\n          C        Dadd11\nI used to roll the dice\n         G                  Em\nFeel the fear in my enemy's eyes\n              C           Dadd11\nListen as the crowd would sing:\n         G                      Em\n\"Now the old king is dead! Long live the king!\"\n             C        Dadd11\nOne minute I held the key\n         G                    Em\nNext the walls were closed on me\n                         C       Dadd11\nAnd I discovered that my castles stand\n     G                       Em\nUpon pillars of salt and pillars of sand\n\n[Chorus]\n  C              Dadd11\nI hear Jerusalem bells are ringing\nG             Em\nRoman Cavalry choirs are singing\nC                Dadd11\nBe my mirror, my sword and shield\n   G                 Em\nMy missionaries in a foreign field\nC                 Dadd11\nFor some reason I can't explain\nG                         Em\nOnce you'd gone there was never\n         C      Dadd11\nNever an honest word\n             Bm               Em\nAnd that was when I ruled the world\n\n[Interlude]\nC   Dadd11   G   Em   x2\n\n[Verse 3]\n                      C    Dadd11\nIt was the wicked and wild wind\n              G               Em\nBlew down the doors to let me in\n                          C        Dadd11\nShattered windows and the sound of drums\n       G                     Em\nPeople couldn't believe what I'd become\n         C      Dadd11\nRevolutionaries wait\n       G                Em\nFor my head on a silver plate\n                   C      Dadd11\nJust a puppet on a lonely string\n    G                         Em\nOh, who would ever want to be king?\n\n[Chorus]\n  C              Dadd11\nI hear Jerusalem bells are ringing\nG             Em\nRoman Cavalry choirs are singing\nC                Dadd11\nBe my mirror, my sword and shield\n   G                 Em\nMy missionaries in a foreign field\nC                 Dadd11\nFor some reason I can't explain\n  G                      Em\nI know Saint Peter won't call my name\n         C      Dadd11\nNever an honest word\n             Bm               Em\nBut that was when I ruled the world\n\n[Interlude]\nC   Em   x3\nDadd11   Dadd11\n\n  C   Dadd11    G   Em\nOhhhhhh       Ohhhhhh\n  C   Dadd11    G   Em\nOhhhhhh       Ohhhhhh\n\n[Chorus]\n  C              Dadd11\nI hear Jerusalem bells are ringing\nG             Em\nRoman Cavalry choirs are singing\nC                Dadd11\nBe my mirror, my sword and shield\n   G                 Em\nMy missionaries in a foreign field\nC                 Dadd11\nFor some reason I can't explain\n  G                      Em\nI know Saint Peter won't call my name\n         C      Dadd11\nNever an honest word\n             Bm               Em\nBut that was when I ruled the world\n\n[Outro]\nC   Dadd11  Bm   Em\nOooooh      Ooooooh\nC   Dadd11  Bm   Em\nOooooh      Ooooooh",
+    "updatedAt": 1798155764433
+  },
+  {
+    "id": "ug_rz_25_xtnn",
+    "title": "50 First Dates - Love Song",
+    "artist": "Misc Soundtrack",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=wuRbXBfIOKw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/50-first-dates-love-song-chords-407223",
+    "content": "The original song is by the Cure\n\n[Intro]\n\nAm G F Em  (x4)\n\n[Verse 1]\n\nAm        G                F Em\nWhenever I'm alone with you\nAm          G              F  Em\nYou make me feel like I am home again\nAm       G                F Em\nWhenever I'm alone with you\nAm          G              F  Em\nYou make me feel like I am whole again\n\nAm       G                F Em\nWhenever I'm alone with you\nAm           G              F Em\nYou make me feel like I am young again\nAm       G                F Em\nWhenever I'm alone with you\n Am          G              F Em\nYou make me feel like I am fun again\nAm          G              F Em\nWhenever I'm alone with you\nAm          G              F Em\nYou make me feel like I am fun again\n\n[Chorus]\n\nF        G        Am      C\n However far away, I will always love you\nF        G           Am      C\n However long I stay, I will always love you\nF         G           Am      C\n Whatever words I say, I will always love you\nF       G             (Am)\n I will always love you\n\n[Instrumental]\n\nAm G F Em  (x4)\n\n[Verse 2]\n\nAm          G              F Em\nWhenever I'm alone with you\nAm          G              F Em\nYou make me feel like I am free again\nAm          G              F Em\nWhenever I'm alone with you\nAm          G              F Em\nYou make me feel like I am clean again\n\n[Chorus]\n\nF        G        Am      C\n However far away, I will always love you\nF        G           Am      C\n However long I stay, I will always love you\nF         G           Am      C\n Whatever words I say, I will always love you\nF       G             Am\n I will always love you",
+    "updatedAt": 1798155764508
+  },
+  {
+    "id": "ug_rz_27_6vab",
+    "title": "Better Man",
+    "artist": "Robbie Williams",
+    "key": "F#",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=jhY1xBRHhrk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/robbie-williams/better-man-chords-292",
+    "content": "[Intro]\n    G5           C2\n\nEb|------3-----3-----3---3-----3-----3----3-----3--3---3-|\nBb|------3---3----3------3---3-----3-------3---3----3--3-|\nGb|----0---0---0------0----0-----0------0----0----0----0-|\nDb|------------------------------------------------------|\nAb|------------------3---------------------------------3-|\nEb|--3---------------------------------3-----------------|\n\n[Verse 1]\n                 G5\nSend someone to love me\n           Em\nI need to rest in arms\n          C2\nKeep me safe from harm\n            Dsus4  D\nIn pouring rain\n\n                 G5\nGive me endless summer\n         Em\nLord I fear the cold\n            C2\nFeel I'm getting old\n           Dsus4  D\nBefore my time\n\n[Chorus]\n      Am               D    Dsus4\nAs my soul heals the shame\n        G5  D/F#          Em\nI will grow through this pain\n           Am         D Dsus4 D\nLord I'm doing all I can\n                  G5\nTo be a better man\n\n[Verse 2]\n                 G5\nGo easy on my conscience\n            Em\n'Cause it's not my fault\n             C2\nI know I've been taught\n              Dsus4  D\nTo take the blame\n\n                 G5\nRest assured my angels\n       Em\nWill catch my tears\n         C2\nWalk me out of here\n        Dsus4  D\nI'm in pain\n\n[Chorus]\n      Am                D   Dsus4\nAs my soul heals the shame\n         G5    D/F#       Em\nI will grow through this pain\n           Am         D  Dsus4 D\nLord I'm doing all I can\n                G5\nTo be a better man\n\n[Bridge]\n Bb                                      Gm\nOnce you've found that lover You're homeward bound\n         Dm\nLove is all around\n         Gm\nLove is all around\n\n   Bb                        Gm\nI know some have fallen On stony ground\n            Am          D\nBut Love is all around\n\n[Verse 3]\n                 G5\nSend someone to love me\n           Em\nI need to rest in arms\n          C2\nKeep me safe from harm\n             Dsus4 D\nIn pouring rain\n\n                  G5\nGive me endless summer\n        Em\nLord I fear the cold\n           C2\nFeel I'm getting old\n           Dsus4  D\nBefore my time\n\n[Chorus]\n       Am               D   Dsus4\nAs my soul heals the shame\n         G5   D/F#        Em\nI will grow through this pain\n          Am          D  Dsus4  D\nLord I'm doin' all I can\n                  G5\nTo be a better man...\n\n[Outro]\n\nEb|---3----3----3--3----3---3--3-----3---------------------|\nBb|----0-----0---0--0----0---0---0-------------------------|\nGb|------0------------0---0--------0-----------------------|\nDb|--------------------------------------------------------|\nAb|--------------------------------------------------------|\nEb|--------------------------------------------------------|",
+    "updatedAt": 1798155764545
+  },
+  {
+    "id": "ug_rz_26_xk3q",
+    "title": "Angels",
+    "artist": "Robbie Williams",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=luwAMFcc2f8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/robbie-williams/angels-chords-434374",
+    "content": "[Verse 1]\n\nE\nI sit and wait\n                     A            C#m  B\nDoes an angel contemplate my fate\n            E\nAnd do they know\n\nThe places where we go\n                     A   C#m B\nWhen we're grey and old\n               F#m\n'Cos I've been told\n           A               C#m7         A\nThat salvation lets their wings unfold\n            D\nSo when I'm lying in my bed\n         A/C#\nThoughts running through my head\n      E                       D\nAnd I feel that love is dead\n           A/C#        E\nI'm loving angels instead\n\n[Chorus]\n\n                 B                     C#m\nAnd through it all she offers me protection\n                    A\nA lot of love and affection\n                     E\nWhether I'm right or wrong\n                   B\nAnd down the waterfall\n                 C#m\nWherever it may take me\n                       A\nI know that life won't break me\n                E/G#             F#m      D\nWhen I come to call she won't forsake me\n           A/C#            E\nI'm loving angels instead\n\n[Verse 2]\n\nE\nWhen I'm feeling weak\n                          A             C#m B\nAnd my pain walks down a one way street\n         E\nI look above\n                          A                C#m  B\nAnd I know I'll always be blessed with love\n     D\nAnd as the feeling grows\n              A/C#\nShe breathes flesh to my bones\n     E                 D\nAnd when love is dead\n           A/C#       E\nI'm loving angels instead\n\n[Chorus]\n\n               B                   C#m\nAnd through it all she offers me protection\n                    A\nA lot of love and affection\n                     E\nWhether I'm right or wrong\n                   B\nAnd down the waterfall\n                 C#m\nWherever it may take me\n                       A\nI know that life won't break me\n                E/G#             F#m      D\nWhen I come to call she won't forsake me\n           A/C#       E\nI'm loving angels instead\n\n[Solo]\n\nBm  A  E  E\nBm F#m G#m\n\n[Chorus]\n\n              B                   C#m\nAnd through it all she offers me protection\n                    A\nA lot of love and affection\n                     E\nWhether I'm right or wrong\n                   B\nAnd down the waterfall\n                 C#m\nWherever it may take me\n                       A\nI know that life won't break me\n                E/G#             F#m      D\nWhen I come to call she won't forsake me\n           A/C#       E\nI'm loving angels instead",
+    "updatedAt": 1798155764575
+  },
+  {
+    "id": "ug_rz_24_9gce",
+    "title": "Fly Me To The Moon",
+    "artist": "Frank Sinatra",
+    "key": "Am",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=JYuyWrkwpok",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/frank-sinatra/fly-me-to-the-moon-chords-335196",
+    "content": "Fly Me To The Moon chords\nFrank Sinatra  1964 Bart Howard (It Might As Well be Swing) ***\n\nhttps://en.wikipedia.org/wiki/Fly_Me_to_the_Moon\n\nAm *          Dm7          G7             Cmaj7 **\nFly me to the moon, let me play among the stars,\nF *             Dm                E7          Am    A7\nLet me see what spring is like on Jupiter and Mars,\n\n   Dm7         G7  C       Am\nIn other words,    hold my hand!\n   Dm7         G7  C         E\nIn other words,    baby kiss me!\n\nAm                 Dm7              G7           Cmaj7\nFill my heart with song, and let me sing forever more\nF             Dm *           E7         Am   A7\nyou are all I long for all I worship & adore\n\n   Dm7         G7  C         Am    E7\nIn other words,    please be true!\n   Dm7         G7  Fm     C\nIn other words     I love you\n\nAm Dm7 G7 Cmaj7  F Dm E Am   Dm7 G7 Em A7 E7   Dm7 G7 C\n\nAm                 Dm7              G7           Cmaj7\nFill my heart with song, and let me sing forever more\nF             Dm             E7         Am   A7\nyou are all I long for all I worship & adore\n\n   Dm7         G7  C         Am\nIn other words,    please be true!\n   Dm7         G7\nIn other words\n   Dm7          G G7   C\nIn other words  I love you!\n\n*    It has been suggested that Am7, Dm7 and Fmaj7 could be used as an option\n**   It has been suggested that instead of ending with Cmaj7 try ending with C then Cmaj7\n\n***  Alternates:\n\nCapo III\n\nAm    = F#m\nDm7   = Bm7 ****\nG7    = E7\nFm    = Dm\nC     = A\nE     = C#\nCmaj7 = Amaj7\nF     = D\nDm    = Bm\nE7    = C#7\nA7    = F#7\nG     = E\n\n**** (#2 chord of 31 on chord chart)\n\nCapo V\n\nAm    = Em\nDm7   = Am7\nG7    = D7\nFm    = Cm\nC     = G\nE     = B\nCmaj7 = G (or Gmaj7)\nF     = C\nDm    = Am\nE7    = B7\nA7    = E7\nG     = D\n\nOpen (These chords are not in the original key)\n\nAm    = Bm\nDm7   = Em7\nG7    = A7\nFm    = Gm\nC     = D\nE     = F#\nCmaj7 = Dmaj7\nF     = G\nDm    = Em\nE7    = F#7\nA7    = B7\nG     = A\n\nSet8",
+    "updatedAt": 1798155764626
+  },
+  {
+    "id": "ug_rz_29_mr27",
+    "title": "Doa Buat Kekasih",
+    "artist": "Sweet Charity",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sweet-charity/doa-buat-kekasih-chords-948833",
+    "content": "C                                       G\nAndainya aku bertanya padamu tentang bahagia\nG                          F G      C\nDimana nilai setia dimanakah puncak cinta\nC                                      G\nMahukan engkau mengerti harapan serupa mimpi\nG                          F    G         C\nIanya dapat terjadi atau hilang tak berganti\nF                C                  G\nSejarah mengajar kita menjadi lebih dewasa\nG                 C\nMeniti arus angkara\nF                 C                     G\nLupakan kisah nan lalu teguhkan tugu imanmu\n      F     G     C\nDoaku buatmu kekasih\n\nDm                    C                      G\nYang dulu usah dirindu hilangkanlah dari hati mu\n      F      G   C\nDoaku buatmu kekasih",
+    "updatedAt": 1798155766879
+  },
+  {
+    "id": "ug_rz_28_fy7t",
+    "title": "Jangan Tunggu Lama-Lama",
+    "artist": "Sweet Charity",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sweet-charity/jangan-tunggu-lama-lama-chords-3012959",
+    "content": "[Intro]\nEm  C  B  C B\nEm  C  B    Em Em Em    D D D   Em Em Em\n\n[Verse 1]\nEm               D\nApabila engkau berjumpa\nAm              Em\nDengan seorang dara\nEm                   D\nYang banyak memberi harapan\nAm              Em\nDengan sepenuh jiwa\nAm       G      D    Em\nJangan biarkan ia menunggu\nAm          G     D    Em\nJanganlah sampai ia berlalu\n\n[Chorus]\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\n[Interlude]\nEm  Am  D  C  Em\nD  G  B  Em\nD  G  B   Em Em Em   D D   Em Em Em\n\n[Verse 2]\nEm         D     Am      Em\nSesal dan kesal engkau nantinya\nEm      D      Am    Em\nBila bungamu dirayu orang\nAm        G     D     Em\nKe mana engkau akan mencari\nAm         G      D        Em\nBila sang bunga melangkah pergi\n\n[Chorus]\nEm\nKerna tunggu lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nKerna tunggu lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\n[Verse 3]\nEm                D\nApabila engkau berjumpa\nAm              Em\nDengan seorang dara\nEm                  D\nYang terlalu banyak meminta\nAm              Em\nTiada menimbang rasa\nAm       G      D     Em\nJangan dimanja atau dipandang\nAm        G      D      Em\nWalaupun hanya sebelah mata\n\n[Chorus]\nEm\nJangan tunggu lama-lama\nC\nNanti lama-lama\nD           Em\nDia makin menyiksa\n\nEm\nJangan tunggu lama-lama\nC\nNanti lama-lama\nD           Em\nDia makin menyiksa\n\n[Interlude]\nEm  Am  D  C  Em\nD  G  B  Em\nD  G  B   Em Em Em   D D   Em Em Em\n\n[Verse 4]\nEm         D      Am    Em\nSesal dan kesal engkau nantinya\nEm      D      Am    Em\nBila bungamu dirayu orang\nAm       G      D    Em\nKe mana engkau akan mencari\nAm         G      D        Em\nBila sang bunga melangkah pergi\n\n[Chorus]\nEm\nKerna tunggu lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nKerna tunggu lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\n[Verse 1]\nEm               D\nApabila engkau berjumpa\nAm              Em\nDengan seorang dara\nEm                   D\nYang banyak memberi harapan\nAm              Em\nDengan sepenuh jiwa\nAm       G      D    Em\nJangan biarkan ia menunggu\nAm          G     D    Em\nJanganlah sampai ia berlalu\n\n[Chorus]\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm\nJangan fikir lama-lama\nC\nNanti lama-lama\nD            Em\nDia diambil orang\n\nEm  C  B    Em Em Em    D D D   Em Em Em",
+    "updatedAt": 1798155766880
+  },
+  {
+    "id": "ug_rz_30_yy33",
+    "title": "Ob-La-Di Ob-La-Da",
+    "artist": "The Beatles",
+    "key": "Bb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ob-la-di-ob-la-da-chords-1087940",
+    "content": "The Beatles: Ob-La-Di, Ob-La-Da\nTuning - standard\nCapo on the 1st fret\n\nChords used:\nA     (x02220)\nE     (022100)\nE7    (020100)\nD     (xx0232)\nF#m   (244222)\nAsus2 (x02200)\nA7    (x02020)\nA/E   (0x2220)\n\n[Intro]\n\n| E |\n| A | % | % | % |\n\n[Verse 1]\n\nA                           E\nDesmond has a barrow in the market place\nE7                       A\nMolly is the singer in a band\nA                               D\nDesmond says to Molly, \"Girl, I like your face\"\n          A                E                A\nAnd Molly says this as she takes him by the hand\n\n[Chorus]\n\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         A\nLala how the life goes on\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E        A\nLala how the life goes on.\n\n[Verse 2]\n\nA                              E\nDesmond takes a trolley to the jeweller's store\nE7                         A\nBuys a twenty carat golden ring\nA                              D\nTakes it back to Molly waiting at the door\n          A               E             A\nAnd as he gives it to her she begins to sing\n\n[Chorus]\n\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         A\nLala how the life goes on\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA             E        A\nLala how the life goes on.\n\n[Bridge]\n\nD\n  In a couple of years,\n                             | A Asus2 | A A7 |\nThey have built a home sweet home,\nD\n  With a couple of kids running in the yard,\n   A/E               E\nOf Desmond and Molly Jones... (Ha ha ha ha ha)\n\n[Verse 3]\n\nA                       E\nHappy ever after in the market place\nE7                               A\nDesmond lets the children lend a hand\nA                                D\nMolly stays at home and does her pretty face\n           A                 E                 A\nAnd in the evening she still sings it with the band\n\n[Chorus]\n\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         A\nLala how the life goes on\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         A\nLala how the life goes on.\n\n[Bridge]\n\nD\n  In a couple of years,\n                             | A Asus2 | A A7 |\nThey have built a home sweet home,\nD\n  With a couple of kids running in the yard,\n   A/E               E\nOf Desmond and Molly Jones\n\n[Verse 4]\n\nA                       E\nHappy ever after in the market place\nE7                             A\nMolly lets the children lend a hand\nA                                  D\nDesmond stays at home and does his pretty face\n           A               E             A\nAnd in the evening she's a singer with a band\n\n[Chorus]\n\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         A\nLala how the life goes on\n      A                       E   F#m\nOb-la-di, ob-la-da, life goes on, brah!\nA            E         F#m\nLala how the life goes on.\n           F#m\nAnd if you want some fun,\n     E            A\nTake Ob-La-Di-Bla-Da!",
+    "updatedAt": 1798155766880
+  },
+  {
+    "id": "ug_rz_31_1ws2",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "key": "F#m",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/oasis/wonderwall-chords-27596",
+    "content": "A7sus4  x02033 is the chord which is really played, you can try simplifying\nit to A though it might not sound right as you'd be playing the major 3rd, C#,\ninstead of the 4th, D.\n\n[Intro]\nEm   G   D   A7sus4\nEm   G   D   A7sus4\nEm   G   D   A7sus4\nEm   G   D   A7sus4\n\n[Verse 1]\nEm       G\nToday is gonna be the day\n              D                  A7sus4\nThat they're gonna throw it back to you\nEm          G\nBy now you should've somehow\n    D                A7sus4\nRealised what you gotta do\nEm                   G\nI don't believe that anybody\n D           A7sus4              C D  A7sus4  A7sus4\nFeels the way I do about you now\n\n[Verse 2]\nEm            G\nBackbeat, the word is on the street\n          D                 A7sus4\nThat the fire in your heart is out\nEm              G\nI'm sure you've heard it all before\n          D             A7sus4\nBut you never really had a doubt\nEm                   G       D\nI don't believe that anybody feels\n           A7sus4            Em  G  D  A7sus4\nThe way I do about you now\n\n[Pre-Chorus]\n     C                D            Em\nAnd all the roads we have to walk are winding\n     C                D                Em\nAnd all the lights that lead us there are blinding\n C              D\nThere are many things that I would\nG       D      Em\nLike to say to you\n       D      A7sus4\nBut I don't know how\n\n[Chorus]\n         C    Em  G\nBecause maybe\n        Em                   C        Em  G\nYou're gonna be the one that saves me\n     Em   C  Em  G\nAnd after all\n           Em   C   Em  G  Em\nYou're my wonderwall\n\n[Verse 3]\nEm        G\nToday was gonna be the day\n             D                  A7sus4\nBut they'll never throw it back to you\nEm         G\nBy now you should've somehow\n    D                    A7sus4\nRealised what you're not to do\nEm                   G\nI don't believe that anybody\nD            A7sus4\nFeels the way I do\n           Em  G  D  A7sus4\nAbout you now\n\n[Pre-Chorus]\n     C                  D               Em\nAnd all the roads that lead you there were winding\n     C                   D             Em\nAnd all the lights that light the way are blinding\n C              D                  G       D      Em\nThere are many things that I would like to say to you\n       D      A7sus4\nBut I don't know how\n\n[Chorus]\n        C    Em  G\nI said maybe\n        Em                   C        Em  G\nYou're gonna be the one that saves me\n     Em   C  Em  G\nAnd after all\n           Em   C   Em  G  Em\nYou're my wonderwall\n        C             Em   G\nI said maybe (I said maybe)\n        Em                   C        Em  G\nYou're gonna be the one that saves me\n     Em   C  Em  G\nAnd after all\n           Em   C   Em  G  Em\nYou're my wonderwall\n        C             Em   G\nI said maybe (I said maybe)\n        Em                   C              Em      G\nYou're gonna be the one that saves me (that saves me)\n        Em                   C              Em      G\nYou're gonna be the one that saves me (that saves me)\n        Em                   C              Em      G  Em\nYou're gonna be the one that saves me (that saves me)\n\n[Solo]\n\ne|--------3-0----|\nB|-1-0-1---------|\nG|---------------|\nD|---------------|  x8\nA|---------------|\nE|---------------|",
+    "updatedAt": 1798155766881
+  },
+  {
+    "id": "ug_rz_32_74gq",
+    "title": "Bukan Kerana Nama",
+    "artist": "Ramli Sarip",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=I5J2WVelyxg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ramli-sarip/bukan-kerana-nama-chords-448428",
+    "content": "Am                       G\n   Jangan kau pandang bibir yang manis\n          Dm                 Am\n   Kerana dia bisa menghancurkan\n   Am                       G\n   Jangan kau pandang wajah yang indah\n          Dm              Am\n   Kerana dia bisa meracunmu\n\n   C             G\n   Dengarlah hai teman\n   C            G\n   Dengarkan bersama\n    Dm                       Am\n   Aku menulis bukan kerna nama\n\n   C           G\n   Kerna sifat kasih\n     C         G\n   Pada sesama insan\n       Dm                     Am\n   Dan menyatakan kasih sayangmu\n\n     E                  Am\n   Kita sama semuanya sama\n       E                       Am\n   Apa yang ada hanyalah kehidupan\n\n   Am                   G\n   Jangan kau dengar puisi dusta\n          Dm                      Am\n   Kerana dia bisa merosakkan jiwamu\n   Am              G\n   Dengarkanlah puisi di pusaka\n          Dm                      Am\n   Yang telah turun temurun hari ini\n\n   Am                  G\n   Jangan kau alas hatimu itu\n          Dm                  Am\n   Dengan secebis warna kehitaman\n   Am                G\n   Dialah seperti anai-anai\n          Dm                 Am\n   Lambat laun hancurlah dirimu",
+    "updatedAt": 1798155767271
+  },
+  {
+    "id": "ug_rz_33_o54l",
+    "title": "Nyanyian Serambi",
+    "artist": "Ramli Sarip",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=u4jlj3PyHQY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ramli-sarip/nyanyian-serambi-chords-991475",
+    "content": "[Intro]\nA    D    A    E\nA    A\nG  D  A\n\n[Verse 1]\nA\n  Keluar pagi balik petang\nA\n  Adakala sampai malam\nA\n  Cari rezeki bawa pulang\nA\n  Buat orang yang tersayang\n  Bm  E         A\n  Ooo   bersabarlah\n\nA\n  Wajahmu dimana mana\nA\n  Senyum kasih mesra kasih\nA\n  Cinta murni kan bersemi\nA\n  Bersama ketulusan budi\n  Bm  E        A\n  Boo   bersemilah\n\nA   A\n\n[Pre-chorus]\nD                       A\n  Lama kucarik rahsia kaseh\nD                       A\n  Rindu kaseh untuk berkaseh\nBm                       F#m\n  Senang senang duduk di serambi\nBm               F#m\n  Senandung lagu puisi\nD                       E\n  Zikir zaman nyanyian zaman\n\n[Fill]\nA  A\n\n[Chorus]\n  D                    A\nAndai kasturi hilang harum\n                E\nMawar tak berkuntum\nE               A\nCinta tak bersambung\n\n  D                  A\nBiar emas setinggi gunung\n                      E\nKan ku peluk rimbun ampun\nE                 A\nRahmat yang Maha Agung\n\n[Instrumental]\nD   G   A\nD   G   A\nA   A   A\n\n[Verse 2]\nA\n  Keluar pagi balik petang\nA\n  Adakala sampai malam\nA\n  Cari rezeki bawa pulang\nA\n  Buat orang yang tersayang\n  Bm  E         A\n  Ooo   bersabarlah\n\nA\n  Wajahmu dimana mana\nA\n  Senyum kasih mesra kasih\nA\n  Cinta murni kan bersemi\nA\n  Bersama ketulusan budi\n  Bm  E        A\n  Boo   bersemilah\n\nA   A\n\n[Pre-chorus]\nD                       A\n  Lama kucarik rahsia kaseh\nD                       A\n  Rindu kaseh untuk berkaseh\nBm                       F#m\n  Senang senang duduk di serambi\nBm               F#m\n  Senandung lagu puisi\nD                       E\n  Zikir zaman nyanyian zaman\n\n[Fill]\nG  D  A\nG  D  A\n\n[Chorus]\n  D                    A\nAndai kasturi hilang harum\n                E\nMawar tak berkuntum\nE               A\nCinta tak bersambung\n\n  D                  A\nBiar emas setinggi gunung\n                      E\nKan ku peluk rimbun ampun\nE                 A\nRahmat yang Maha Agung\n\n  D                    A\nAndai kasturi hilang harum\n                E\nMawar tak berkuntum\nE               A\nCinta tak bersambung\n\n  D                  A\nBiar emas setinggi gunung\n                      E\nKan ku peluk rimbun ampun\nE                 A\nRahmat yang Maha Agung",
+    "updatedAt": 1798155767476
+  },
+  {
+    "id": "ug_rz_34_aayq",
+    "title": "Istilah Bercinta",
+    "artist": "Ramli Sarip",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=GOZ0-Hto6F0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ramli-sarip/istilah-bercinta-chords-950557",
+    "content": "D           Bm\nKau kata kau cinta\nD           Bm\nKau kata kau sayang\nD           A\nKini entah di mana\nG           D\nTiada lagi kemesraan\n\nD           Bm\nKau kata setia\nD           Bm\nHanya aku saja\nD           A\nTapi hilang ke mana\nG           D\nTiada lagi keriangan\n\nG        A\nKu tabahkan hati\nD          Bm\nKu genggam azimat\nG              A                D\nUntuk kubalut luka semakin mendalam\nG          A    D           Bm\nBiar kuhadapi walaupun tergugat\nG          A           D\nAkan kubenamkan biar jadi debu\n\nD               Bm            Em\nKini ku mengerti istilah sebenar\n               A\nDi dalam bercinta\nD              Bm              Em\nTiada kepastian tiada penentuan\n              A\nAkan kebahagian\nD              Bm               Em\nSemua pancinta haruslah berkorban\n             A\nTiada batasan",
+    "updatedAt": 1798155767517
+  },
+  {
+    "id": "ug_rz_36_0g88",
+    "title": "Anak Ku Sazali",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=2iAcTSmwJv8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/anak-ku-sazali-chords-950551",
+    "content": "P Ramlee - Anak Ku Sazali\n\nA &ndash; C#\nBm &ndash; D#m\nD &ndash; F#\nE &ndash; G#\n\n    A          Bm\nAnakku Sazali dengarlah\n     A        D       A\nLagu yang ayahanda karangi\n     E\nSifatkan laguku hai anak\n    E               A\nSebagai sahabatmu nanti\n\n     A          Bm\nAnakku Sazali juwita\n     A        D       A\nLaguku jadikan pelita\n     E\nPenyuluh di gelap gelita\n    E               A\nPemandu ke puncak bahagia\n\n     D              Bm\nAndainya kamilah kembali\n   E\nMenyahut panggilan Ilahi\n    D            A\nLaguku sebagai ganti\n  A             D\nDijiwamu hidup abadi\n     Bm    D     A\nMenjagamu wahai Sazali\n\n      A          Bm\nAnakku Sazali dengarlah\n     A        D       A\nLagu yang ayahanda karangi\n     E\nSifatkan laguku hai anak\n    E            A\nSebagai sahabatmu nanti",
+    "updatedAt": 1798155767536
+  },
+  {
+    "id": "ug_rz_35_p0dm",
+    "title": "Aku Mula Rindu",
+    "artist": "Hez Hazmi",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=LLsheFp2i5o",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/hez-hazmi/aku-mula-rindu-chords-1957205",
+    "content": "[Intro]\nDm C Dm Am Dm C Dm Am\n\n[Verse]\nAm Dm\nBiarlah waktu terus berlalu\nG C\nBiarkan hatiku yang terluka\nAm Dm\nKu mahu hanya kan lah dirimu\nG C\nTiada-tiada yang kedua.\n\nF\nApakah salahku\nG E\nTerus diperguna cinta.\n\n[Chorus]\nDm G\nAku mula rindu rindu dalam hati\nC F\nAku jika sayang sayang sepenuhnya,\nDm Em\nJangan engkau pergi jangan engkau jauh\nAm\nDari hati.\n\nDm G\nAku mula rindu-rindu\nDalam hati,\nC F\nAku ijka sayang-sayang spenuhnya\nDm Em\nJangan engkau epergi jangan engkau\nAm\njauh, dari hati.\n\n[Verse]\nAm Dm\nKu tahu tak mungkin kan bersama\nG C\nKu tahu diniya kita berbeza\nAm Dm\nCukuplah aku memendam rasa\nG C\nCukuplah sampai disini saja,\n\nF\nApakah salahku\nG E\nTerus diperguna cinta.\n\n[Chorus]\nAku mula rindu ridu dalam hati\nC F\nAku jika sayang sayang sepenuhnya\nDm E\nJangan engkau pergi jangan engkau jauh\nAm\nDati hati\n\n[Ulang Chorus]\nDm G C F Dm E Em\n\n[Ulang Chorus]\nD#m G#\nAku mula rindu ridu dalam hati\nC# F#\nAku jika sayang sayang sepenuhnya\nD#m F\nJangan engkau pergi jangan engkau jauh\nA#m\nDati hati\n\n[Outro]\nD#m G#\nAku mula rindu ridu dalam hati\nC# F#\nAku jika sayang sayang sepenuhnya\nD#m F\nJangan engkau pergi jangan engkau jauh\nA#m\nDati hati",
+    "updatedAt": 1798155767638
+  },
+  {
+    "id": "ug_rz_40_y8y8",
+    "title": "Mad World",
+    "artist": "Gary Jules",
+    "key": "Fm",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/gary-jules/mad-world-chords-97039",
+    "content": "[Intro]\nEm   A\nEm   A\n\n[Verse 1]\nEm                     G\n   All around me are familiar faces\nD                A\nWorn out places, worn out faces\nEm                            G\n   Bright and early for their daily races\nD              A\nGoing nowhere, going nowhere\nEm                         G\n   Their tears are filling up their glasses\nD              A\nNo expression, no expression\nEm                         G\n   Hide my head, I want to drown my sorrow\nD            A\nNo tomorrow, no tomorrow\n\n[Chorus]\nEm                     A                      Em\n   And I find it kinda funny, I find it kinda sad\n                        A                            Em\nThe dreams in which I'm dying are the best I've ever had\n                  A                           Em\nI find it hard to tell you, I find it hard to take\n                   A\nWhen people run in circles, it's a very, very\nEm      A\n   Mad world\nEm      A\n   Mad world\n\n[Verse 2]\nEm                          G\n   Children waiting for the day they feel good\nD               A\nHappy birthday, happy birthday\nEm                         G\n   And I feel the way that every child should\nD               A\nSit and listen, sit and listen\nEm                           G\n   Went to school, and I was very nervous\nD               A\nNo one knew me, no one knew me\nEm                         G\n   Hello, teacher, tell me what's my lesson\nD                      A\nLook right through me, look right through me\n\n[Chorus]\nEm                     A                      Em\n   And I find it kinda funny, I find it kinda sad\n                        A                            Em\nThe dreams in which I'm dying are the best I've ever had\n                  A                           Em\nI find it hard to tell you, I find it hard to take\n                   A\nWhen people run in circles, it's a very, very\nEm      A\n   Mad world\nEm      A\n   Mad world\nEm              A\n   Enlarging your world\nEm      A\n   Mad world",
+    "updatedAt": 1798155768911
+  },
+  {
+    "id": "ug_rz_38_eiy2",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/imagine-chords-9306",
+    "content": "Edited by UG user maguri\nJohn Lennon\nImagine (1971)\n(Lennon)\nFrom \"Imagine\"\n\n[Intro]\n  C          Cmaj7 F                 Cadd9      Cmaj7 F\ne|----------------|-----------------|----------------|-----------------|\nB|------------0---|---------------0-|3---3---3---0---|---------------0-|\nG|0---0---0---0---|2---2---2---2h3--|0---0---0---0---|2---2---2---2h3--|\nD|2---2---2---2---|3---3---3--------|2---2---2---2---|3---3---3--------|\nA|--3---3---3---3-|-----------------|--3---3---3---3-|-----------------|\nE|----------------|--1---1---1------|----------------|--1---1---1------|\n  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4  &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4  &\n\n[Verse]\n  Cadd9      Cmaj7 F                 Cadd9      Cmaj7 F\ne|----------------|-----------------|----------------|-----------------|\nB|3---3---3---0---|---------------0-|3---3---3---0---|---------------0-|\nG|0---0---0---0---|2---2---2---2h3--|0---0---0---0---|2---2---2---2h3--|\nD|2---2---2---2---|3---3---3--------|2---2---2---2---|3---3---3--------|\nA|--3---3---3---3-|-----------------|--3---3---3---3-|-----------------|\nE|----------------|--1---1---1------|----------------|--1---1---1------|\n  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4  &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4  &\n\nCHORDS and special voicings\n\nC      x-3-2-0-1-0        G     3-x-0-0-0-3\nCmaj7  x-3-2-0-0-0        C/G   3-x-2-0-1-0 or 3-3-2-0-1-0\nF      x-x-3-2-1-1        G7    3-x-0-0-3-1\nAm/E   x-x-2-2-1-0        E     0-2-2-1-0-0\n                          E7    0-2-2-1-3-x\n\nDm7    x-x-0-2-1-1  (or Dm   x-x-0-2-3-1)\nF/C    x-3-x-2-1-1  (or Dm/C x-3-x-2-3-1)\n\nAll the C chords in the verses are actually Cadd9 (x-3-2-0-3-0).\nUse it for special flavour.\n\nThe Dm7 and F/C chords in the Bridges can also be played as\nregular Dm and Dm/C respectively (voicings: see above). Choose\nwhatever sounds best to you.\n\n[Intro]\n| C    Cmaj7 |  F  |\n| C    Cmaj7 |  F  |\n\n[Verse 1]\nC                Cmaj7 F\n Imagine there's no    heaven\nC             Cmaj7 F\n It's easy if you   try\nC        Cmaj7 F\n No hell below us\nC          Cmaj7 F\n  Above us only  sky\n\n[Bridge 1]\nF        Am/E    Dm7   F/C\n Imagine all the people\nG          C/G  G7\nLiving for to - day a-hah\n\n[Verse 2]\nC                 Cmaj7 F\n  Imagine there's no    countries\nC               Cmaj7 F\n  It isn't hard to    do\nC                 Cmaj7 F\n  Nothing to kill or    die for\nC             Cmaj7 F\n  And no religion   too\n\n[Bridge 2]\nF        Am/E    Dm7   F/C\n Imagine all the people\nG           C/G G7\nLiving life in  peace - you-hou-hou-ou-ou\n\n[Chorus]\nF         G          C    Cmaj7  E  E7\n  You may say I'm a dreamer\nF         G             C  Cmaj7  E  E7\n  But I'm not the only one\nF            G           C    Cmaj7  E  E7\n I hope some day you'll join us\nF         G          C\n  And the world will be as one\n\n[Verse 3]\nC             Cmaj7 F\n   Imagine no pos - sessions\nC             Cmaj7 F\n  I wonder if you   can\nC                  Cmaj7 F\n No need for greed or    hunger\nC              Cmaj7 F\n A brotherhood of    man\n\n[Bridge 3]\nF        Am/E    Dm7   F/C\n Imagine all the people\nG           C/G G7\nSharing all the world - you-hou-hou-ou\n\n[Chorus]\nF         G          C    Cmaj7  E  E7\n  You may say I'm a dreamer\nF         G             C  Cmaj7  E  E7\n  But I'm not the only one\nF            G           C    Cmaj7  E  E7\n I hope some day you'll join us\nF         G          C\n  And the world will live as one\n\n| h  Hammer-on\n| x  Dead note",
+    "updatedAt": 1798155768911
+  },
+  {
+    "id": "ug_rz_39_avne",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/let-it-be-chords-60690",
+    "content": "Written and performed by: The Beatles\n\n[Verse 1]\n       C              G                 Am     Am7  Fmaj7    F6\nWhen I find myself in times of trouble, Mother Mary comes to me\nC                 G              F  (Hit E note on D string)(Hit D String) C\nSpeaking words of wisdom, let it be\n    C             G                Am       Am7      Fmaj7    F6\nAnd in my hour of darkness, She is standing right in front of me\nC                 G              F  (Hit E note on D string)(Hit D String) C\nSpeaking words of wisdom, let it be\n\n[Chorus]\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nWhisper words of wisdom, let it be\n\n[Verse 2]\n    C               G               Am     Am7    Fmaj7  F6\nAnd when the broken hearted people, Living in the world agree\nC                G              F  (Hit E note on D string)(Hit D String) C\nThere will be an answer, let it be\n    C                  G                Am      Am7         Fmaj7     F6\nBut though they may be parted, There is still a chance that they will see\nC                G              F  (Hit E note on D string)(Hit D String) C\nThere will be an answer, let it be\n\n[Chorus]\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nThere will be an answer, let it be\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nWhisper words of wisdom, let it be\n\n[Solo] (see below another version)\ne|--------------------------------------------------------------|\nB|--------------------------------------------------------------|\nG|--------------------------------------------------------------|\nD|--------------------------------------------5--7h5------------|\nA|-------3--3--3/7/5--3--5--5-------3h5--5/7----------7h5--3----|\nE|-----------------------------3h5------------------------------|\n\ne|--------------------------------------------------------------|\nB|-----------------------------8--------------------------------|\nG|---------------------5--7/9-----9/7--5--7--5------------------|\nD|------5--5-----5--7---------------------------7--5------------|\nA|--/7--------7---------------------------------------7--5--3---|\nE|--------------------------------------------------------------|\n\ne|--------------------------------------------------------------|\nB|------------------------------------------8--10--8------------|\nG|----------------/9--7--5--7------------9------------9--7--5---|\nD|---------/7--5---------------7---5--7-------------------------|\nA|--/7--3-------------------------------------------------------|\nE|--------------------------------------------------------------|\n\ne|---------------8------------/12--10--8------|\nB|------------------10--8-----------------10--|\nG|--------5--/9------------9------------------|\nD|--5--7--------------------------------------|\nA|--------------------------------------------|\nE|--------------------------------------------|\n\ne|---------------------------|\nB|--8-----10h8---------------|\nG|-----9--------9h7--5h7--5--|\nD|---------------------------|\nA|---------------------------|\nE|---------------------------|\n\n[Chorus]\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nWhisper words of wisdom, let it be\n\n[Verse 3]\n    C                 G                Am      Am7        Fmaj7     F6\nAnd when the night is cloudy, there is still a light that shines on me\nC                G             F  (Hit E note on D string)(Hit D String) C\nShine on till tomorrow, let it be\n  C              G               Am     Am7  Fmaj7    F6\nI wake up to the sound of music, Mother Mary comes to me\nC                 G              F  (Hit E note on D string)(Hit D String) C\nSpeaking words of wisdom, let it be\n\n[Chorus]\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nWhisper words of wisdom, let it be\n       Am         G          F          C\nLet it be, let it be, let it be, let it be\nC                G              F (Hit E note on D string)(Hit D String) C\nWhisper words of wisdom, let it be\n\n---\nThat's right, BOTH SOLOS! And they're right.\nListen to the songs for timing. Rock on...\n\n[Solo 2]\ne|----------------------------------------------------------------|\nB|----------------------------------------------------------------|\nG|---5----5-------------------------------------5---7b---7br---5--|\nD|---5h7--5-------------------5--5-----5---5h7--------------------|\nA|------------7\\5---3---5/7---------7-----------------------------|\nE|----------------------------------------------------------------|\n\ne|--------8------------------5------------------------------------|\nB|---------------------------5------------------------------------|\nG|--7/9------9\\7---5h7---7b-----7br---5---------------------------|\nD|---------------------------------------7h5---7h5----------------|\nA|--------------------------------------------------7\\5--3h5--3---|\nE|----------------------------------------------------------------|\n\ne|--------------------------------------------------------8--10b--|\nB|---------------------------8-------8-------8--10--8h10----------|\nG|--------5--5------5---7/9-----7/9-----7/9-----------------------|\nD|---5h7---------7------------------------------------------------|\nA|----------------------------------------------------------------|\nE|----------------------------------------------------------------|\n\ne|--10br---8h10--8----8--15b--------------------------------------|\nB|------------------------------15br---13--15---15br---13h15--13--|\nG|----------------------------------------------------------------|\nD|----------------------------------------------------------------|\nA|----------------------------------------------------------------|\nE|----------------------------------------------------------------|\n\n| x   Dead note\n| h   Hammer-on\n| p   Pull-off\n| r   Release\n| b   Bend\n| br  Bend release\n| /   Slide up\n| \\  Slide down\n| ~   Vibrato",
+    "updatedAt": 1798155768911
+  },
+  {
+    "id": "ug_rz_41_o2mp",
+    "title": "Dirantai Digelangi Rindu",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/dirantai-digelangi-rindu-chords-334313",
+    "content": "ZEiNDEiN\n[cyberpolice_17@hotmail.com]\nExists - Dirantai Digelangi Rindu\n\nAm              Dm\nsyahdu malam berlagu sepi\nG               Am\nmengiring rawan dalam taman hati\nAm              Dm\ngelisah menanti kau kembali\nG               E\nmanja menagih bujukan di sisi\nDm                      G       C\nkerna desakan cinta ku dirantai digelangi rindu\nDm                      G       E\nsehinggakan diri sanggup mengalah kepada mu\n\n[Bridge]\nDm              G\ndosa mu ku anggapkan debu\nC               Am\nbisa diterbang angin yg lalu\nDm      G               F               C\nku sedia memaafkankan mu biar ku berparut seribu\nDm              G               E\nasal sembuh lukamu pahitku rasa madu\n\n[Chorus]\nAm              Dm      G       Am\npulanglah oh kasihku ku rayu kepadamu\nAm         Dm           G       E\njanganlah diturutkan mainan perasaanmu\nF               Dm      G       C\nserikanlah duniaku yg semakin tandus dan resah\nDm              G               E\ndengan belaian senda gurauanmu aduhai sayang\nAm\noh pulanglah",
+    "updatedAt": 1798155768911
+  },
+  {
+    "id": "ug_rz_37_kce7",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "key": "Em",
+    "capo": "7 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/passenger/let-her-go-chords-1137467",
+    "content": "[Intro]\n            Repeat from this point\n   G       | Fmaj7                   G6        Am              G6\ne|---0-----|---------------0-----------0-----|-------------0-------------0-----|\nB|-3---3-1-|-----1-------------------3---3-1-|-----1-----------3-------3---3-1-|\nG|---------|-0h2-------2-------2---2---------|-0h2-------2-----------0---------|\nD|---------|-----3-------3-------3-----------|-----2-------2-------0-----------|\nA|---------|---------------------------------|-0-------0-----------------------|\nE|---------|-1-------1-------1-------3-------|-----------------3-------3-------|\n\n   Fmaj7                   G6        Am                      G6\ne|-----------------3p0-----------0-|---------------------------0-----|\nB|-----1---------1---------1h3-----|-----1---------1-----1---3---3-1-|\nG|-0h2-------2---------------------|-----------2---------------------|\nD|-----3-------3-------3-------0---|-----2-------2-------2-----------| Repeat\nA|---------------------------------|-0-------0-------0---------------|\nE|-1-------1-------1-------3-------|-------------------------3-------|\n\n[Chorus]\n                        F                           C\nWell, you only need the light when it's burning low\n              G                       Am\nOnly miss the sun when it starts to snow\n               F                           C       G\nOnly know you love her when you let her go\n                      F                            C\nOnly know you've been high when you're feeling low\n              G                          Am\nOnly hate the road when you're missin' home\n               F                           C\nOnly know you love her when you let her go\nG\n  And you let her go\n\n[Instrumental]\nAm   F   G   Em\nAm   F   G\n\n[Verse 1]\nAm                            F\nStaring at the bottom of your glass\n        G                          Em\nHoping one day you'll make a dream last\n                  Am              F          G\nBut dreams come slow and they go so fast\n    Am                          F\nYou see her when you close your eyes\n      G                         Em\nMaybe one day you'll understand why\n               Am            F        G\nEverything you touch surely dies\n\n[Chorus]\n                      F                           C\nBut you only need the light when it's burning low\n              G                       Am\nOnly miss the sun when it starts to snow\n               F                           C       G\nOnly know you love her when you let her go\n                      F                            C\nOnly know you've been high when you're feeling low\n              G                          Am\nOnly hate the road when you're missin' home\n               F                           C       G\nOnly know you love her when you let her go\n\n[Verse 2]\nAm                            F\nStaring at the ceiling in the dark\n         G                     Em\nSame old empty feeling in your heart\n                    Am              F       G\n'Cause love comes slow and it goes so fast\n         Am                      F\nWell you see her when you fall asleep\n             G                  Em\nBut never to touch and never to keep\n                         Am\n'Cause you loved her too much\n                F        G\nAnd you dived too deep\n\n[Chorus]\n                        F                           C\nWell, you only need the light when it's burning low\n              G                       Am\nOnly miss the sun when it starts to snow\n               F                           C       G\nOnly know you love her when you let her go\n                      F                           C\nOnly know you've been high when you're feeling low\n              G                          Am\nOnly hate the road when you're missin' home\n               F                         C       G\nOnly know you love her when you let her go\n\n[Bridge]\n                Am\nAnd you let her go\n      F     G\nOoooo ooooo oooooo\n                Am\nAnd you let her go\n        F     G\nOoooooo ooooo ooooo\n                Am         F    G   Em\nAnd you let her go\n\n[Interlude]\nAm    F    G\n\n[Chorus]\n                         F                           C\n'Cause you only need the light when it's burning low\n              G                       Am\nOnly miss the sun when it starts to snow\n               F                          C       G\nOnly know you love her when you let her go\n                      F                            C\nOnly know you've been high when you're feeling low\n              G                          Am\nOnly hate the road when you're missin' home\n               F                          C       G\nOnly know you love her when you let her go\n\n[Chorus] (One Strum)\n                         F                           C\n'Cause you only need the light when it's burning low\n              G                       Am\nOnly miss the sun when it starts to snow\n               F                           C       G\nOnly know you love her when you let her go\nN.C.\nOnly know you've been high when you're feeling low\n\nOnly hate the road when you're missin' home\n\nOnly know you love her when you let her go\n\nAnd you let her go\n\n| h   Hammer-on\n| p   Pull-off",
+    "updatedAt": 1798155768911
+  },
+  {
+    "id": "ug_rz_43_e34f",
+    "title": "Demons",
+    "artist": "Imagine Dragons",
+    "key": "Eb",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=LqI78S14Wgg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/imagine-dragons/demons-chords-1149539",
+    "content": "[Verse 1]\n           C\nWhen the days are cold\n           G\nAnd the cards all fold\n           Am\nAnd the saints we see\n          F\nAre all made of gold\n           C\nWhen your dreams all fail\n           G\nAnd the ones we hail\n           Am\nAre the worst of all\n          F\nAnd the blood's run stale\n\n[Pre-chorus 1]\nC                  G\n  I wanna hide the truth\n                Am\nI wanna shelter you\n                   F\nBut with the beast inside\n                       C\nThere's nowhere we can hide\n                  G\nNo matter what we breed\n                     Am\nWe still are made of greed\n                   F\nThis is my kingdom come\n                   C\nThis is my kingdom come\n\n[Chorus]\nC                  G\n  When you feel my heat\n             Am\nLook into my eyes\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide\n              G\nDon't get too close\n            Am\nIt's dark inside\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide\n\n[Verse 2]\n           C\nWhen the curtain's call\n           G\nIs the last of all\n           Am\nWhen the lights fade out\n          F\nAll the sinners crawl\n          C\nSo they dug your grave\n           G\nAnd the masquerade\n           Am\nWill come calling out\n          F\nAt the mess you made\n\n[Pre-chorus 2]\nC                     G\n  Don't wanna let you down\n              Am\nBut I am hell bound\n                       F\nThough this is all for you\n                     C\nDon't wanna hide the truth\n                  G\nNo matter what we breed\n                     Am\nWe still are made of greed\n                   F\nThis is my kingdom come\n                   C\nThis is my kingdom come\n\n[Chorus]\nC                  G\n  When you feel my heat\n             Am\nLook into my eyes\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide\n              G\nDon't get too close\n            Am\nIt's dark inside\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide\n\n[Bridge]\nC                        G\n  They say it's what you make\n                 Am\nI say it's up to fate\n                 F\nIt's woven in my soul\n                  C\nI need to let you go\n                         G\nYour eyes, they shine so bright\n                  Am\nI wanna save that light\n                     N.C.\nI can't escape this now\n                   C\nUnless you show me how\n\n[Chorus]\nC                  G\n  When you feel my heat\n             Am\nLook into my eyes\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide\n              G\nDon't get too close\n            Am\nIt's dark inside\n                     F\nIt's where my demons hide\n                     C\nIt's where my demons hide",
+    "updatedAt": 1798155769655
+  },
+  {
+    "id": "ug_rz_44_yi2l",
+    "title": "Santeria",
+    "artist": "Sublime",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=AEYN5w4T_aM",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sublime/santeria-chords-521535",
+    "content": "[Intro]\nE   G#   C#m   B\n\n[Verse 1]\n        E                          G#\nI don't practice santeria, I ain't got no crystal ball\n  C#m                          B\nI had a million dollars but I'd, I'd spend it all\n   E                                G#\nIf I could find that Heina and that Sancho that she's found\n          C#m                         B\nWell, I'd pop a cap in Sancho and I'd slap her down\n\n[Chorus]\nA        B            E     C#m\n  All I really wanna know my baby\nA        B            E    C#m       A\n  All I really wanna say I can't define\n     B           E   C#m\nIt's love that I need\nA        B\n  But my soul will have to\n\n[Verse 2]\nE                            G#\nWait till I get back, find a Heina of my own\nC#m                        B\nDaddy's gonna love one and all\n  E                                  G#\nI feel the break, feel the break, feel the break\n                    C#m             B\nAnd I gotta live it up, oh yeah, uh huh, well I swear that I\n\n[Chorus]\nA        B            E     C#m\n  All I really wanna know my baby\nA        B            E    C#m       A\n  All I really wanna say I can't define\n     B                 E  C#m\nThat love will make it go\nA    B\n  My soul will have to...\n\n[Solo]\nE   G#   C#m   B   x2\n\n[Chorus]\nA        B           E    C#m\n  All I really wanna say my baby\nA        B            E     C#m      A\n  All I really wanna say is I've got mine\n         B             E          C#m\nAnd I'll make it, yes, I'm comin' up\nA         B\n  Tell Sanchito that if\n\n[Verse 3]\nE                                G#\nHe knows what is good for him he best go run and hide\nC#m                B\nDaddy's got a new 45\n    E                                        G#\nAnd I won't think twice to stick that barrel straight down Sancho's throat\n  C#m                        B\nBelieve me when I say that I got something for his punk ass\n\n[Chorus]\nA        B            E     C#m\n  But I really wanna know my baby\nA         B            E     C#m          A       B\n  What I really wanna say is there's just one way back\n         E  C#m\nAnd I'll make it\n    A    B\nYeah, my soul will have to wait\n\n[Ending]\nE D#5 C#m B A B E7",
+    "updatedAt": 1798155769808
+  },
+  {
+    "id": "ug_rz_45_y3y2",
+    "title": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "key": "F",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=F1mqrCTFoz4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/cyndi-lauper/time-after-time-chords-212085",
+    "content": "* x3 in music video.\n\n[Intro]\n\nF   G   Em   F   x2\n\n[Verse 1]\n\nDm/C  C     Dm/C   C        Dm/C  C        Dm/C     C\nLying in my bed, I hear the clock tick and think of you.\nDm/C   C     Dm/C   C       Dm/C  C       Dm/C    C\nCaught up in circ - les, confu -  sion is nothing new.\nF     G     Em   F              G      Em\nFlash back, warm nights, almost left behind.\nF   G       Em   F\nSuitcase of memories...\n     G\nTime after...\n\n[Verse 2]\n\nDm/C C         Dm/C    C       Dm/C   C       Dm/C  C\nSome times you picture me, I'm walk - ing too far ahead.\nDm/C   C       Dm/C  C     Dm/C  C         Dm/C   C\nYou're calling to    me, I can't hear what you've said.\n     F   G    Em  F       G      Em\nThen you say, go  slow, I fall behind.\nF     G      Em     F\n  The second hand unwinds.\n\n[Chorus]\n\n          G                          Am7\nIf you're lost, you can look and you will find me\nFadd9   G     C\n   time after time.\n       G                           Am7\nIf you fall I will catch you, I'll be waiting\nFadd9  G     C\n  Time after time.\n\n          G                          Am7\nIf you're lost, you can look and you will find me\nFadd9   G     C\n   time after time.\n       G                           Am7\nIf you fall I will catch you, I'll be waiting\nFadd9  G     C\n  Time after time.\n\n[Instrumental]\n\nF   G   Em   F   x2\n\n[Verse 3]\n\nDm/C  C      Dm/C    C         Dm/C   C        Dm/C      C\nAf  - ter my picture fades and dark - ness has turned to grey,\nDm/C    C           Dm/C  C            Dm/C  C      Dm/C    C\nWatch - ing through win - dows, you're wondering if I'm o - kay.\nF  G    Em  F       G      Em\nSecrets stolen from deep inside,\nF     G          Em     F\n  The drum beats out of time.\n\n[Chorus]\n\n          G                          Am7\nIf you're lost, you can look and you will find me\nFadd9   G     C\n   time after time.\n       G                           Am7\nIf you fall I will catch you, I'll be waiting\nFadd9  G     C\n  Time after time.\n\n[Instrumental]\n\nG   Am7   Fadd9 G C   x2 *\n\n[Bridge]\n\nF   G    Em  F       G      Em\nYou say, go  slow, I fall behind.\nF     G      Em     F\n  The second hand unwinds.\n\n[Chorus]\n\n          G                          Am7\nIf you're lost, you can look and you will find me\nFadd9   G     C\n   time after time.\n       G                           Am7\nIf you fall I will catch you, I'll be waiting\nFadd9  G     C\n  Time after time.\n\n          G                          Am7\nIf you're lost, you can look and you will find me\nFadd9   G     C\n   time after time.\n       G                           Am7\nIf you fall I will catch you, I'll be waiting\nFadd9  G     C\n  Time after time.\n\n[Outro]\n\nFadd9  G     C\n  Time after time.\nFadd9  G     C\n  Time after time.\nFadd9  G     C\n  Time after time.\nFadd9  G     C\n  Time after time.\n\n(fade out)",
+    "updatedAt": 1798155769839
+  },
+  {
+    "id": "ug_rz_42_j4o4",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "key": "Bm",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=w3viBe2Q0P8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/imagine-dragons/radioactive-chords-1171909",
+    "content": "Note about strumming patterns: the intro of the song has a more uptempo feel,\nbut the main body of the song including the chorus is definitely at a slow tempo.\n\nG6sus2  3x223x\n\n[Intro]\nAm  C  G6    x3\nG6sus2\n\n[Verse 1]\nAm           C             G\n  I'm waking up to ash and dust\n          D                    Am\nI wipe my brow and I sweat my rust\n              C             G   N.C.\nI'm breathing in the chemicals  (Gasp)\nAm             C           G                 D                   Am\n  I'm breaking in, shaping up, then checking out on the prison bus\n        C            G\nThis is it, the apocalypse\n  D\nWhoa\n\n[Chorus 1]\n           Am            C\nI'm waking up, I feel it in my bones\n G                D\nEnough to make my systems blow\nAm                     C\nWelcome to the new age, to the new age\nG                      D\nWelcome to the new age, to the new age\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive\n\n[Verse 2]\nAm              C             G\n   I raise my flags, dye my clothes\n           D            Am\nIt's a revolution, I suppose\n               C                G\nWe're painted red to fit right in\n  D\nWhoa\nAm              C           G                 D                  Am\n   I'm breaking in, shaping up, then checking out on the prison bus\n        C            G\nThis is it, the apocalypse\n  D\nWhoa\n\n[Chorus 2]\n           Am            C\nI'm waking up, I feel it in my bones\n G                D\nEnough to make my systems blow\nAm                     C\nWelcome to the new age, to the new age\nG                      D\nWelcome to the new age, to the new age\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive\n\n[Bridge]\nAm         Cmaj7 G           D\nAll systems go, sun hasn't died\nAm         Cmaj7  G                D\nDeep in my bones, straight from inside\n\n[Chorus 3]\n           Am            C\nI'm waking up, I feel it in my bones\n G                D\nEnough to make my systems blow\nAm                     C\nWelcome to the new age, to the new age\nG                      D\nWelcome to the new age, to the new age\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive\nAm     C         G            D\n  Whoa, whoa, I'm radioactive, radioactive",
+    "updatedAt": 1798155770020
+  },
+  {
+    "id": "ug_rz_46_zz3m",
+    "title": "Good Riddance Time Of Your Life",
+    "artist": "Green Day",
+    "key": "G",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=fhrK0i-2Nes",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/green-day/good-riddance-time-of-your-life-chords-12835",
+    "content": "[Intro]\n| G       | Cadd9 D  |\n| G       | Cadd9 D  |\n\n[Verse 1]\nG                          Cadd9             D\n  Another turning point, a fork stuck in the road\nG                                Cadd9              D\n  Time grabs you by the wrist, directs you where to go\nEm            D            C                  G\n  So make the best of this test and don't ask why\nEm           D              C                 G\n  It's not a question but a lesson learned in time\n\n[Chorus]\n     Em             G            Em              G\nIt's something unpredictable but in the end it's right\n  Em               D            G\nI hope you had the time of your life\n\n[Interlude]\n|(G)      | Cadd9 D  |\n| G       | Cadd9 D  |\n\n[Verse 2]\nG                             Cadd9                D\n  So take the photographs and still frames in your mind\nG                        Cadd9                D\n  Hang it on a shelf, in good health and good time\nEm           D            C            G\n  Tattoos of memories and dead skin on trial\nEm              D            C             G\n  For what it's worth it was worth all the while\n\n[Chorus]\n     Em             G            Em              G\nIt's something unpredictable but in the end it's right\n  Em               D            G\nI hope you had the time of your life\n\n[Instrumental]\n|(G)      | Cadd9 D  |\n| G       | Cadd9 D  |\n| G       | Cadd9 D  |\n| G       | Cadd9 D  |\n| Em  D   | C    G   |\n| Em  D   | C    G   |\n\n[Chorus]\n     Em             G            Em              G\nIt's something unpredictable but in the end it's right\n  Em               D            G\nI hope you had the time of your life\n\n[Interlude]\n|(G)      | Cadd9 D  |\n| G       | Cadd9 D  |\n\n[Chorus]\n     Em             G            Em              G\nIt's something unpredictable but in the end it's right\n  Em               D            G\nI hope you had the time of your life\n\n[Outro]\n|(G)      | Cadd9 D  |\n| G       | Cadd9 D  |\n| G",
+    "updatedAt": 1798155770078
+  },
+  {
+    "id": "ug_rz_51_s6ik",
+    "title": "Nak Dara Rindu",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/nak-dara-rindu-chords-1450580",
+    "content": "[Verse]\n            G#  A#m         G#\nDi waktu malam, bulan mengambang\n        Cm     A#m D#        G#\nSunyi damai, damai sekelilingku\nA#m       D#      G#     A#m         D# G#\n    Terdengar nan sayup,     bintang seribu\nCm           F#     D#      G#   D#        G#\n   Membujuk rayu kerna merindu lagu yang dulu.\n\n[Verse]\nD#         G#   A#m        G#\nDi waktu malam, bulan purnama\n        Cm     A#m      G#\nAngin laut meniup-niup tenang\nA#m    D#    G#    A#m      D#    G#\n  Mengatakan sayang,   berlagu merdu\nCm            F#    D#  C#   G#      D#      G#\n   Bermadah sayu, lemah mendayu, nak dara rindu.\n\n[Chorus]\n               A#m   D#      G#\nTanjong Katong,     airnya biru\n             A#m     D#       G#\nTempat mandi     nak dara jelita\n          C#          D#        G#\nSama sekampung, hai sedang dirindu\n Fm      A#m  D#      G#\nInikan lagi jauh di mata.\n\n[Chorus]\n               A#m   D#      G#\nTanjong Katong,     airnya biru\n             A#m     D#       G#\nTempat mandi     nak dara jelita\n          C#          D#        G#\nSama sekampung, hai sedang dirindu\n Fm      A#m  D#      G#\nInikan lagi jauh di mata.",
+    "updatedAt": 1798155771784
+  },
+  {
+    "id": "ug_rz_50_8z8q",
+    "title": "21 Guns",
+    "artist": "Green Day",
+    "key": "Dm",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/green-day/21-guns-chords-823449",
+    "content": "A   577655\nBb  x13331\nC   x35553\nDm  x57765\nF   133211\n\nBb5 x133xx\nC5  x355xx\nC/E 032xxx\nD5  x577xx\nF5  133xxx\n\n[Intro]\nDm  Bb  F  C\nDm  Bb  F  C\n\n[Verse]\nDm        Bb                F         C\n   Do you know what's worth fighting for,\nDm           Bb        F      C\n   When it's not worth dying for?\nDm         Bb        F        C\n   Does it take your breath away\n        Bb                  C\nAnd you feel yourself suffocating?\nDm          Bb         F         C\n   Does the pain weigh out the pride?\nDm         Bb         F         C\n   And you look for a place to hide?\nDm         Bb             F        C\n   Did someone break your heart inside?\n           Bb         C5\nYou're in ruins\n\n[Chorus]\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5\nLay down your arms\nF5           C5\nGive up the fight\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5 F5        C5\nThrow up your arms into the sky,\n        Bb5  F5  C5\nYou and I\n\n[Verse]\nDm             Bb     F           C\n   When you're at the end of the road\nDm         Bb       F            C\n   And you lost all sense of control\nDm          Bb            F            C\n   And your thoughts have taken their toll\n          Bb                             C\nWhen your mind breaks the spirit of your soul\nDm      Bb             F       C\n   Your faith walks on broken glass\nDm         Bb       F        C\n   And the hangover doesn't pass\nDm           Bb   F         C\n   Nothing's ever built to last\n           Bb         C5\nYou're in ruins.\n\n[Chorus]\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5\nLay down your arms\nF5           C5\nGive up the fight\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5 F5        C5\nThrow up your arms into the sky,\n        Bb5  F5  C5\nYou and I\n\n[Bridge]\nD5         Bb5    F5            C5\n   Did you try to live on your own\nD5          Bb5             F5         A5\n   When you burned down the house and home?\nD5         Bb5       F5            A5\n   Did you stand too close to the fire?\n       Bb5                  C5              F5\nLike a liar looking for forgiveness from a stone\n\n[Solo]\n|F5  C/E |D5  C5  |Bb5  F5  |C5      |\n|F5  C/E |D5  C5  |Bb5  F5  |C5      |\n|Bb5 F5  |A5      |\n\n[Break]\nDm Bb F C\nDm Bb F C\n\n[Verse]\nDm           Bb      F             C\n   When it's time to live and let die\nDm         Bb         F       C\n   And you can't get another try\nDm           Bb          F          C\n   Something inside this heart has died\n           Bb\nYou're in ruins.\n\n[Chorus]\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5\nLay down your arms\nF5           C5\nGive up the fight\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5 F5        C5\nThrow up your arms into the sky\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5\nLay down your arms\nF5           C5\nGive up the fight\nF5   C/E  D5\nOne, 21 guns\nC5             Bb5 F5        C5\nThrow up your arms into the sky,\n        Bb5  F5  C5\nYou and I",
+    "updatedAt": 1798155771785
+  },
+  {
+    "id": "ug_rz_49_2niu",
+    "title": "Nestapa Hareudang",
+    "artist": "Pasukan Perang",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/pasukan-perang/nestapa-hareudang-chords-3047716",
+    "content": "[Intro]\n        G#m F# C#m D# 2x\n        G#m D#\n\n[Verse]\nG#m               D#\nNestapa di gurun pasir\nC#m                   D#\nMerana karena panas hawanya\nG#m            D#\nAkupun merasa aneh\nC#m                   D#\nGurun pasir mengapa panas hawanya\n\nF#                    C#m            D# - D# - E - E - D#\nCoba dengar dengar cerita ini apakah ini\n\n   G#m\nHareudang hareudang, hareudang\n              F#\nPanas panas panas\n  C#m           D#                G#m  D#\nselalu selalu selalu panas dan hareudang\n\n   G#m\nHareudang hareudang, hareudang\n              F#\nPanas panas panas\n  C#m           D#                G#m  D#\nselalu selalu selalu panas dan hareudang\n\n[Instrumental]\nG#m D# C#m D# 2x\n\n[Verse]\nF#                    C#m            D# - D# - E - E - D#\nCoba dengar dengar cerita ini apakah ini\n\n   G#m\nHareudang hareudang, hareudang\n              F#\nPanas panas panas\n  C#m           D#                G#m  D#\nselalu selalu selalu panas dan hareudang\n\n   G#m\nHareudang hareudang, hareudang\n              F#\nPanas panas panas\n  C#m           D#                G#m  D#\nselalu selalu selalu panas dan hareudang\n\nF#                    C#m            D# - D# - E - E - D#\nCoba dengar dengar cerita ini apakah ini\n\n[Outro]\nG#m F# C#m D# 2x G#m.",
+    "updatedAt": 1798155771785
+  },
+  {
+    "id": "ug_rz_48_7x5r",
+    "title": "Death Bed Coffee For Your Head",
+    "artist": "Powfu",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/powfu/death-bed-coffee-for-your-head-chords-2979347",
+    "content": "[Intro: beabadoobee]\n C                              Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed\n\n[Verse 1: Powfu]\n              C\nYeah, I don't wanna fall asleep, I don't wanna pass away\n        Cmaj7\nI been thinkin' of our future 'cause I'll never see those days\n         F\nI don't know why this has happened, but I probably deserve it\n   Fm\nI tried to do my best, but you know that I'm not perfect\n        C\nI been prayin' for forgiveness, you've been prayin' for my health\n Cmaj7\nWhen I leave this Earth, hopin' you'll find someone else\n        F\n'Cause yeah, we still young, there's so much we haven't done\n        Fm\nGettin' married, start a family, watch your husband with his son\n    C\nI wish it could be me, but I won't make it out this bed\n   Cmaj7\nI hope I go to heaven so I see you once again\n    F\nMy life was kinda short, but I got so many blessings\n  Fm                                        N.C.\nHappy you were mine, it sucks that it's all ending\n\n[Chorus: beabadoobee & Powfu]\n C                             Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed (Yeah, ayy)\nC                               Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed (Ayy, yeah)\n\n[Verse 2: Powfu]\n     C\nI'm happy that you're here with me, I'm sorry if I tear up\n     Cmaj7\nWhen me and you were younger, you would always make me cheer up\nF\nTaking goofy videos and walking through the park\n           Fm                                       N.C.\nYou would jump into my arms every time you heard a bark\nC\nCuddle in your sheets, sang me sound asleep\nCmaj7\nI sneak out through your kitchen at exactly one oh three\n F\nSundays went to church, on Mondays watched a movie\nFm\nSoon you'll be alone, sorry that you have to lose me\n\n[Chorus: beabadoobee & Powfu]\nC                              Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed\n C                             Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm           N.C.\nIt'll get you up and goin' out of bed\n\nC                               Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed\nC                              Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed\n\n[Outro: beabadoobee]\nC                               Cmaj7\nDon't stay awake for too long, don't go to bed\n                    F\nI'll make a cup of coffee for your head\n                      Fm\nIt'll get you up and goin' out of bed",
+    "updatedAt": 1798155771786
+  },
+  {
+    "id": "ug_rz_47_e6cs",
+    "title": "People Are Strange",
+    "artist": "The Doors",
+    "key": "Em",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-doors/people-are-strange-chords-1051319",
+    "content": "People Are Strange Chords\nThe Doors 1967 (Strange Days) ***\n\ne|---------|\nB|---------|\nG|---------|\nD|---------|\nA|-2-0-----|\nE|-----3-2-|\n\nor: B7 A G B7\n\n[Verse]\n\nEm                 Am            Em\nPeople are strange when you're a stranger,\nAm         Em   B7           Em\nFaces look ugly when you're alone.\nEm                Am            Em\nWomen seem wicked when you're unwanted,\nAm            Em   B7          Em\nStreets are uneven when you're down.\n\n[Chorus]\n\nB7          **\nWhen you're strange\nG                     B7\nFaces come out of the rain.\n\nWhen you're strange\nG                     B7\nNo one remembers your name\n\nWhen you're strange,\n\nWhen you're strange,\n                   B7 A G B7*\nWhen you're strange.\n\n[Verse]\n\nEm                 Am            Em\nPeople are strange when you're a stranger,\nAm         Em   B7           Em\nFaces look ugly when you're alone.\nEm                Am            Em\nWomen seem wicked when you're unwanted,\nAm            Em   B7          Em\nStreets are uneven when you're down.\n\n[Chorus]\n\nB7\nWhen you're strange\nG                     B7\nFaces come out of the rain.\n\nWhen you're strange\nG                     B7\nNo one remembers your name\n\nWhen you're strange,\n\nWhen you're strange,\n                   B7 A G B7*\nWhen you're strange.\n\nAlright, yeh..\n\nEm  Am Em  Am Em  B7 Em x2\n\nB7\nWhen you're strange\nG                     B7\nFaces come out of the rain.\n\nWhen you're strange\nG                     B7\nNo one remembers your name\n\nWhen you're strange,\n\nWhen you're strange,\n\nWhen you're strange.\n\n*   Or use opening tab instead and F# could replace B7 here\n**  You could also place the B7 over strange, rather then at the beginning of the line\n*** Alternates:\n\nCapo II\n\nEm = Dm\nAm = Gm\nB7 = A7\nG  = F\nA  = G\nF# = E\n\nOpen (These chords are not in the original key)\n\nEm = Am\nAm = Dm\nB7 = E7\nG  = C\nA  = D\nF# = B\n\nSet8",
+    "updatedAt": 1798155771795
+  },
+  {
+    "id": "ug_rz_52_ypqp",
+    "title": "Srikandi Cintaku",
+    "artist": "Bloodshed",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=KIlV5nY8YXw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bloodshed/srikandi-cintaku-chords-1117438",
+    "content": "[Intro]\nEm Am D G C Am B E\nEm Am D G C Am B Em\n\n[Verse 1]\nEm            Am   D        G\nDingin malam tirai kenanganku\nB7       Em       C        B7\nMenyerlahkan sekurun ingatan\nEm           Am   D        G\nTerciptalah rimba kehidupan\nB7      Em   C   B7     Em\nPercintaan dalam perjuangan\n\n[Verse 2]\nEm         Am     D     G\nKesetiaan sebagai bekalan\nB7      Em    C        B7\nBisikan penuh pengharapan\nEm           Am   D         G\nTiada garis dapat memisahkan\nB7     Em   C      B7   Em\nSegalanya kudratMu Tuhan\n\n[Bridge]\nG          D      G\nAlam bagai mengerti\nG           D     B7\nSegala yang terjadi\nD                 G\nEmbun menitis panas simpati\n Am                    B\nPertemuan tiada awal akhir\n\n[Chorus]\nEm                     C\nPerutusan berdarah ku terima\n B                      Em\nGugur kuntum di tengah halaman\nEm                  Am\nMedan ini kurasakan sepi\n B       Em\nTerpaku pilu\n\n[Verse 3]\nEm          Am      D     G\nKu semaikan pepohon kemboja\nB7         Em   C        B7\nYang bunganya adalah hati ku\nEm         Am     D     G\nSemadilah dalam kedamaian\nB7    Em   C     B7     Em\nSemangatku tetap bersamamu\n\n[Solo]\nG D G   G D B   D G   Am B\n\n[Chorus]\nEm                     C\nKan kuusung oh! jenazah cinta\n B                    Em\nSemadikan nisan kasih suci\nEm                   Am\nSemangatmu tetap bersamaku\nB        Em\nSelama pasti\n\nEm         Am      D      G\nDebu malam meragut kenangan\nB7       Em     C        B7\nMenyedarkan dari lamunanku\nEm          Am    D       G\nPercintaan dalam perjuangan\nB7     Em    C     B7    Em\nKau abadi Srikandi Cintaku\n\n[Outro]\nEm Am D G B Em C B Em Am D\nG B Em B7 Em\n\nAm D G B Em C B Em Am D G\nB Em B E",
+    "updatedAt": 1798155773062
+  },
+  {
+    "id": "ug_rz_55_iz4i",
+    "title": "The Man Who Sold The World",
+    "artist": "Nirvana",
+    "key": "C#m",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=fregObNcHC8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nirvana/the-man-who-sold-the-world-chords-651988",
+    "content": "C#   x4666x\n\n[Intro]\n\n    N.C.\neb|-------------------------|-------------------------|\nBb|-------------------------|-------------------------|\nGb|-2--2--2--0----2h3p2--0--|-2--2--2--0----2h3p2--0--| x2\nDb|-------------------------|-------------------------|\nAb|-------------------------|-------------------------|\nEb|-------------------------|-------------------------|\n\n    F                                                   Dm\neb|-------------------------|-------------------------|-------------------------|\nBb|-------------------------|-------------------------|-------------------------|\nGb|-2--2--2--0----2h3p2--0--|-2--2--2--0----2h3p2--0--|-2-----------------------|\nDb|-------------------------|-------------------------|-------------------------|\nAb|-------------------------|-------------------------|-------------------------|\nEb|-------------------------|-------------------------|-------------------------|\n\n[Verse 1]\n                    A                          Dm\nWe passed upon the stair, we spoke of was and when\n                   A                          F\nAlthough I wasn't there, he said I was his friend\n                   C                       A\nWhich came as a surprise, I spoke into his eyes\n                     Dm                     C\nI thought you died alone, a long long time ago\n\n[Chorus 1]\n            F\nOh no, not me\n   C#             F\nWe never lost control\n        C       F\nYou're face to face\n         C#                     A\nWith the man who sold the world\n\n[Interlude 1]\nA   Dm   F   Dm\n\n[Verse 2]\n                         A                          Dm\nI laughed and shook his hand, and made my way back home\n                         A                            F\nI searched for form and land, for years and years I roamed\n                     C                        A\nI gazed a gazeless stare, we walked a million hills\n                   Dm                     C\nI must have died alone, a long long time ago\n\n[Chorus 2]\n                F\nWho knows, not me\n  C#             F\nI never lost control\n        C       F\nYou're face to face\n         C#                     A\nWith the man who sold the world\n\n[Interlude 2]\nA   Dm\n\n[Chorus 3]\n    C           F\nWho knows, not me\n   C#             F\nWe never lost control\n        C       F\nYou're face to face\n         C#                     A\nWith the man who sold the world\n\n[Solo]\nA   Dm   F   Dm   x3\nA   Dm   F\n\n| h  Hammer on\n| p  Pull off",
+    "updatedAt": 1798155773117
+  },
+  {
+    "id": "ug_rz_56_fjv2",
+    "title": "Where Did You Sleep Last Night",
+    "artist": "Nirvana",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=hEMm7gxBYSc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nirvana/where-did-you-sleep-last-night-chords-47489",
+    "content": "[Intro]\n\neb|---0-0---------------3--3-3--------------0-0-0--|\nBb|---0-0-----------2-2-0--0-0-4--4-4-4-4---0-0-0--|\nGb|-----x-----------2-2-0--0-0-4--4-4-4-4---x-x-x--| continue strumming E5,\nDb|-2---2--------2--2-2-0--0-0-4--4-4-4-4---2-2-2--| then repeat\nAb|-2---2--------0--0-0-x--x-x-2--2-2-2-x---2-2-2--|\nEb|-0---0--0-2-3--------3--3-3----------2b--0-0-0--|\n\n[Verse]\n   E                    A      G\nMy girl, my girl, don't lie to me\n        B                        E\nTell me where did you sleep last night\n       E\nIn the pines, in the pines\n          A              G\nWhere the sun don't ever shine\n        B                      E\nI would shiver the whole night through\n\n[Chorus]\n   E                    A        G\nMy girl, my girl, where will you go\n    B                         E\nI'm going where the cold wind blows\n       E\nIn the pines, in the pines\n          A              G\nWhere the sun don't ever shine\n        B                      E\nI would shiver the whole night through\n\n[Verse]\n    E                   A       G\nHer husband, was a hard working man\n      B                E\nJust about a mile from here\n    E                   A       G\nHis head was found in a driving wheel\n        B              E\nBut his body never was found\n\n[Verse]\n   E                    A      G\nMy girl, my girl, don't lie to me\n        B                        E\nTell me where did you sleep last night\n       E\nIn the pines, in the pines\n          A              G\nWhere the sun don't ever shine\n        B                      E\nI would shiver the whole night through\n\n[Interlude]\nE  A G B E\n\n[Chorus]\n   E                    A        G\nMy girl, my girl, where will you go\n    B                         E\nI'm going where the cold wind blows\n       E\nIn the pines, in the pines\n          A              G\nWhere the sun don't ever shine\n        B                      E\nI would shiver the whole night through\n\n[Verse]\n   E                    A      G\nMy girl, my girl, don't lie to me\n        B                        E\nTell me where did you sleep last night\n       E\nIn the pines, in the pines\n          A              G\nWhere the sun don't ever shine\n        B                      E\nI would shiver the whole night through\n\n   E                    A        G\nMy girl, my girl, where will you go\n    B                         E\nI'm going where the cold wind blows\n       E\nIn the pines, the pines\n    A        G\nThe sun, the shine\n     B                      E\nI'll shiver the whole night through\n\nh   Hammer on\nb   Bend\nx   Dead note",
+    "updatedAt": 1798155773120
+  },
+  {
+    "id": "ug_rz_54_pl09",
+    "title": "Beginilah Nasib",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=kGzFkm6QPcQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/beginilah-nasib-chords-2312455",
+    "content": "[Chorus]\nEm                      B\nBeginilah nasib diriku yang malang\nEm                       Am                      Em\noh tuhan tak boleh bersenang lenang\n         Am                       Em\nberehat sekejap isteri dah meradang\n         B                             Em\nkerja berat takut reput tulang\n\n[Instrumental]\nEm  Am  D G B\n\nEm                         Am                    B\ntidak lah boleh ku kenang lah kenang\n                D        Am             B\noh air lah mata jatuh berlenang\n           B                          Em\nkaram di laut dapat ku renang\n              Am                          B\nkaram di hati nak bayar hutang\n\n[Chorus]\nEm                      B\nBeginilah nasib diriku yang malang\nEm                       Am                      Em\noh tuhan tak boleh bersenang lenang\n         Am                       Em\nberehat sekejap isteri dah meradang\n         B                             Em\nkerja berat takut reput tulang\n\n[Instrumental]\nEm  Am  D G B\n\nEm                         Am                    B\ntidak lah boleh ku kenang lah kenang\n                D        Am             B\noh air lah mata hai jatuh berlenang\n           B                          Em\nkaram di laut dapat ku renang\n              Am                          B\nkaram di hati nak bayar hutang\n\n[Chorus]\nEm                      B\nBeginilah nasib diriku yang malang\nEm                       Am                      Em\noh tuhan tak boleh bersenang lenang\n         Am                       Em\nberehat sekejap isteri dah meradang\n         B                             Em\nkerja berat takut reput tulang",
+    "updatedAt": 1798155773449
+  },
+  {
+    "id": "ug_rz_53_cf3a",
+    "title": "Dont Stop Believin",
+    "artist": "Journey",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=1k8craCGpgs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/journey/dont-stop-believin-chords-275297",
+    "content": "[Intro]\n   E           B            C#m          A\ne|------------------------------------------------------|\nB|------------------------------------------------------|\nG|------------------------------------------------------|\nD|------------------------------------------------------|\nA|-------------2--------4-6-4--------6-7-0--------6-7---|\nE|-0-------2-4----------------------------------------0-|\n\n   E           B            G#m          A\ne|------------------------------------------------------|\nB|------------------------------------------------------|\nG|------------------------------------------------------|\nD|-----------------------------------6------------------|\nA|-------------2--------4-6--------------0--------6-7---|\nE|(0)------2-4--------------4----------4----------------|\n\n[Verse 1]\nE        B              C#m           A\n  Just a small town girl, living in a lonely world\nE              B                    G#m   A\n  She took the midnight train going anywhere\nE        B       C#m                  A\n  Just a city boy, born and raised in south Detroit\nE             B                    G#m   A\n  He took the midnight train going anywhere\n\nE  B  C#m  A\nE  B  G#m  A\n\nE               B         C#m                   A\n  A singer in a smoky room, a smell of wine and cheap perfume\nE                      B                        G#m           A\n  For a smile they can share the night, it goes on and on and on and on\n\n[Chorus]\nA                E\nStrangers waiting up and down the boulevard\n      A                         E\nTheir shadows searching in the night\nA                    E\nStreetlights, people, living just to find emotion\nA                        B  E   B  E A\nHiding, somewhere in the night\n\nE  B  C#m  A\n\n[Verse 2]\nE                 B          C#m         A\n  Working hard to get my fill, everybody wants a thrill\nE                    B                   G#m      A\n  Paying anything to roll the dice, just one more time\nE               B              C#m                 A\n  Some will win, some will lose, some were born to sing the blues\nE               B                   G#m           A\n  Oh, the movie never ends; it goes on and on and on and on\n\n[Chorus]\nA                E\nStrangers waiting up and down the boulevard\n      A                         E\nTheir shadows searching in the night\nA                    E\nStreetlights, people, living just to find emotion\nA                        B  E   B  E A\nHiding, somewhere in the night\n\nE  B  C#m  A\nE  B  G#m  A\n\n[Outro]\nE            B      C#m              A\nDon't stop believing, hold on to the feeling\nE          B     G#m  A\nStreetlight people\nE            B      C#m         A\nDon't stop believing, hold oooooooon\nE          B     G#m  A\nStreetlight people\nE             B     C#m              A\nDon't stop believing, hold on to the feeling\nE          B      G#m  A\nStreetlight people\n\n(fade out)",
+    "updatedAt": 1798155773533
+  },
+  {
+    "id": "ug_rz_61_ts0p",
+    "title": "Lake Of Fire",
+    "artist": "Nirvana",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nirvana/lake-of-fire-chords-1489074",
+    "content": "Intro  Em   D G|Em  A G|Em  D G|A  D Em|Em  D Em|Em  D Em||\n\n[Chorus]\nEm                   D            G\n Where do bad folks go when they die\n      Em                          A          G\nThey don't go to heaven where the angels fly\nEm               D        G\nGo to a lake of fire and fry\n A                        D         Em\nSee them again 'till the fourth of July\n\nInt   Em    D Em|Em   D Em||\n\n[Verse 1]\nBm                 G\nI knew a lady who came from Duluth\nBm                      F#\nBitten by a dog with a rabid tooth\n    Bm                        G\nShe went to her grave just a little too soon\n  A                              Bm\nFlew and lay down on the yellow moon\n\n[Chorus]\nEm                   D            G\n Where do bad folks go when they die\n      Em                          A          G\nThey don't go to heaven where the angels fly\nEm               D        G\nGo to a lake of fire and fry\n A                        D         Em\nSee them again 'till the fourth of July\n\nInt   Em    D Em|Em   D Em||\n\n[Verse 2]\nBm              G\nPeople cry and people moan\n Bm                      F#\nLook for a dry place to call their home\nBm                         G\nTry to find some place to rest their bones\n          A                            Bm\nWhile the angels and the devils try to make 'em their own\n\n[Chorus]\nEm                   D            G\n Where do bad folks go when they die\n      Em                          A          G\nThey don't go to heaven where the angels fly\nEm               D        G\nGo to a lake of fire and fry\n A                        D         Em\nSee them again 'till the fourth of July\n\nInt   Em    D Em|Em   D Em| Em    D Em|Em   D Em||\n\nOutro Solo  Em    D Em||x8",
+    "updatedAt": 1798155775658
+  },
+  {
+    "id": "ug_rz_58_o0ij",
+    "title": "Teenage Dirtbag",
+    "artist": "Wheatus",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wheatus/teenage-dirtbag-chords-927822",
+    "content": "[Intro]\nE B E A E B E A\n\n(Let top two open notes ring)\ne|--------0--------0--------0-------0-|\nB|--------0--------0--------0-------0-|\nG|---------4-4-x-------------2-2-x----|\nD|-2-2-x---4-4-x----2-2-x----2-2-x----|\nA|-2-2-x---2-2-x----2-2-x----0-0-x----|\nE|-0-0-x------------0-0-x-------------|\n\n[Verse 1]\n    E          B\nHer name is Noelle,\nE            A\nI have a dream about her.\nE             B\nShe rings my bell.\n      E              A\nI got gym class in half an hour.\nE            B\nOh, how she rocks,\n   E              A\nIn keds and tube socks,\n    C#m          A          B\nBut she doesn't know who I am,\n    C#m          A      B\nAnd she doesn't give a damn about me.\n\n[Chorus 1]\n\ne|----------------------------------------------------------|---------|\nB|----------------------------------------------------------|---------|\nG|--------2-2---4-4-------------------2-2---4-4-------------|---------|\nD|--2-2---2-2---4-4-----6-------2-2---2-2---4-4-----6-------|---------|\nA|--2-2---0-0---2-2---4-----6---2-2---0-0---2-2---4-----6---|---7---9-|\nE|--0-0-------------------4-----0-0-------------------4-----|-5---7---|\n\n       E          A         B      C#m    G#m\n'Cause I'm just a teenage dirtbag, baby.\n      E          A         B      C#m     G#m\nYeah, I'm just a teenage dirtbag, baby.\nE         A       B    C#m   G#m   E  A (6/4) B C#m G#m A B\nListen to Iron Maiden, baby, with me.\n\n[Instrumental]\nE B E A E B E A\n\n[Verse 2]\n    E           B\nHer boyfriend's a dick\nE            A\nand he brings a gun to school,\nE             B\nAnd he'd simply kick\n  E              A\nMy ass if he knew the truth.\nE            B\nHe lives on my block\nE            A\nAnd he drives an Iroc\n    C#m          A          B\nBut he doesn't know who I am,\n    C#m          A          B\nAnd he doesn't give a damn about me.\n\n[Chorus 2]\n       E          A         B      C#m    G#m\n'Cause I'm just a teenage dirtbag, baby.\n      E          A         B      C#m     G#m\nYeah, I'm just a teenage dirtbag, baby.\nE         A       B    C#m   G#m   E  A (6/4) B C#m G#m A B\nListen to Iron Maiden, baby, with me.\n\n[Bridge 1]\nE  Asus2    E   Asus2         E    Asus2\n        Yeeah, -------- Dirtbag, ----------\n    C#m     G#m      A          B\nNo, she doesn't know what she's missing.\n\nE  Asus2    E   Asus2         E    Asus2\n        Yeeah, -------- Dirtbag, ----------\n    C#m     G#m      A          B\nNo, she doesn't know what she's missing.\n\n[Instrumental]\nE B E A\n\n[Verse 3]\nE             B\nMan, I feel like mold,\n  E              A\nIt's prom night and I am lonely.\nE             B\nLo and behold:\n  E              A\nShe's walking over to me.\nE             B\nThis must be fake,\n  E              A\nMy lip starts to shake.\nC#m          A          B\nHow does she know who I am?\n    C#m          A          B\nAnd why does she give a damn about me?\n\n[Chorus 3] (same chords but softer than previous choruses, possibly pluck certain notes)\n             E          A      B      C#m    G#m\nI've got two tickets to Iron Maiden, baby.\nE              A       B        C#m     G#m\nCome with me Friday, don't say maybe.\nE           A       B       C#m G#m  E  A (6/4) B C#m G#m A B\nI'm just a teenage dirtbag baby like you.\n\n[Bridge 2]\nE  Asus2    E   Asus2         E    Asus2\n        Yeeah, -------- Dirtbag, ----------\n    C#m     G#m      A          B\nNo, she doesn't know what she's missing.\n\nE  Asus2    E   Asus2         E    Asus2\n        Yeeah, -------- Dirtbag, ----------\n    C#m     G#m      A        B    E    B\nNo, she doesn't know what she's   mis - sing.\n\n[Outro]\nE  A  E  B  E   A (G#m) (F#m)  E",
+    "updatedAt": 1798155775658
+  },
+  {
+    "id": "ug_rz_59_1df9",
+    "title": "Whats Up",
+    "artist": "4 Non Blondes",
+    "key": "A",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/4-non-blondes/whats-up-chords-349210",
+    "content": "\"What's Up\" by 4 Non Blondes\n\nCapo II\n\n[Intro]\n\nG  Am  C  G ,\n\nTab is not relative to the capo.\n                G                         Am\n      .  .\ne|------------|-------------------------|---------------------------|\nB|------------|-------------------------|---------------------------|\nG|-/9-9--9--9-|-------------------------|------------2----------2---|\nD|------------|-7-----------------7-7-\\-|-4-----2h4-----4--2--4---4-|\nA|------------|-------------------------|---------------------------|\nE|------------|-------------------------|---------------------------|\n\n   C                           G                         (over verse)\ne|---------------------------|--------------------------|-------------\nB|------------------------5b-|--------------------------|-------------\nG|-2------------------7---5b-|--------------------------|-------------\nD|------------------7---7----|-7------------------------|-7-----------\nA|---------------------------|------------------7--5-7--|-------------\nE|---------------------------|--------------------------|-------------\n\n/ = slide up, \\ = slide down, . = staccato, h = hammer on, b = bend (slight)\n\n[Verse 1]\nG\n  Twenty-five years and my life is still\nAm\nTrying to get up that great big hill\n   C               G\nOf hope for a destination\n  G\nI realized quickly when I knew I should\n         Am\nThat the world was made up of this brotherhood\n   C                      G\nOf man, for whatever that means\n\n[Pre-Chorus]\n         G\nAnd so I cry sometimes when I'm lying in bed\n        Am\nJust to get it all out, what's in my head\n      C                         G\nand I - I am feeling a little peculiar\n         G\nAnd so I wake in the morning and I step outside\n      Am\nand I take a deep breath and I get real high and\n  C                                             G\nI scream from the top of my lungs \"What's going on?\"\n\n[Chorus]\n            G           Am\nAnd I said \"Heyeyeyeyey Heyeyey\"\n        C                 G\nI said \"Hey, what's going on?\"\n            G           Am\nAnd I said \"Heyeyeyeyey Heyeyey\"\n        C                 G\nI said \"Hey, what's going on?\"\n\n[Interlude]\nG      Am  C   G\n Ooh, Ooh Ooh\nG      Am  C   G\n Ooh, Ooh Ooh\n\n[Verse 2]\n      G                    Am\nAnd I try, oh my God, do I try\n              C                  G\nI try all the time, in this institution\n      G                     Am\nAnd I pray, oh my God, do I pray\n                    C\nI pray every single day\n          G\nFor a revolution\n\n[Pre-Chorus]\n         G\nAnd so I cry sometimes when I'm lying in bed\n        Am\nJust to get it all out, what's in my head\n      C                         G\nand I - I am feeling a little peculiar\n         G\nAnd so I wake in the morning and I step outside\n      Am\nand I take a deep breath and I get real high and\n  C                                             G\nI scream from the top of my lungs \"What's going on?\"\n\n[Chorus]\n            G           Am\nAnd I said \"Heyeyeyeyey Heyeyey\"\n        C                 G\nI said \"Hey, what's going on?\"\n            G           Am\nAnd I said \"Heyeyeyeyey Heyeyey\"\n        C                 G\nI said \"Hey, what's going on?\"\n\n            G           Am\nAnd I said \"Heyeyeyeyey Heyeyey\"\n        C                 G\nI said \"Hey, what's going on?\"\n            G           Am\nAnd I said \"Heyeyeyeyey HeyeYEYEYE\"\n        C                 G\nI said \"Hey, what's going on?\"\n\n[Interlude]\nG      Am  C   G\n Ooh, Ooh Ooh\n\n[Outro]\nG\n  Twenty-five years and my life is still\nAm                                      C\nTrying to get up that great big hill of hope\n            G\nFor a destination",
+    "updatedAt": 1798155775658
+  },
+  {
+    "id": "ug_rz_57_b9y3",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "key": "Bm",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/eagles/hotel-california-chords-46190",
+    "content": "[Intro]\nAm   E7   G   D   F   C   Dm   E7   x2\n\n[Verse]\nAm                         E7\n  On a dark desert highway, cool wind in my hair\nG                      D\n  Warm smell of colitas rising up through the air\nF                          C\n  Up ahead in the distance, I saw a shimmering light\nDm\n   My head grew heavy and my sight grew dim\nE7\n  I had to stop for the night\n\nAm                               E7\n  There she stood in the doorway; I heard the mission bell\nG\n  And I was thinking to myself\n              D\nThis could be heaven or this could be hell\nF                          C\n  Then she lit up a candle, and she showed me the way\nDm\n   There were voices down the corridor,\nE7\n  I thought I heard them say...\n\n[Chorus]\nF                          C\n  Welcome to the Hotel California\n       E7                                         Am\nSuch a lovely place (such a lovely place), such a lovely face\nF                               C\nPlenty of room at the Hotel California\n    Dm                                       E7\nAny time of year (any time of year), you can find it here\n\n[Verse]\nAm                            E7\n Her mind is Tiffany-twisted, she got the Mercedes bends\nG                                     D\n She got a lot of pretty, pretty boys   she calls friends\nF                                   C\n  How they danced in the courtyard, sweet summer sweat\nDm                       E7\n  Some dance to remember, some dance to forget\n\nAm                           E7\n  So I called up the captain; Please bring me my wine (he said)\nG                                     D\n We haven't had that spirit here since 1969\nF                                         C\n  And still those voices are calling from far away\nDm\n   Wake you up in the middle of the night\nE7\n  Just to hear them say...\n\n[Chorus]\nF                         C\n Welcome to the Hotel California\n       E7                                         Am\nSuch a lovely place (such a lovely place), such a lovely face\n        F                             C\nThey're livin' it up at the Hotel California\n       Dm                                               E7\nWhat a nice surprise (what a nice surprise), bring your alibis\n\n[Verse]\nAm                        E7\n   Mirrors on the ceiling; the pink champagne on ice (and she said)\nG                                D\n  We are all just prisoners here, of our own device\nF                              C\n  And in the master's chambers, they gathered for the feast\nDm\n They stab it with their steely knives but they\nE7\njust can't kill the beast\n\nAm                             E7\n   Last thing I remember, I was running for the door\nG                                       D\n  I had to find the passage back to the place I was before\nF                                  C\n  Relax, said the night man; we are programmed to receive\nDm\n  You can check out any time you like\nE7\n But you can never leave...\n\n[Outro Solo]\nAm   E7   G   D   F   C   Dm   E7   x3\n\n[Harmonies]\nAm   E7   G   D   F   C   Dm   E7   x2\n(fade out)",
+    "updatedAt": 1798155775659
+  },
+  {
+    "id": "ug_rz_60_dj28",
+    "title": "Killing Me Softly With His Song",
+    "artist": "Roberta Flack",
+    "key": "Fm",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/roberta-flack/killing-me-softly-with-his-song-chords-68506",
+    "content": "[Chorus]\n\nEm                         Am\nStrumming my pain with his fingers\nD7                       G\nSinging my life with his words\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n           Fmaj7\nKilling me softly\n         E\nwith his song\n\nAm7/D   D    Am7/D   D     Am7/D     D     Am7/D    D\n             Oooo   -ooo    oooo   -ooo    oooo   -ooo\n\n[Verse 1]\n\nAm7            D\n    I heard he sang a good song\nG            C\n  I heard he had a style\nAm7         D\n   And so I came to see him\n   Em\nto listen for a while\nAm7              D7\n    And there he was, this young boy,\nG             B7\n   a stranger to my eyes\n\n[Chorus]\n\nEm                         Am\nStrumming my pain with his fingers\nD7                       G\nSinging my life with his words\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n           Fmaj7\nKilling me softly\n         E\nwith his song\n\n[Verse 2]\n\nAm7           D\n   I felt all flushed with fever,\nGmaj7            C\n     embarrassed by the crowd\nAm7          D\n   I felt he found my letters\n    Em\nand read each one out loud\nAm7              D7\n   I prayed that he would finish\nGmaj7             B7\n      but he just kept right on\n\n[Chorus]\n\nEm                         Am\nStrumming my pain with his fingers\nD7                       G\nSinging my life with his words\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n           Fmaj7\nKilling me softly\n         E\nwith his song\n\n[Verse 3]\n\nAm7           D\n   He sang as if he knew me\nGmaj7        C\n   in all my dark despair\nAm7             D\n    And then he looked right through me\n   Em\nas if I wasn't there\nAm7            D7\n   And he just kept on singing\nGmaj7         B7\n      Singing clear and strong\n\n[Chorus]\n\nEm                         Am\nStrumming my pain with his fingers\nD7                       G\nSinging my life with his words\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n           Fmaj7\nKilling me softly\n         E\nwith his song\n\n[Interlude]\n\nEm          Am\n   Ooooh oh ohhh\n         D7             G\nOh oh oh ohhh  oh oh oh ohhh\nEm           A/C#\nLa la la, la la la\n   D         C\nOh oh oh  oh oh oh\nG   C       Fmaj7\nLa  aaa ah  aaaah\nE\nLa ah-ah ah-ah aah\n\n[Chorus]\n\nEm                         Am\nStrumming my pain with his fingers\nD7                       G\nSinging my life with his words\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n           Fmaj7\nKilling me softly\n\nE\n\n[Ending]\n\n       Em                 Am\nHe was strumming my pain\n             D7         G\nYeah, he was singing my life\nEm                     A/C#\nKilling me softly with his song\n           D           C\nKilling me softly with his song\n           G               C\nTelling my whole life with his words\n        Fmaj7\nKilling me softly\n         E\nwith his song",
+    "updatedAt": 1798155775659
+  },
+  {
+    "id": "ug_rz_64_omqf",
+    "title": "Di Ambang Wati",
+    "artist": "Wings (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=7GONXQY-eEc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wings-malaysia/di-ambang-wati-chords-948728",
+    "content": "WINGS - Di Ambang Wati\n\n[Intro]\nEm C7 Am Em C7 D Dsus4 D\n\n   Em     Am     Em\n   Yang putih bersih\n     C     D    Em\n   Dalam gita kama\n   Em   Am      Em\n   Si ratu yang dirindu\n      C      D     C     D    Em\n   Persis citra sakti mimpi insan\n\n   Em   Am     Em\n   Di ambang wati\n   C    D     Em\n   Di dasar hati\n   Em    Am      Em\n   Dan diri yang menyeru sumpahan\n     C         D         Em\n   Sehangat nyawa bergelora\n\n           Am                     Em\n   Terbuka hendaknya pintu segala azam\n                C                   Em\n   Malam antara malam sepasang rembulan\n           Am                   C\n   Kembali terpatri panji sejahtera\n          D\n   Mengotakan janji silam oooh\n\n   Em  D    C        Am\n   Asmara kejar mengejar\n         Em       B7     Em      B7\n   Hujungnya sepanjang hari beredar\n   Em  D    C        Am\n   Asmara kejar mengejar\n         Em       B7     Em\n   Hujungnya sepanjang hari\n\n[Solo]\nC Em Am G B7 C Am F B7\n\n   Em   D     C          Am\n   Mengukur bayangan berahi\n         Em         B7     Em\n   Menghitung detik perpisahan\n   Em    D        C        Am\n   Mendamba kepangkuan kekasih\n       Em         B7      Em\n   Menangis dalam kesyahduan\n\n       D    C  Em\n   ....yang murni",
+    "updatedAt": 1798155776344
+  },
+  {
+    "id": "ug_rz_63_dk6z",
+    "title": "I Live My Life For You",
+    "artist": "FireHouse",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=aY2sBDPgOXU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/firehouse/i-live-my-life-for-you-chords-169041",
+    "content": "(i dedicate i dedicate i dedicate dis song to ee4 of AdDU\n\n[Verse 1]\n(plucking)\n                D\nYou know you're everything to me\n    Bm                       G         A\nAnd I could never see, the two of us apart\n               D\nAnd you know I give myself to you\n       Bm                    Em        G      A\nAnd no matter what you do, I promise you my heart\n\n[Pre-Chorus]\n      G               Dadd9/F#        Em           D\nI've built my world around you and I want you to know\n   G                   Dadd9/F#    Em G      A\nI need you, like I've never needed anyone before\n\n[Chorus]\nD   A       G        A\n I live my life for you\n          Cadd9       G             Em            A\nI want to be by your side in everything that you do\n               D          A              Em        Gm\nAnd if there's only one thing you can believe is true\nEm     G     A        D   G  A\n  I live my life for you\n\n[Verse 2]\n      D\nI dedicate my life to you\n              Bm                            G                 A\nYou know that I would die for you, but our love would last forever\n           D\nAnd I will always be with you\n              Bm                      Em       G       A\nAnd there is nothing we can't do, as long as we're together\n\n[Pre-Chorus]\n   G                  Dadd9/F#       Em           D\nI just can't live without you and I want you to know\n   G                   Dadd9/F#    Em G      A\nI need you, like I've never needed anyone before\n\n[Chorus]\nD   A       G        A\n I live my life for you\n          Cadd9       G             Em            A\nI want to be by your side in everything that you do\n               D          A              Em        Gm\nAnd if there's only one thing you can believe is true\nEm     G     A        D   G  A\n  I live my life for you\n\n[Instrumental]\nD   Bm   Em   G   A\nD   Bm   Em   G   A\n\n[Pre-Chorus]\n      G               Dadd9/F#        Em           D\nI've built my world around you and I want you to know\n   G                   Dadd9/F#    Em G      A\nI need you, like I've never needed anyone before\n\n[Chorus]\nD   A       G        A\n I live my life for you\n          Cadd9       G             Em            A\nI want to be by your side in everything that you do\n               D          A              Em        Gm\nAnd if there's only one thing you can believe is true\nEm     G     A        Bm   A        E7\n  I live my life for you wooh wooh yeah....\nG           A        D   Bm  G  A  D\n I live my life for you\n\n..,,is it ok?\nfor comments e-mail me at allan_dds@yahoo.com",
+    "updatedAt": 1798155776354
+  },
+  {
+    "id": "ug_rz_62_hbz6",
+    "title": "Will You Still Love Me Tomorrow",
+    "artist": "Dusty Springfield",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=WNrhMrsfTx8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dusty-springfield/will-you-still-love-me-tomorrow-chords-1199828",
+    "content": "Will You Still Love Me Tomorrow:Dusty Springfield.\nAlbum - A Girl Called Dusty - PHILLIPS Records in 1964.\n\nINTRO: C#\n\n#1.\nC#                      F#      G#7\nTonight you're mine, completely..\nC#                    G#      G#7\nyou give your love so sweetly.\n  F          F7       A#m                  (A#m G# F#)\nTonight, the light of love is in your eyes..\nF#           G#        C#\nbut will you love me tomorrow?\n\n#2.\nC#                F#        G#7\nIs this a lasting treasure?\nC#                 G#       G#7\nOr just a moment's pleasure?\n    F   F7        A#m                 (A#m G# F#)\nCan I believe the magic of your sighs?\nF#             G#7       C#\nWill you still love me tomorrow?\n\n[BRIDGE]\nF#                    Fm      F#\nTonight, with words unspoken..you said that\nG#7          C#\nI'm the only one.\nF#                Fm               A#m\nBut will my heart broken..when the night,\n          D#7     F#  G#7\nmeets the morning sun?\n\n#3.\nC#                    F#        G#7\nI'd like to know that your love..\nC#                 G#      G#7\nis a love I can be sure of.\n    F        F7       A#m               (A#m G# F#)\nSo, tell me, now, and I won't ask again..\nF#             G#7       C#\nwill you still love me tomorrow?\n\n(INTERLUDE:) C# F# G#7..C# G# G#7\n\n[OUTRO]\n    F        F7       A#m               (A#m G# F#)\nSo, tell me, now, and I won't ask again..\nF#             G#7       C#\nwill you still love me tomorrow?\nF#             G#7       C#\nWill you still love me tomorrow?\nF#             G#7       C#\nWill you still love me tomorrow?\n\nA sixties smash from Kraziekhat.",
+    "updatedAt": 1798155776423
+  },
+  {
+    "id": "ug_rz_66_hhl2",
+    "title": "A Thousand Years",
+    "artist": "Christina Perri",
+    "key": "Bb",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=rtOvBOTyX00",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/christina-perri/a-thousand-years-chords-1102066",
+    "content": "G/F#   200033\n   D/F#   200233   I've changed the D's in the chorus to D/F#'s\n  Dsus4   xx0233   It's a very easy change from the Dsus4 to just\n    Em7   022033   add that low E string for the D/F#.\n A7sus4   x02033   Thanks to UG member Delfius for the suggestion!\n  Cadd9   032033\n     G6   020033\n\n* = single strum\n\n[Intro]\n\nG   D/F#* Em7   Dsus4* Cadd9   Em7* G  D\n\n[Verse 1]\n\nCadd9\nHeart beats fast\n           G\nColors and promises\n          Em7\nHow to be brave\n          Dsus4     D/F#\nHow can I love when I'm\n Cadd9\nAfraid to fall\n                 G\nBut watching you stand alone\n          Em7            Dsus4 G       A7sus4\nAll of my doubt suddenly goes away somehow\n         Em7   D\nOne step clo - ser\n\n[Chorus]\n\nG                     Dsus4   D/F#\nI have died every day waiting for you\nEm7                       Dsus4  D/F#\nDarling, don't be afraid, I have loved you\n      Cadd9\nFor a thousand years\n                 Dsus4    D/F#\nI love you for a thousand more\n\nCadd9\n\n[Verse 2]\n\nCadd9\nTime stands still\n          G\nBeauty in all she is\n          Em7\nI will be brave\n           Dsus4  G\nI will not let   anything\nCadd9\nTake away\n                   G\nWhat's standing in front of me\n      Em7\nEvery breath\n      Dsus4    G       A7sus4\nEvery hour has come to this\n         Em7   D\nOne step clo - ser\n\n[Chorus]\n\nG                     Dsus4   D/F#\nI have died every day waiting for you\nEm7                       Dsus4  D/F#\nDarling, don't be afraid, I have loved you\n      Cadd9\nFor a thousand years\n                 Dsus4    D/F#\nI love you for a thousand more\n\n    G                    Dsus4   D/F#\nAnd all along I believed I would find you\nEm7\nTime has brought your heart to me\nDsus4  D/F#            Cadd9\nI have loved you for a thousand years\n                    Dsus4    D\nI'll love you for a thousand more\n\n[Interlude]\n\nG    Em7    Cadd9    G  Dsus4\n\n[Bridge]\n\nCadd9            Em7   Dsus4\n        One step clo - ser\nA7sus4           Em7   D*\n        One step clo - ser\n\n[Chorus]\n\nG                     Dsus4   D/F#\nI have died every day waiting for you\nEm7                       Dsus4  D/F#\nDarling, don't be afraid, I have loved you\n      Cadd9\nFor a thousand years\n                 Dsus4     D/F#\nI love you for a thousand more\n\n    G                    Dsus4   D/F#\nAnd all along I believed I would find you\nEm7\nTime has brought your heart to me\nDsus4  D/F#            Cadd9\nI have loved you for a thousand years\n                    Dsus4    D\nI'll love you for a thousand more\n\n[Outro]\n\nCadd9  Cadd9   G   G\nCadd9  Cadd9   Em7  Dsus4  Cadd9*",
+    "updatedAt": 1798155776581
+  },
+  {
+    "id": "ug_rz_65_syn5",
+    "title": "Count On Me",
+    "artist": "Bruno Mars",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=6k8cpUkKK4c",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bruno-mars/count-on-me-chords-958496",
+    "content": "[Intro]\nC\n\n[Verse 1]\n       C                                              Em\nIf you ever find yourself stuck in the middle of the sea\n      Am           G     F\nI'll sail the world to find you\n       C                                                  Em\nIf you ever find yourself lost in the dark and you can't see\n      Am         G     F\nI'll be the light to guide you\n\n[Pre-Chorus]\nDm                          Em\n   Find out what we're made of\n     F                                     G\nWhen we are called to help our friends in need\n\n[Chorus]\n        C                Em\nYou can count on me like one, two, three\n      Am       G\nI'll be there\n    F\nAnd I know when I need it\n      C                 Em\nI can count on you like four, three, two\n           Am       G\nAnd you'll be there\n     F\n'cos that's what friends are s'posed to do\n   C\nOh yeah\n                  Em\nOoh ooh ooh ooh ooh...\n                  Am  G\nOoh ooh ooh ooh ooh..\nF     G\nYeah yeah\n\n[Verse 2]\n       C                                                        Em\nIf you're tossin' and you're turnin' and you just can't fall asleep\n       Am       G   F\nI'll sing a song beside you\n           C                                        Em\nAnd if you ever forget how much you really mean to me\n       Am       G   F\nEvery day I will remind you, oh\n\n[Pre-Chorus]\nDm                          Em\n   Find out what we're made of\n     F                                     G\nWhen we are called to help our friends in need\n\n[Chorus]\n        C                Em\nYou can count on me like one, two, three\n      Am       G\nI'll be there\n    F\nAnd I know when I need it\n      C                 Em\nI can count on you like four, three, two\n           Am       G\nAnd you'll be there\n     F\n'cos that's what friends are s'posed to do\n   C\nOh yeah\n                  Em\nOoh ooh ooh ooh ooh...\n                  Am  G\nOoh ooh ooh ooh ooh..\nF     G\nYeah yeah\n\n[Bridge]\n       Dm             Em                Am      G\nYou'll always have my shoulder when you cry\n     Dm            Em            F    G\nI'll never let go, never say goodbye, you know -\n\n[Chorus/Outro]\n        C                Em\nYou can count on me like one, two, three\n      Am       G\nI'll be there\n    F\nAnd I know when I need it\n      C                 Em\nI can count on you like four, three, two\n           Am       G\nAnd you'll be there\n     F\n'cos that's what friends are s'posed to do\n   C\nOh yeah\n                 Em\nOoh ooh ooh ooh ooh...\n                 Am  G\nOoh ooh ooh ooh ooh..\n        F                              C\nYou can count on me cuz I can count on you",
+    "updatedAt": 1798155776593
+  },
+  {
+    "id": "ug_rz_71_vu9m",
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "key": "F#m",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/linkin-park/numb-chords-90873",
+    "content": "[Intro]\nEm  C  G  D\nEm  C  G  D\n\n[Verse 1]\nEm                            C\n  I'm tired of being what you want me to be\nG                         D\nFeeling so faithless lost under the surface\nEm                         C\n  Don't know what you're expecting of me\n    G                     D                 C    D\nPut under the pressure of walking in your shoes\n\n(Caught in the undertow, just caught in the undertow)\n      Em               G                C    D\nEvery step I take is another mistake to you\n\n(Caught in the undertow, just caught in the undertow)\n\n[Chorus]\nEm             C                      G\nI've become so numb, I can't feel you there\n               D                    Em\nI've become so tired, so much more aware\n             C                   G\nI'm becoming this, all I want to do\n                D                   Em\nIs be more like me and be less like you\n\n[Verse 2]\n                          C\nCan't you see that you're smothering me\nG                    D                  Em\nHolding too tightly afraid to lose control\n                             C\nCause everything that you thought I would be\n    G             D                C    D\nHas fallen apart right in front of you\n\n(Caught in the undertow, just caught in the undertow)\n      Em                    G                C    D\nEvery step that I take is another mistake to you\n\n(Caught in the undertow, just caught in the undertow)\n          Em                          G       D\nAnd every second I waste is more than I can take\n\n[Chorus]\nEm             C                      G\nI've become so numb, I can't feel you there\n               D                    Em\nI've become so tired, so much more aware\n             C                   G\nI'm becoming this, all I want to do\n                D                   C\nIs be more like me and be less like you\n\n[Bridge]\nHint: starting with the C the bass tones should ascend till G/B and then go back down to C. The ascendance\nof the bass tones is crucial for the intensification of this part.\n\n      D\nAnd I know\n      Em  D/F# G   Bm7 C\nI may end up   failing too\n        D\nBut I know\n         B                         Bsus4\nYou were just like me with someone disappointed in you\n\n[Chorus]\nEm             C                      G\nI've become so numb, I can't feel you there\n               D                    Em\nI've become so tired, so much more aware\n             C                   G\nI'm becoming this, all I want to do\n                D                   Em\nIs be more like me and be less like you\n               C                      G\nI've become so numb, I can't feel you there\n                          D\n(Tired of being what you want me to be)\nEm             C                      G\nI've become so numb, I can't feel you there\n                          D\n(Tired of being what you want me to be)\n\n[Outro]\nEm  C  G  D",
+    "updatedAt": 1798155778686
+  },
+  {
+    "id": "ug_rz_68_0bom",
+    "title": "Killing Me Softly",
+    "artist": "Fugees",
+    "key": "Em",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/fugees/killing-me-softly-chords-50470",
+    "content": "* Fadd#11 - the #11 is in the vocal line, leave it out and just play F if you prefer.\n\n[Chorus]\n\n Em                       Am        D7                       G\nStrumming my pain with his fingers.  Singing my life with his words.\n Em                      Am                       D        C\nKilling me softly with his song.  Killing me softly with his song.\n           G               C\nTelling my whole life with his words.\n           Fadd#11           E\nKilling me softly, with his song.\n\n[Verse 1]\n\nAm7        D\nI heard he sang a good song.\nG          C\nI heard he had a style.\nAm7        D\nAnd so I came to see him,\n    Em\nand listen for a while.\nAm7          D7\nAnd there he was this young boy,\nG          B7\na stranger to my eyes.\n\n[Chorus]\n\n Em                       Am        D7                       G\nStrumming my pain with his fingers.  Singing my life with his words.\n Em                      Am                      D        C\nKilling me softly with his song. Killing me softly with his song.\n           G               C\nTelling my whole life with his words.\n           Fadd#11           E\nKilling me softly, with his song.\n\n[Verse 2]\n\nAm7        D\nI felt all flushed with fever,\nG          C\nembarrassed by the crowd.\nAm7        D\nI felt he found my letters\n    Em\nand read each one out loud.\nAm7          D7\nI prayed that he would finish,\nG          B7\nbut he just kept right on.\n\n[Chorus]\n\n Em                       Am        D7                       G\nStrumming my pain with his fingers.  Singing my life with his words.\n Em                      Am                       D        C\nKilling me softly with his song.  Killing me softly with his song.\n           G               C\nTelling my whole life with his words.\n           Fadd#11           E\nKilling me softly, with his song.\n\n[Interlude]\n\n  Em  Am     D7   G          Em       Am     D      C    G      C  F\n(Woah----whoah- ha-a-a-ah---lalala-lalala--whoah- laa--whoahoh laa----\nE\n(Laa-ahah-ahahahah)\n\n[Chorus]\n\n Em                       Am        D7                       G\nStrumming my pain with his fingers.  Singing my life with his words.\n Em                      Am                       D        C\nKilling me softly with his song.  Killing me softly with his song.\n           G               C\nTelling my whole life with his words.\n           Fadd#11           E\nKilling me softly, with his song.",
+    "updatedAt": 1798155778686
+  },
+  {
+    "id": "ug_rz_70_kmfy",
+    "title": "Memori Berkasih",
+    "artist": "Achik Spin",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/achik-spin/memori-berkasih-chords-996826",
+    "content": "Achik Spin ft Siti Nordiana\nMemori Berkasih\n\n( L )\nCm          Bb\nTelah kucuba meminta kasihmu\nFm           Cm\nBiar menjadi ikatan abadi\nFm            Cm\nNamun apa daya terlerai janji kita\nG                   Cm\nMungkin takdir yang meminta\nFm            Cm\nNamun apa daya terlerai janji kita\nG                   Cm\nMungkin takdir yang meminta\n\n( 1 )\n( P )\nCm\nBermusim kita bersama\n                Fm\nMenyemai ikatan cinta\nBb\nTak mungkin kasihku hilang\n               Cm\nKukunci hati untukmu\n\n( L )\nCm\nKu genggam kenangan indah\n               Fm\nSimpanlah senda gurauan\nBb\nAndainya kau kerinduan\n              Cm\nItulah jadi penanwar\n\n( P )\nBb                    Cm\nSungguh ku terharu dan pilu\nFm               G\nKasih kusemai kau abaikan\n( L )\nBb              Cm\nPutusnya ikatan cinta\nFm                 G\nMungkin tiada jodoh kita\n\n( P )\nCm\nMenangis hati ini\n( L )\nFm\nKu juga bersimpati\n( P )\nBb\nHancurnya harapanku\n( L )\nG\nMaafkan sayang\n\n( P )\nCm\nKasihmu yang berubah\n( L )\nFm\nAku pun tak menyangka\n( P )\nBb                      Cm\nItulah alasanmu, pergilah sayang\n\n( L & P )\nFm            Bb\nBiar rindu di kejauhan\nG                 Cm\nMenemani hati yang gelisah\nFm            Bb           Cm\nSemoga bertemu jua kebahagiaan\n\n( ulang dari 1 )\n\n( L )\nCm           Bb\nTelah kucuba meminta kasihmu\nFm               Cm\nBiar menjadi ikatan abadi\n( P )\nFm             Cm\nNamun apa daya terlerai janji kita\nG                  Cm\nMungkin takdir yang meminta\n( L & P )\nFm             Cm\nNamun apa daya terlerai janji kita\nG                    Cm\nMungkin takdir yang menimpa",
+    "updatedAt": 1798155778686
+  },
+  {
+    "id": "ug_rz_69_fwh2",
+    "title": "Gurauan Berkasih",
+    "artist": "Achik Spin",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/achik-spin/gurauan-berkasih-chords-1878109",
+    "content": "[Intro]\nC F# Dm E Gm Dm\n\n[Verse 1]\n       Dm                              Gm\nUsik mengusik, semakin lama menjadi rindu\n       C\nHati merindu, asyik merindu\n          F              Dm             Gm\nTersentuh rasa, tidak terduga timbullah sayang\n          C                 A\nAndai tak jumpa, menjadi dendam\n\n[Verse 2]\n        Dm                           Gm\nGurau gurauan masih terasa dalam bayangan\n       C                          F\nSetiap detik ingin bersama memadu kasih\n       Dm            Gm\nApakah hati dah gila bayang\n        C             Dm    A\nMerindu kasih, darimu sayang\n\n[Bridge]\n      Dm             Gm\nAndai ketara rajuk dihati\n       C              F\nJangan sampai merosak cinta\n      Dm               Gm\nAndai payah merawat rindu\n     Bb           A\nHadirlah hadirlah sayang\n\n[Chorus]\n      Dm            Gm\nRindu dendam bisa terubat\n      C                F\nAndai sudah bertentang mata\n   Bb          Gm\nPasti kasih berpadu\n   A              Dm\nTerlerai rindu di hati\n\n        Gm  C\nIndah dirasa\n         F\nWaktu berkasih\n  Bb          Gm\nKita saling merayu\n  A              Dm  A\nMerindu di angin lalu\n\n[Verse 3]\n         Dm                              Gm\nIngin ku sentuh hatimu sayang dalam rinduku\n         C                           F\nMoga kau tahu hebatnya cinta di hati ini\n       Dm             Gm\nSekian lama, memendam cinta\n         C             A\nPayah ku rasa menyeksa jiwa\n\n       Dm                                Gm\nGelora cinta mengkhayal rasa dalam angan ku\n       C                           F\nSetiap waktu hanya namamu mekar di kalbu\n         Dm            Gm\nSayang menyayang ceria rasa\n       C              Dm\nAntara kita tersimpul kasih",
+    "updatedAt": 1798155778686
+  },
+  {
+    "id": "ug_rz_67_x5q3",
+    "title": "I Will Survive",
+    "artist": "CAKE",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/cake/i-will-survive-chords-689767",
+    "content": "[Intro]\n\nAm  Dm  G  C  F  B  E  E7\n\n[Verse 1]\n\n   Am                        Dm\nAt first I was afraid, I was petrified\n                G                              C\nI kept thinkin' I could never live without you by my side\n           F                                  B7\nBut then I spent so many nights just thinking how you'd done me wrong\n       E                 E7\nI grew strong, I learned how to get along...\n\n       Am                 Dm\nAnd so you're back from outer space\n              G                                C\nI just walked in to find you here without that look upon your face,\n              F                                   B7\nI should have changed my fuckin' lock, I would've made you leave your key-\n              E                                E7\nIf I'd have known for just one second you'd be back to bother me.\n\n[Chorus]\n\n       Am               Dm\nOh now go, walk out the door,\n            G                     C\nJust turn around now, you're not welcome anymore.\n         F                         B7\nWeren't you the one who tried to break me with desire?\n                   E                          E7\nDid you think I'd crumble? Did you think I'd lay down and die?\n\n       Am           Dm\nOh not I, I will survive,\n          G                              C\nYeah, as long as I know how to love, I know I'll be alive.\n          F                             B7\nI've got all my life to live, I've got all my love to give\n          E                E7          Am\nI will survive, I will survive, Yeah, yeah...\n\n[Solo]\n\n(Am) Dm  G  C  F  B  E  E7\n Am  Dm  G  C  F  B  E  E7\n\n[Verse 2]\n\n         Am                                Dm\nIt took all the strength I had just not to fall apart,\n           G                             C\nI'm tryin' hard to mend the pieces of my broken heart,\n            F                              B7\nAnd I spent oh so many nights just feelin' sorry for myself,\n          E              E7\nI used to cry, but now I hold my head up high.\n\n     Am               Dm\nAnd you'll see me with somebody new,\n             G                             C\nI'm not that stupid little person still in love with you.\n           F                                    B7\nAnd so you thought you'd just drop by and you expect me to be free,\n            E                            E7\nBut now I'm saving all my lovin' for someone who's lovin' me,\n\n[Chorus]\n\n       Am               Dm\nOh now go, walk out the door,\n            G                     C\nJust turn around now, you're not welcome anymore.\n         F                         B7\nWeren't you the one who tried to break me with desire?\n                   E                          E7\nDid you think I'd crumble? Did you think I'd lay down and die?\n\n       Am           Dm\nOh not I, I will survive,\n          G                              C\nYeah, as long as I know how to love, I know I'll be alive.\n          F                             B7\nI've got all my life to live, I've got all my love to give\n          E                E7          Am\nI will survive, I will survive, Yeah, yeah...\n\n[Outro]\n\n(Am) Dm  G  C  F  B  E  E7\n Am  Dm  G  C  F  B  E  E7\n Am  Dm  G  C  F  B  E  E7\n Am  Dm  G  C  F  B  E  E7\n Am",
+    "updatedAt": 1798155778687
+  },
+  {
+    "id": "ug_rz_72_89xf",
+    "title": "In The End",
+    "artist": "Linkin Park",
+    "key": "Em",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=gB9P0kpc1O4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/linkin-park/in-the-end-chords-137484",
+    "content": "[Verse 1]\n                    Em\nIt starts with One thing I don't know why\n        D\nIt doesn't even matter how hard you try\n        C\nKeep that in mind I designed this rhyme\n        D\nTo explain in due time\n        Em\nAll I know Time is a valuable thing\n        D\nWatch it fly by as the pendulum swings\n        C\nWatch it count down to the end of the day\n        D\nThe clock ticks life away\n          Em\nIt's so unreal Didn't look out below\n        D\nWatch the time go right out the window\n        C\nTrying to hold on but didn't even know\n        D\nWasted it all just to\n                Em\nWatch you go I kept everything inside\n                D\nAnd even though I tried it all fell apart\n                C\nWhat it meant to me will eventually\n            D\nBe a memory of a time when\n\n[Chorus]\n           Em              G               D                    C\nI tried so hard And got so far But in the end It doesn't even matter\n           Em              G               D                    C\nI had to fall To lose it all But in the end It doesn't even matter\n\n[Verse 2]\nEm\nOne thing I don't know why\n   D\nIt doesn't even matter how hard you try\nC\nKeep that in mind I designed this rhyme\n     D\nTo remind myself how\n           Em\nI tried so hard In spite of the way you were mocking me\nD\nActing like I was part of your property\n  C\nRemembering all the times you've fought with me\n        D                Em\nI'm surprised it got so (far)\nEm\nThings aren't the way they were before\nD\nYou wouldn't even recognize me anymore\nC\nNot that you knew me back then\n       D\nBut it all comes back to me\n        Em\n(In the end)\nYou kept everything inside\n    D\nAnd even though I tried it all fell apart\nC\nWhat it meant to me will eventually\nD\nBe a memory of a time when\n\n[Chorus]\n           Em              G               D                    C\nI tried so hard And got so far But in the end It doesn't even matter\n           Em              G               D                    C\nI had to fall To lose it all But in the end It doesn't even matter\n\n[Verse 3]\n             Em    D            C              D\nI put my trust in you Pushed as far as I can go\n             Em               D                       C   D\nAnd for all this There's only one thing you should know\n\n             Em    G            D             C\nI put my trust in you Pushed as far as I can go\n             Em               G                    D    C\nAnd for all this There's only one thing you should know\n\n[Chorus]\n           Em              G               D                    C\nI tried so hard And got so far But in the end It doesn't even matter\n           Em              G               D                    C\nI had to fall To lose it all But in the end It doesn't even matter",
+    "updatedAt": 1798155779414
+  },
+  {
+    "id": "ug_rz_73_a5xa",
+    "title": "A Star Is Born - Always Remember Us This Way",
+    "artist": "Misc Soundtrack",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=5vheNbQlsyU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/a-star-is-born-always-remember-us-this-way-chords-2484211",
+    "content": "[Verse 1]\n             Am                  F\nThat Arizona sky burning in your eyes\n    C                                      G\nYou look at me and, babe, I wanna catch on fire\n                  Am                   F\nIt&rsquo;s buried in my soul like California gold\n    C                                     G\nYou found the light in me that I couldn&rsquo;t find\n\n[Chorus 1]\n            F                                  C\nSo when I'm all choked up and I can't find the words\n      Am                           G\nEvery time we say goodbye baby, it hurts\n         F   G    Am              F   G     C\nWhen the sun goes down - And the band won't play\n     F       G               C\nI'll always remember us this way\n\n[Verse 2]\n              Am                    F\nLovers in the night poets trying to write\n   C                                   G\nWe don't know how to rhyme but damn we try\n                 Am                        F\nBut all I really know you're where I wanna go\n    C                                G\nThe part of me that's you will never die\n\n[Chorus 2]\n            F                                  C\nSo when I'm all choked up and I can't find the words\n      Am                           G\nEvery time we say goodbye baby, it hurts\n         F   G    Am              F   G     C\nWhen the sun goes down - And the band won't play\n     F        G              Bb         Bb\nI'll always remember us this way - Oh, yeah\n\n[Bridge]\nF                                     C\nI don't wanna be just a memory, baby, yeah\nC\nHoo-oo-oo, hoo-oo-oo, oo - oo.\nBb\nHoo-oo-oo, hoo-oo-oo, oo - oo.\nF                              G\nHoo-oo-oo, hoo-oo-oo, oo ----- oo.\n\n[Chorus 3]\n            F                                  C\nSo when I'm all choked up and I can't find the words\n      Am                           G\nEvery time we say goodbye baby, it hurts\n         F   G    Am           F    G     C\nWhen the sun goes down and the band won't play\n     F       G               Am\nI'll always remember us this way &ndash; Wo-o-yeah\n\n[Outro]\n         F    G  Am         F     G     C\nWhen you look at me and the whole world fades\n     F       G                   F   Bb  F  C\nI'll always remember us this way",
+    "updatedAt": 1798155779446
+  },
+  {
+    "id": "ug_rz_76_0umg",
+    "title": "Tears In Heaven",
+    "artist": "Eric Clapton",
+    "key": "A",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=JxPj3GAYYZ0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/eric-clapton/tears-in-heaven-chords-1089370",
+    "content": "Tears In Heaven chords\nEric Clapton 1992 (Eric Clapton & Will Jennings) live version\n\nhttps://en.wikipedia.org/wiki/Tears_in_Heaven\n\nCapo II *\n\n[Intro]\n\nG  D  Em\nC  G  D\n\n[Verse]\n\nG          D       Em\n Would you know my name,\nC     G             D\n if I saw you in heaven?\nG        D      Em\n Will it be the same,\nC     G             D\n if I saw you in heaven?\n\n[Chorus]\n\nEm         Bm*   Dm          E  E7\n I must be strong, and carry on\nE        Am             D   D7\n Cause I know I don't belong,\nD*       G\n here in heaven\n\nG  D  Em   C  G  D\n\n[Verse]\n\nG          D       Em\n Would you hold my hand,\nC     G             D\n if I saw you in heaven?\nG          D       Em\n Would you help me stand,\nC     G             D\n if I saw you in heaven?\n\n[Chorus]\n\nEm            Bm  Dm                  E  E7\n I'll find my way,  through night and day\nE        Am                D   D7\n Cause I know I just can't stay,\nD        G\n here in heaven\n\nG  D  Em   C  G  D\n\nBb        F         Gm\n Time can bring you down,\n         C         F     F C Dm C F\ntime can bend your knee\nBb        F          Gm\n Time can break your heart,\n         C       F     C\nhave you begging please\n        D\nBegging please\n\nG  D  Em   C  G  D 2x\n\n[Chorus]\n\nEm          Bm   Dm\n Beyond the door,\n                  E\nthere's peace I'm sure.\nE7     Am                  D   D7\n And I know there'll be no more,\nD         G\n tears in heaven\n\nG  D  Em   C  G  D\n\n[Verse]\n\nG          D       Em\n Would you know my name,\nC     G             D\n if I saw you in heaven?\nG        D      Em\n Will it be the same,\nC     G             D\n if I saw you in heaven?\n\n[Chorus]\n\nEm         Bm    Dm          E  E7\n I must be strong, and carry on\nE        Am             D   D7\n Cause I know I don't belong,\nD        G\n here in heaven.\n\n[Outro]\n\nE        Am             D   D7\n Cause I know I don't belong,\nD        G\n here in heaven\n\nG  D  Em   C  G\n\n*  It has been suggested that B or B7 sounds better then Bm here\n*  It has been suggested to skip D here\n\n** Alternates:\n\nOpen\n\nG  = A\nD  = E\nEm = F#m\nC  = D\nBm = C#m\nE  = F#\nE7 = F#7\nAm = Bm\nD7 = E7\nBb = C\nF  = G\nGm = Am\n\nCapo IV\n\nG  = F\nD  = C\nEm = Dm\nC  = Bb\nBm = Am\nE  = D\nE7 = D7\nAm = Gm\nD7 = C7\nBb = Ab (G#)\nF  = Eb\nGm = Fm\n\nOpen (These chords are not in the original key)\n\nG  = D\nD  = A\nEm = Bm\nC  = G\nBm = F#m\nE  = B\nE7 = B7\nAm = Em\nD7 = A7\nBb = F\nF  = C\nGm = Dm\n\nG  = E\nD  = B\nEm = C#m\nC  = A\nBm = Abm\nE  = C#\nE7 = C#7\nAm = F#m\nD7 = B7\nBb = G\nF  = D\nGm = Em\n\nG  = C\nD  = G\nEm = Am\nC  = F\nBm = Em\nE  = A\nE7 = A7\nAm = Dm\nD7 = G7\nBb = Eb\nF  = Bb\nGm = Cm\n\nSet8",
+    "updatedAt": 1798155779512
+  },
+  {
+    "id": "ug_rz_75_06dw",
+    "title": "I Believe",
+    "artist": "Blessid Union of Souls",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=NePcDLh4gPk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/blessid-union-of-souls/i-believe-chords-856520",
+    "content": "chords;Em-0 2 2 0 X X\n        D-x x 0 2 3 2\n        C-X 3 2 0 1 0\n        G-3 2 0 0 3 3\n   D9sus2-x 5 4 0 3 0\n\n(verse;1)\nEm             D                   C                  G\nWalk blindly into the light and reach out for his hand\nEm             D                    C              G\nDon&rsquo;t ask any questions and don&rsquo;t try to understand\nEm            D                C            G\nOpen up your mind and then open up your heart\nEM                D                 C                G\nAnd you will see that you and me aren&rsquo;t very far apart\n(chours;1)\n         Em/D     C               G\nCause I believe that love is the answer\n    Em/D   C                  G\nI believe love will find the way\n\n(verse;2)\nEm                   D                        C                  G\nViolence is spread world wide and there are families on the street\n    Em               D               C                 G\nAnd we sell drugs to children now oh why can&rsquo;t we just see\n     Em              D                           C                G\nThat all we do is eliminate our future with the things we do today\nEm              D            C                  G\nMoney is our incentive now so that makes it okay\n\n(chours;2)\n        Em/D       C           G\nBut I believe that love is the answer\n    Em/D  C                  G\nI believe love will find the way\n    Em/D       C           G\nI believe that love is the answer\n   Em/D   C                  G\nI believe love will find the way\n\n(verse;3)\nEm               D              C             G\nI&rsquo;ve been seeing Lisa now for a little over a year\nEm                    D                C             G\nShe said she&rsquo;s never been so happy but Lisa lives in fear\n     Em                    D\nthat one day daddy&rsquo;s gonna find out she&rsquo;s in love\n        C              G\nwith a nigger from the streets\nEm              D                      C               G\nOh how he would lose it then but she&rsquo;s still here with me\n           Em           D\nCause she believes that love will see it through\n    C              G\nAnd one day he&rsquo;ll understand\nEm                    D              C            G\nAnd he&rsquo;ll see me as a person and not just a black man\n\n(chours;3)\n          Em/D       C           G\nCause I believe that love is the answer\n    Em/D  C                  G\nI believe love will find the way\n     Em                            D         C           G\nI believe I believe I believe I believe that love is the answer\n    Em/D  C                  G\nI believe love will find the way\n\n     (OUTRO)\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nC                  G\nLove will find the way\nend on A Em;\nlet me know what you think and if i need to fix anything thanks",
+    "updatedAt": 1798155779648
+  },
+  {
+    "id": "ug_rz_74_komc",
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "key": "Gm",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=LHCob76kigA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lukas-graham/7-years-chords-1752864",
+    "content": "[Intro]\nEm  G  C  D\nEm  G  C\n\n[Chorus 1]\nEm                      G\nOnce I was seven years old\n              C\nmy momma told me\n                                           D\ngo make yourself some friends or you'll be lonely\nEm                      G           C\nonce I was seven years old\n\n[Verse 1]\nEm            D   G\nIt was a big big world\n                                C\nbut we thought we were bigger\n\nPushing each other to the limits\n         D                  Em\nwe were learning quicker\n          D      G\nBy eleven smoking herb\n                             C\nand drinking burning liquor\n                                       D\nNever rich so we were out to make that steady figure\n\n[Chorus 2]\nEm                D     G\nOnce I was eleven years old\n              C\nmy daddy told me\n                                    D\ngo get yourself a wife or you'll be lonely\nEm                D     G     C\nOnce I was eleven years old\n\n[Verse 2]\nEm            D    G\nI always have that dream\n                         C\nlike my Daddy before me\n\nSo I started writing songs\n          D                Em\nI started writing stories\n                     D  G\nSomething about that glory\n                              C\njust always seemed to bore me\n\nCause only those I really love\n          D\nwill ever really know me\n\n[Chorus 3]\nEm                D     G\nOnce I was twenty years old\n             C\nmy story got told\n                                      D\nbefore the morning sun, when life was lonely\nEm                D     G     C\nOnce I was twenty years old\n\n[Verse 3]\nEm           D  G\n  I only see my goals\n                              C\nI don't believe in failure\n\nCause I know the smallest voices\n         D               Em\nthey can make it major\n              D   G                           C\nI got my boys with me at least those in favor\n\nand if we don&acute;t meet before I leave\n         D\nI hope I see you later\n\n[Chorus 4]\nEm                D     G\nOnce I was twenty years old\n             C\nmy story got told\n\nI was writing about everything\n        D\nI saw before me\nEm                D     G       C\nOnce I was twenty years old\n\n[Chorus 5]\nEm               D     G\nSoon we&acute;ll be 30 years old\n                    C\nour songs have been sold\n\nwe've traveled around the world\n                D\nand we&acute;re still roaming\nEm               D     G      C\nSoon we&acute;ll be 30 years old\n\n[Bridge]\nEm                           G\nI&acute;m still learning about life\n                                C\nmy woman brought children for me\n\nso I can sing them all my songs\n          D\nand I can tell them stories\nEm\n  Most of my boys are with me\nG                               C\nsome are still out seeking glory\n\nAnd some I had to leave behind\n            G/B\nmy brother, I&acute;m still sorry\n\n[Chorus 6]\nC                  D     Em\nSoon I&acute;ll be sixty years old\n                   D\nmy daddy got sixty-one\n                            G/B\nremember life and then your life\n\nbecomes a better one\nC\n  I made a man so happy\nD              Em\nwhen I wrote a letter once\nBsus4                       B\nI hope my children come and visit\n\nonce or twice a month\n\n[Chorus 7]\nC                  D     Em\nSoon I&acute;ll be sixty years old\n                          D\nwill I think the world is cold\n                        G/B\nor will I have a lot of children who can warm me\nC                  D     Em      C\nSoon I&acute;ll be sixty years old\n\n[Chorus 7]\nEm                 D     G\nSoon I&acute;ll be sixty years old\n                          C\nwill I think the world is cold\n\nor will I have a lot of children\n        D\nwho can warm me\nEm                 D     G       C\nSoon I&acute;ll be sixty years old\n\n[Chorus 8]\nEm                     G\nOnce I was seven years old,\n              C\nmy momma told me,\n                                           D\ngo make yourself some friends or you'll be lonely\nEm               D     G       C\nonce I was seven years old\n\n[Outro]\nEm               D     G\nonce I was seven years old",
+    "updatedAt": 1798155779689
+  },
+  {
+    "id": "ug_rz_80_i4jt",
+    "title": "I Love You I Miss You",
+    "artist": "Ukays",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ukays/i-love-you-i-miss-you-chords-2566899",
+    "content": "Chord by Cumi_1569\n\n[Intro]\nAm  Dm  G  C E\nAm  Dm  G E Am E\n\n[Verse]\n          Am                   Dm\nKali pertama.. ku bertentang mata\n         G                 C        E\nKali kedua.. ku memendam rasa kepadanya\n         Am                Dm\nKali ketiga.. ku rindu padanya\n         G    E             Am\nKali keempat.. aku jatuh cinta..\n\n[Prelude]\nAm  Dm  E  Am E\n\n[Verse 1]\n            Am                   Dm\nSiang dan malam.. ku terbayang bayang\n           G\nHati tak tenang..\n             C          E\nasyik memikirkan kau seorang\n            Am                  Dm\nMandi tak basah.. tidurku tak lena\n            G   E                Am\nKerna kau saja.. gadis yang ku puja\n\n[Chorus]\n     Am\nOh baby oh sayang oh kasih\n               Dm\nSungguh aku cinta kamu\n     G\nOh kasih oh baby oh sayang\n              C         E\nSungguh aku sayang kamu..\n\n     Am\nOh baby, oh sayang, oh kasih\n              Dm\nCintaku hanya untukmu\n    F\nKu akan menjagamu\n  Bm                E            E\nsehingga akhir hayatku.. Oh kasihku..\n\n       Am                E\nI love you, aku sayang kamu\n       E                Am\nI miss you, aku rindu kamu\n       A                  Dm\nI hate you, jangan benci aku\n        E                Am\nCinta kasihku hanya untukmu\n\n Am                E\nI love you, aku sayang kamu\nE                Am\nI miss you, aku rindu kamu\n       A                     Dm\nI hate you, jangan tinggalkanku\n         E               Am\nSampai mati ku setia padamu\n\n[Outro]\nAm\nAm  Dm  E  C E\nAm  Dm  Dm Em F G Am",
+    "updatedAt": 1798155781792
+  },
+  {
+    "id": "ug_rz_78_9q0y",
+    "title": "Memburu Impian",
+    "artist": "Kristal",
+    "key": "",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/kristal/memburu-impian-chords-883414",
+    "content": "THEYASMAN\n\nCAPO 4\n\nAm                G\nKu Jejak Jalan Yang Berliku\n\n        F\nMembara Jiwa Ku\n\n        E\nMemburu Impian\n\nAm               G\nKu Renang Lautan Gelora\n\n         F\nBiar Pon Tersadai\n\n          E\nDi Hujung Dunia\n\n     F              Am\nAkan Ku Rempuhi Segala Rintangan\n\n     G              E\nBiar Pun Rebah ku bangun Sendiri\n\n     F               Am\nAkan Ku Genggam Biar Pun Hitam\n\n     Fm G     E\nMenjadi Milik Ku\n\nAm                  G\nAku Mula Dengan Langkah Ini\n\n       F       Dm\nMenuju Sinaran\n\nEm    Am\nYang Abadi",
+    "updatedAt": 1798155781793
+  },
+  {
+    "id": "ug_rz_81_0740",
+    "title": "Dia Milik Orang",
+    "artist": "Harry Khalifah",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/harry-khalifah/dia-milik-orang-chords-3462599",
+    "content": "Bm Bm A  G  Bm\nBm Bm A  G  Bm F#\n\nBm\nMula di hari itu\nBm A\nBila aku bertemu\nA\nGadis sungguhnya ayu\nG  Bm\nMata aku terpaku\n\nBm\nHati mula bertanya\nBm A\nAdakah dah berpunya\nA\nLantas sekelip mata\nG  Bm\nOrang bersamanya\nG\nRupanya dia mlykrd\n\nA  F#\n\nBm\nDia milik orang\nG\nDia milik orang\nA\nDia milik orang\nBm\nDia milik orang\n\nBm\nDia milik orang\nG\nDia milik orang\nA\nDia milik orang\nBm\nDia milik orang\n\nBm G  A  F#\nBm G  A  F#\n\nBm\nRamai sudahku temu\nA\nTapi tiada yang satu\nA\nGadis seperti itu\nD\nSatu dalam beribu\n\nBm\nSayangnya dah berpunya\nBm A\nMilik si kekasihnya\nG\nBoleh dipandang mata\nBm G\nPandang seketika tapi ku tak mahu\n\nA  F#\n\nBm\nAku milik orang\nG\nAku milik orang\nA\nAku milik orang\nBm\nAku milik orang\n\nBm\nDia milik orang\nG\nDia milik orang\nA\nDia milik orang\nBm\nDia milik orang\n\nBm\nDia milik orang\nG\nDia milik orang\nA\nDia milik orang\nF#\nDia milik orang\n\nBm\nDia milik orang\nG\nDia milik orang\nA\nDia milik orang\nF#\nDia milik orang mlykrd",
+    "updatedAt": 1798155781793
+  },
+  {
+    "id": "ug_rz_77_jeic",
+    "title": "Pusara Di Lebuh Raya",
+    "artist": "Ekamatra",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ekamatra/pusara-di-lebuh-raya-chords-1708732",
+    "content": "Am       Dm\n  Dalam perjalanan ini\n      E         Am\n  Menuju destinasi\n       Dm         E        Am\n  Pelbagai lebuhraya dilalui\n         Am          Dm\n  Perjalananku terhenti\n       E         Am\n  Di lebuh raya ini\n        Dm          E         Am\n  Terpandang pusara diam menyepi\n\n           Am          Dm\n  Terbayanglah kisah lalu\n       E             Am\n  Bila kau di sampingku\n       Dm          E          Am\n  Bagaikan temasya dalam hidupku\n          Am          Dm\n  Kini engkau tiada lagi\n           E            Am\n  Yang tinggal hanya mimpi\n        Dm       E          Am\n  Dan pusara ini menjadi bukti\n\nG          C  G          C\n  Betapa aku lemah di sini\nE                 F\n  Melihat cinta ini pergi\nDm                 Am\n  Di sini bermula bicara\n     F   Dm         E\n  Terpedaya dan bicara itu membunuhnya\n\n          Am         Dm\n  Kini cinta tiada lagi\n       E           Am\n  Berkubur dalam sepi\n         Dm          E          Am\n  Dan cintaku yang telah bersemadi\n         Am         Dm\n  Kuteruskan perjalanan\n        E          Am\n  Kutinggalkan impian\n       Dm         E        Am\n  Ke arah tujuan cinta abadi",
+    "updatedAt": 1798155781794
+  },
+  {
+    "id": "ug_rz_79_r7ln",
+    "title": "Assalamualaikum Ustazah",
+    "artist": "Khalifah",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/khalifah/assalamualaikum-ustazah-chords-1915693",
+    "content": "[Intro]\nDm Am\n\n[Verse]\nDm\nTertunduk-tunduk\nDm\ntumpang minggir bu\nDm\nItu suara merdu\n         C\ndidengariku\nC\nCuba ku lihat siapa itu\n          Bb         C          Dm\nBertudung labuh baju berwarna biru\n\nDm                     Dm\nUstazah baru di sekolahku\n        Bb                    C\nMenjadi buah mulut kawan-kawanku\nC                  C\nAda perasan juga berangan\n       Bb       C           Dm\npada ustazah ada yang gila bayang\n\n[Instrumental]\nDm Am Dm Am\n\n[Verse]\nDm           Dm\nKu jumpa dia ku tanya dia\nDm       Bb      C\n Ustazah siapa nama\nC          C\nKenapa dia jadi cerita\nBb     C          Dm\n Semua kawan-kawanku\n\nDm                 Dm\nHanya suara dia berkata\nDm        Bb          C\n Tidak berpandangan mata\nC                       C\nTunduk di meja wajah berpurdah\nBb      C         Dm\n Siti Fatimah namanya\n\nDm                     Dm\nIndah namanya juga tingkahnya\n Dm       Bb                  C\nMemang menjadi bualan di sini sana\nC                        C\nKiriman bunga penuh di meja\nBb             C          Dm\n Ucap Assalamualaikum Ustazah\n\n[Instrumental]\nDm Am Dm Am\n\nBb            C          Dm\nUcap Assalamualaikum Ustazah",
+    "updatedAt": 1798155781794
+  },
+  {
+    "id": "ug_rz_82_b3hp",
+    "title": "Andainya Aku Pergi Dulu",
+    "artist": "Alleycats",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=UGglW-3gVZE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/alleycats/andainya-aku-pergi-dulu-chords-1878120",
+    "content": "[Verse 1]\nBm\nAndainya aku pergi dulu sebelummu\n   A                      Bm\nJanganlah kau bersedih hati\nBm\nAndainya aku tiada lagi di sisimu\n  A                       Bm\nJanganlah kau memencil diri\n\n  A                      Bm\nBayangkanlah masa-masa bahagia\n    G         A    Bm\nSemasa engkau dan aku\n       G       A      Bm\nBermesra di langit biru\n       G       F#    Bm\nDi waktu kasih berpadu\n\n[Verse 2]\nBm\nAndainya engkau pergi dulu sebelumku\n   A                 Bm\nMestikah aku hidup melara\nBm\nAndainya engkau tiada lagi di sisiku\n   A              Bm\nMestikah aku kecewa\n\n   A                     Bm\nKu percaya kau selalu di sisiku\n     G        A     Bm\nWalaupun jasadmu tiada\n      G       A       Bm\nWalau di mana kau berada\n     G         F#   Bm\nKasihku takkan berubah\n\n[Chorus]\nBm\nDi pohon cemara ku ukirkan kata cinta\n   A                      Bm\nBulan tersenyum dan bersinar\nBm\nBerguguran daun jatuh lembut ke rambutmu\n  A                D\nMeraikan suasana indah\n\n   Em                  G       Bm\nDi sini ku berjanji disaksi rembulan\n     G         A    Bm\nAndainya ku pergi dulu\n    G         A    Bm\nJikalau ku pergi dulu\n      G       F#         Bm\nKu nantimu di pintu syurga",
+    "updatedAt": 1798155782472
+  },
+  {
+    "id": "ug_rz_84_w6jm",
+    "title": "Jesnita",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Q1CpHSrkqzY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/jesnita-chords-419110",
+    "content": "[Intro] (x2)\nAm\nG\nF\nE\n\n[Verse 1]\n     Am\nJesnita\n\nkali pertama,terpandang wajah\n                          Dm\nterpegun aku dan terpersona\n\ndengan senyuman dan lirikkan mu\n                             E\nmembuat aku telah jatuh cinta\n\n[Verse 2]\n     Am\nJesnita\n                                              Dm\nmungkinkah dikau,gadis yang kucari dalam jagaku\n\nselalu terbayang,termimpi-mimpi\n                             E\nhingga terbawa di dalam lenaku\n\n[Bridge]\n              Dm\nAndainya dirimu\nG          C\nsudi menerimaku\nF              Dm\nkan ku mahkhotakan mu\n             E\nratu di hatiku\n           Dm\nBiar pun berjuta\nG                C\nrintangan yang melanda\nF         Dm                    E\nrelaku korbankannya,untuk memiliki mu\n\n[Chorus]\nAm        Dm\nKau Jesnita\n         G            C\nsetinggi gunung harapan\n        F          Dm\nbukalah pintu hatimu\n          E\nuntuk cinta ini\nAm          Dm\nBiar berkurun\n       G              C\nlama dikau ku nanti kan\n       F        Dm\nsemoga impian ini\n                E\nkan menjadi nyata\n             Am\nbersamamu Jesnita\n\n[Bridge]\n              Dm\nAndainya dirimu\nG          C\nsudi menerimaku\nF              Dm\nkan ku mahkhotakan mu\n             E\nratu di hatiku\n           Dm\nBiar pun berjuta\nG                C\nrintangan yang melanda\nF         Dm                    E\nrelaku korbankannya,untuk memiliki mu\n\n[Chorus]\nAm        Dm\nKau Jesnita\n         G            C\nsetinggi gunung harapan\n        F          Dm\nbukalah pintu hatimu\n          E\nuntuk cinta ini\nAm          Dm\nBiar berkurun\n       G              C\nlama dikau ku nanti kan\n       F        Dm\nsemoga impian ini\n                E\nkan menjadi nyata\n             Am\nbersamamu Jesnita",
+    "updatedAt": 1798155782502
+  },
+  {
+    "id": "ug_rz_86_awqo",
+    "title": "Paint My Love",
+    "artist": "Michael Learns to Rock",
+    "key": "D",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=rb4pkxFS3NI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/michael-learns-to-rock/paint-my-love-chords-770878",
+    "content": "This is for one of my 7 brothers...Nanding.\nAt sa lahat ng UG members, Happy Holidays from\nElizabeth Lingao Emiliano.\n\nCapo on 2nd fret\n\n[Verse]\n\n A                Bm/A    E                  A\n   From my youngest years   'til this moment here\nF#m            Bm  E                A\n   I've never seen   such a lovely queen\n A                Bm/A    E              A\n   From the skies above   to the deepest love\nF#m           Bm  A/C# D         B7     E\n   I've never f-e-l-t crazy like this before\n\n[Chorus]\n\n C           F\n   Paint my love\n               G        C\n   You should paint my love\n             Am           D        G\n   It's the picture of a thousand sunsets\n             C      F     G        Am\n   It's the freedom of a thousand doves\n    Dm              G        C   E\n   Baby you should paint my love\n\n[Verse]\n\n A                  Bm/A\n   Been around the world\n E                 A\n   Then I met you girl\nF#m                 Bm A/C#  D    B7      E\n   It's like coming h-o-m-e  to a place I know\n\n[Chorus]\n\n C           F\n   Paint my love\n               G        C\n   You should paint my love\nG/B         Am           D        G\n   It's the picture of a thousand sunsets\n             C      F     G        Am\n   It's the freedom of a thousand doves\n    Dm              G        C\n   Baby you should paint my love\n\n[Bridge]\n\nEb            Bb    Ab     Eb\n   Since you came into my life\nCm             F        Bb\n   The days before all fade to black and white\nAb            Eb    G7     Cm\n   Since you came into my life\nFm       Eb7       G7\n   Everything has changed.\n\n[Chorus]\n\n C           F\n   Paint my love\n               G        C\n   You should paint my love\n G/B        Am           D        G\n   It's the picture of a thousand sunsets\n             C      F     G        Am\n   It's the freedom of a thousand doves\n    Dm              G        F   G\n   Baby you should paint my love\n\n[Chorus]\n\n C           F\n   Paint my love\n               G        C\n   You should paint my love\n G/B        Am           D        G\n   It's the picture of a thousand sunsets\n             C      F     G        Am\n   It's the freedom of a thousand doves\n    Dm              G        C\n   Baby you should paint my love\n\n[Outro]\n\nF    G  C\nHoo .....",
+    "updatedAt": 1798155782509
+  },
+  {
+    "id": "ug_rz_83_tzxt",
+    "title": "Sampaikan Salam Cinta Ku",
+    "artist": "Alleycats",
+    "key": "",
+    "capo": "5 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=_MHDIBlDqe8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/alleycats/sampaikan-salam-cinta-ku-chords-3401816",
+    "content": "[Intro]\n&nbsp;Dm&nbsp;&nbsp;Dm&nbsp;&nbsp;Am&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;Dm&nbsp;&nbsp;E&nbsp;*&nbsp;E&nbsp;\n\n[Verse]\n&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Sampaikanlah&nbsp;salam&nbsp;cinta&nbsp;ku&nbsp;padanya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Walaupun&nbsp;terluka&nbsp;namun&nbsp;ku&nbsp;merindu&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;kerana&nbsp;cinta&nbsp;ku&hellip;&nbsp;tiada&nbsp;akhirnya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;E&nbsp;\n&nbsp;walaupun&nbsp;kau&nbsp;telah&nbsp;menghancurkan-nnn&hellip;\n\n&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Sampaikanlah&nbsp;salam&nbsp;cinta&nbsp;ku&nbsp;padanya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Walaupun&nbsp;sengsara&nbsp;namun&nbsp;ku&nbsp;masih&nbsp;sayang&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;kerana&nbsp;cinta&nbsp;ku&hellip;&nbsp;mewangi&nbsp;dan&nbsp;harum&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;\n&nbsp;walau&nbsp;tercampak&nbsp;di&nbsp;mana&nbsp;jua&hellip;&nbsp;&nbsp;\n\n&nbsp;Am&nbsp;*&nbsp;Am&nbsp;\n&nbsp;\n[Chorus]\n&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Andai&nbsp;ku&nbsp;tiada&hellip;&nbsp;Andai&nbsp;ku&nbsp;pejam&nbsp;mata&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C&nbsp;\n&nbsp;Biar&nbsp;ku&nbsp;abadi&nbsp;cinta&nbsp;yang&nbsp;setia&nbsp;ini&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n&nbsp;Biarpun&nbsp;kau&nbsp;jauh&hellip;&nbsp;sambutlah&nbsp;salam&nbsp;ku&hellip;\n&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;\n&nbsp;kerana&nbsp;aku&nbsp;masih&nbsp;menyayangi&hellip;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;Dm&nbsp;(Dm)*&nbsp;E&nbsp;&nbsp;&nbsp;(E)&nbsp;*&nbsp;E&nbsp;\n&nbsp;Tidak&nbsp;pernah&nbsp;aku&nbsp;membenci&hellip;&nbsp;diri&nbsp;mu&hellip;&nbsp;\n\n[Verse]\n&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Sampaikanlah&nbsp;salam&nbsp;cinta&nbsp;ku&nbsp;padanya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Walaupun&nbsp;terluka&nbsp;namun&nbsp;ku&nbsp;merindu&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;kerana&nbsp;cinta&nbsp;ku&hellip;&nbsp;tiada&nbsp;akhirnya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;E&nbsp;\n&nbsp;walaupun&nbsp;kau&nbsp;telah&nbsp;menghancurkan-nnn&hellip;\n\n[Solo]\n&nbsp;Dm&nbsp;&nbsp;Dm&nbsp;&nbsp;Am&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;B&nbsp;&nbsp;E&nbsp;&nbsp;E&nbsp;\n&nbsp;Dm&nbsp;&nbsp;Dm&nbsp;&nbsp;Am&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;E&nbsp;&nbsp;Am&nbsp;*&nbsp;Am&nbsp;\n\n[Chorus]\n&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Andai&nbsp;ku&nbsp;tiada&hellip;&nbsp;Andai&nbsp;ku&nbsp;pejam&nbsp;mata&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C&nbsp;\n&nbsp;Biar&nbsp;ku&nbsp;abadi&nbsp;cinta&nbsp;yang&nbsp;setia&nbsp;ini&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n&nbsp;Biarpun&nbsp;kau&nbsp;jauh&hellip;&nbsp;sambutlah&nbsp;salam&nbsp;ku&hellip;\n&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;\n&nbsp;kerana&nbsp;aku&nbsp;masih&nbsp;menyayangi&hellip;&nbsp;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;Dm&nbsp;(Dm)*&nbsp;E&nbsp;&nbsp;&nbsp;(E)&nbsp;*&nbsp;E&nbsp;\n&nbsp;Tidak&nbsp;pernah&nbsp;aku&nbsp;membenci&hellip;&nbsp;diri&nbsp;mu&hellip;&nbsp;\n\n&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Sampaikanlah&nbsp;salam&nbsp;cinta&nbsp;ku&nbsp;padanya&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;Walaupun&nbsp;sengsara&nbsp;namun&nbsp;ku&nbsp;masih&nbsp;sayang&hellip;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;\n&nbsp;kerana&nbsp;cinta&nbsp;ku&hellip;&nbsp;mewangi&nbsp;dan&nbsp;harum&hellip;&nbsp;\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;\n&nbsp;walau&nbsp;tercampak&nbsp;di&nbsp;mana&nbsp;jua&hellip;&nbsp;&nbsp;\n\n[Outro]\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Am&nbsp;&nbsp;&nbsp;*&nbsp;Am&nbsp;&nbsp;\n Walau&nbsp;tercampak&nbsp;di&nbsp;mana&nbsp;jua&hellip;",
+    "updatedAt": 1798155782513
+  },
+  {
+    "id": "ug_rz_85_6uo5",
+    "title": "Bad Liar",
+    "artist": "Imagine Dragons",
+    "key": "Eb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=uEDhGX-UTeI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/imagine-dragons/bad-liar-chords-2511336",
+    "content": "[Intro]\nD D D D\n\n[Verse 1]\n   D                         D\nOh hush my dear, it's been a difficult year\n    Bm                    Bm\nAnd terrors don't prey on innocent victims\nG                 A                D\n Trust me darlin', trust me darlin'\n\n            D\nIt's been a loveless year\n      D\nI'm a man of three fears\n  Bm                 Bm\nIntegrity, faith and crocodile tears\nG                 A                D\n Trust me darlin', trust me darlin'\n\n[Pre-Chorus]\n                  Bm\nSo look me in the eyes\n                 G\nTell me what you see\n            D\nPerfect paradise\n               A/C#\nTearing at the seams\n                 Bm\nI wish I could escape it\n                G\nI don't want to fake it\n                D\nI wish I could erase it\n                  N.C.\nMake your heart believe\n\n[Chorus]\n                  Bm\nBut I'm a bad liar\n        G\nBad liar\n            D\nNow you know\n            A/C#\nNow you know\n              Bm\nI'm a bad liar\n        G\nBad liar\n            D\nNow you know\n               N.C.\nYou're free to go\n\n[Verse 2]\n    D                   D\nDid all my dreams never mean one thing\n     Bm                 Bm\nDoes happiness lie in a diamond ring\nG\nOh I've been asking, for\nA                           D\nOh I've been asking, for problems, problems, problems\n\n[Verse 3]\n  D                   D\nI wage my war, on the world inside\n  Bm                 Bm\nI take my gun to the enemy's side\nG\nOh I've been asking for (trust me darlin')\nA                                              D\nOh I've been asking (trust me darlin'), for problems, problems, problems\n\n[Pre-Chorus]\n                  Bm\nSo look me in the eyes\n                 G\nTell me what you see\n            D\nPerfect paradise\n               A/C#\nTearing at the seams\n                 Bm\nI wish I could escape it\n                G\nI don't want to fake it\n                D\nI wish I could erase it\n                  N.C.\nMake your heart believe\n\n[Chorus]\n                  Bm\nBut I'm a bad liar\n        G\nBad liar\n            D\nNow you know\n            A/C#\nNow you know\n              Bm\nI'm a bad liar\n        G\nBad liar\n            D\nNow you know\n               N.C.\nYou're free to go\n\n[Bridge]\nG\nI can't breathe\nA\nI can't be\nF#m                  Bm         A  G\nI can't be what you want me to be\n                             A\nBelieve me this one time, believe me\n\n[Chorus]\n              Bm\nI'm a bad liar\n        G\nBad liar\n            D\nNow you know\n            A/C#\nNow you know\n              Bm\nI'm a bad liar\n        G\nBad liar\n            D\nNow you know\n               N.C.\nYou're free to go\n\n[Outro]\nBm  G  D  A/C#\nOh\nBm          G\n  Please believe me\n          D        Dsus2  A/C#\nPlease believe me",
+    "updatedAt": 1798155782524
+  },
+  {
+    "id": "ug_rz_89_julj",
+    "title": "Cats In The Cradle",
+    "artist": "Ugly Kid Joe",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ugly-kid-joe/cats-in-the-cradle-chords-836",
+    "content": "[Verse 1]\n\n  E                      G\nA child arrived just the other day\nA                        E\nCame to the world in the usual way\n               E                   G\nBut there were planes to catch and bills to pay\nA                            E\n  He learned to walk while I was away\n       D\nHe was talking 'fore I knew it and as he grew he said,\n G                 E\n\"I'm gonna be like you, dad,\n    G                      E\nYou know I'm gonna be like you\"\n\n[Chorus]\n\n    E                          D\nThe cats in the cradle and the silver spoon\n G                     A\nLittle boy blue and a man on the moon\nE                         D\nWhen you comin' home son, I don't know when\nG           D/F#       E\nWe'll get together then,\n    G                 D/F#      E\nYou know we'll have a good time then\n\n[Verse 2]\n\n         E                       G\nWell, my son turned ten just the other day\n         A                             E\nHe said \"Thanks for the ball dad, come on, let's play\n          E                           G\nCould you teach me to throw?\", I said \"Not today\n        A                    E\nI got a lot to do\", he said \"That's OK\"\n       D\nAnd he, he walked away and he smiled and he said, you know\n G                 E\n\"I'm gonna be like him, yeah,\n    G                      E\nYou know I'm gonna be like him\"\n\n[Chorus]\n\n    E                          D\nThe cats in the cradle and the silver spoon\n G                     A\nLittle boy blue and a man on the moon\nE                         D\nWhen you comin' home son, I don't know when\nG           D/F#       E\nWe'll get together then,\n    G                 D/F#      E\nYou know we'll have a good time then\n\n[Verse 3]\n\n         E                          G\nWell, he came from college just the other day\n   A                      E\nSo much like a man I just had to say\n    E                        G\nI'm proud of you, could you sit for a while\n   A                      E\nHe shook his head and he said with a smile\n         D\nWhat I'd really like, dad, is to borrow the car keys\nG                      E\n  See you later, can I have them please?\n\n[Chorus]\n\n    E                          D\nThe cats in the cradle and the silver spoon\n G                     A\nLittle boy blue and a man on the moon\nE                         D\nWhen you comin' home son, I don't know when\nG           D/F#       E\nWe'll get together then,\n    G                 D/F#      E\nYou know we'll have a good time then\n\n[Bridge]\n\nThree parts simultaneously\nElectric guitar\n\nC  D B  E\nC  D B  E\n\n[Verse 4]\n\nE                            G\nI've long since retired, my son's moved away\nA                  E\nI called him up just the other day\nE                     G\nI'd like to see you, if you don't mind\n A                          E\nHe said: I'd love to, dad, if I could find the time.\n         D\nYou see, my new job a hassle and the kids have the flu,\n G                             E\nBut it's sure nice talking to you dad,\nG                     E\nIt's been sure nice talkin' to you\n\n[Verse 5]\n\n       D\nAnd as I hung up the phone it occurred to me\n G                      E\nHe'd grown up just like me\nG                     E\nMy boy was just like me!\n\n[Chorus]\n\n    E                          D\nThe cats in the cradle and the silver spoon\n G                     A\nLittle boy blue and a man on the moon\nE                         D\nWhen you comin' home son, I don't know when\nG           D/F#       E\nWe'll get together then,\n    G                 D/F#      E\nYou know we'll have a good time then",
+    "updatedAt": 1798155783899
+  },
+  {
+    "id": "ug_rz_88_udqr",
+    "title": "Since I Dont Have You",
+    "artist": "Guns N' Roses",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/guns-n-roses/since-i-dont-have-you-chords-178215",
+    "content": "Since I Don't Have You - Guns N Roses\n\n[Intro]\n\nG  Cm  D\n\nG           Cm         D\nI don't have plans and schemes,\n    G          Cm          D\nAnd I don't have hopes and dreams.\nG          Cm\nI don't have anything,\nAm            D\nSince I don't have you.\n\n    G          Cm     D\nAnd I don't have fond desires,\n    G          Cm      D\nand I don't have happy hours.\nG          Cm\nI don't have anything,\nAm                    G\nSince I don't have    you.\n        (I don't have)\n(G)\n   happiness, and I guess,\nAm            G\nI never will again.\nAm\nWhen you walked out on me,\nG\nIn walked ol' misery,\nAm                      D\nAnd he's been here since then.\n\n(Yeah, we're f****d!)\n\nG  Cm  D x2\nG  Cm  Am  D\n\nG          Cm        D\nI don't have love to share,\n    G           Cm       D\nAnd I don't have one who cares.\nG          Cm\nI don't have anything,\nAm                 D\nSince I don't have you.\n\nG   Em  Am  D\nYou You You Naaahaa\nG   Em  Am  D\nYou You You naaahaa",
+    "updatedAt": 1798155783900
+  },
+  {
+    "id": "ug_rz_91_q34f",
+    "title": "Girls Like You",
+    "artist": "Maroon 5",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/maroon-5/girls-like-you-chords-2226387",
+    "content": "[Verse 1]\n       C                 G              Am  F\nSpent 24 hours, I need more hours with you\n                C              G     Am F\nYou spent the weekend getting even, ooh\n               C                  G                  Am  F\nWe spent the late nights making things right between us\n\n[Pre-Chorus]\n             C\nBut now it's all good, babe\n           G\nRoll that backwood, babe\n          Am       F\nAnd play me close\n\n[Chorus]\n         C                              G\n'Cause girls like you run 'round with guys like me\n                  Am\n'Til sundown when I come through\n         F\nI need a girl like you, yeah yeah\n          C                            G\nGirls like you love fun, and yeah, me too\n                 Am\nWhat I want when I come through\n         F                      C\nI need a girl like you, yeah yeah\n\n[Post-Chorus]\n          G               Am\nYeah yeah yeah, yeah yeah yeah\n         F                       C\nI need a girl like you, yeah yeah\n          G               Am\nYeah yeah yeah, yeah yeah yeah\nAm                 F\nI need a girl like you\n\n[Verse 2]\n         C                 G              Am  F\nI spent last night on the last flight to you\n              C                 G      Am  F\nTook a whole day up tryna get way up, ooh\n                  C                 G              Am     F\nWe spent the daylight tryna make things right between us\n\n[Pre-Chorus]\n             C\nBut now it's all good, babe\n           G\nRoll that backwood, babe\n          Am       F\nAnd play me close\n\n[Chorus]\n         C                              G\n'Cause girls like you run 'round with guys like me\n                  Am\n'Til sundown when I come through\n         F\nI need a girl like you, yeah yeah\n          C                            G\nGirls like you love fun, and yeah, me too\n                 Am\nWhat I want when I come through\n          F                      C\nI need a girl like you, yeah yeah\n\n[Post-Chorus]\n          G               Am\nYeah yeah yeah, yeah yeah yeah\n         F\nI need a girl like you, yeah yeah\nC                G\nYeah yeah yeah, yeah yeah yeah\nAm                 F\nI need a girl like you\n\n[Bridge]\nC\nMaybe it's 6:45\nG\nMaybe I'm barely alive\nAm                                   F\nMaybe you've taken my shit for the last time\nC\nMaybe I know that I'm drunk\nG\nMaybe I know you're the one\nAm                                   F\nMaybe you're thinking it's better if you drive\n\n        C                               G\n'Cause girls like you run 'round with guys like me\n                  Am\n'Til sundown when I come through\n         F\nI need a girl like you, yeah\n\n[Cardi B Rap]\nC\nNot too long ago, I was dancing for dollars (eeoow)\nG\nKnow it's really real if I let you meet my mama (eeoow)\nAm\nYou don't want a girl like me, I'm too crazy\nF\nBut every other girl you meet is fugazi (okurrrt)\nC\nI'm sure them other girls were nice enough\nG\nBut you need someone to spice it up\nAm\nSo who you gonna call? Cardi, Cardi\nF\nCome and rev it up like a Harley, Harley\nC\nWhy is the best fruit always forbidden?\nG\nI'm coming to you now doin' 20 over the limit\nAm\nThe red light, red light stop, stop (skrrt)\nN.C.\nI don't play when it comes to my heart, let's get it though\nC\nI don't really want a white horse and a carriage\nG\nI'm thinkin' more a white Porsches and carats\nAm\nI need you right here 'cause every time you call\nF\nI play with this kitty like you play wit' your guitar (ah)\n\n[Chorus]\n        C                               G\n'Cause girls like you run 'round with guys like me\n                  Am\n'Til sundown when I come through\n         F\nI need a girl like you, yeah\nC                             G\nGirls like you love fun, and yeah, me too\n                 Am\nWhat I want when I come through\n         F                       C\nI need a girl like you, yeah yeah\n\n[Post-Chorus]\n          G               Am\nYeah yeah yeah, yeah yeah yeah\n         F                       C\nI need a girl like you, yeah yeah\n          G               Am\nYeah yeah yeah, yeah yeah yeah\n         F\nI need a girl like you\n\n[Outro]\nC G Am F",
+    "updatedAt": 1798155783900
+  },
+  {
+    "id": "ug_rz_87_m08x",
+    "title": "Two Steps Behind",
+    "artist": "Def Leppard",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/def-leppard/two-steps-behind-chords-15165",
+    "content": "[Intro]\n| A   D  | G   D  | x2\n\n[Verse 1]\n       Asus2\nWalk away\nD         G      D\n  If you want to\n       Asus2\nIt's okay\nD         G      D\n  If you need to\n         Asus2   D             E     D\nYou can run but you can never hide\n           Asus2         D            E    D\nFrom the shadow that's creeping up beside you\n\n[Pre-chorus]\nF#m7                         D\n     There's a magic running through your soul\n    G                     E\nBut you can't have it all\n\n[Chorus]\nN.C.          Asus2\nWhatever you do\n        D           E             D         Asus2\nI'll be two steps behind you (Wherever you go)\n            D          E        D\nAnd I'll be there to remind you\n        Asus2         D             E         G\nThat it only takes a minute of your precious time\n          D\nTo turn around\n                     Asus2   D   G   D\nI'll be two steps behind\n       Asus2   D   G   D\nYeah, yeah\n\n[Verse 2]\n          Asus2\nTake the time\nD            G      D\n  To think about it\n               Asus2      D                  G       D\nJust walk the line, you know you just can't fight it\n              Asus2     D                E    D\nTake a look around and see what you can find\n          Asus2       D            E    D\nLike the fire that's burning up inside me\n\n[Pre-chorus]\nF#m7                             D\n     Now there's a magic running through your soul\n    G                     E\nBut you can't have it all   No\n\n[Chorus]\nN.C.          Asus2\nWhatever you do\n        D           E             D         Asus2\nI'll be two steps behind you (Wherever you go)\n            D          E        D\nAnd I'll be there to remind you\n        Asus2         D             E         G\nThat it only takes a minute of your precious time\n          D\nTo turn around\n                     Asus2   D   G   D\nI'll be two steps behind\n       Asus2   D   G\nYeah, yeah\nD\nOhh\n\n[Solo]\n| Asus2   D  | G   D  | x2\n| Asus2   D  | E   D  | x2\n\n[Pre-chorus]\n    F#m7                        D\nOhh,    there's a magic running through your soul\n    G                        E\nBut you, you can't have it all\n\n[Chorus]\nN.C.          Asus2\nWhatever you do\n        D           E             D         Asus2\nI'll be two steps behind you (Wherever you go)\n            D          E        D\nAnd I'll be there to remind you\n        Asus2         D             E         G\nThat it only takes a minute of your precious time\n          D\nTo turn around\n                     Asus2   D\nI'll be two steps behind\n\n[Outro]\n       G\nYeah, baby\nD            Asus2\nTwo steps behind\nD      G\n Ohh, sugar\nD            Asus2\nTwo steps behind",
+    "updatedAt": 1798155783900
+  },
+  {
+    "id": "ug_rz_90_mxql",
+    "title": "Lemon Tree",
+    "artist": "Fool's Garden",
+    "key": "Fm",
+    "capo": "8 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/fools-garden/lemon-tree-chords-607747",
+    "content": "Original key is Fm but tuned a bit sharp.\n\nExcept the chords marked *, each chord is preceded by the lowest string of the\nchord. Example: the chord Em is played as this: the lowest string (E) is played,\nand the 5 other are played after; the E string, and the 5 others again. As this,\neach chord is played twice! The chords marked ** are played once.\n\n[Chords]\nF#dim7  xx1212\nG       320033\n\n[Intro]\nAm Em Am Em Dm Em Am  Em**  Am*\n\n[Verse 1]\n    Am                Em\nI'm sitting here in a boring room,\n     Am                        Em\nIt's just another rainy Sunday afternoon.\n    Am                     Em\nI'm wasting my time, I got nothing to do.\n    Am                  Em\nI'm hanging around, I'm waiting for you,\n    Dm           Em              Am       Em**  Am*\nBut nothing ever happens - and I wonder.\n\n[Verse 2]\n    Am               Em\nI'm driving around - in my car,\n    Am                    Em\nI'm driving too fast, I'm driving too far.\n    Am                Em\nI'd like to change my point of view\n  Am                  Em\nI feel so lonely, I'm waiting for you\n    Dm           Em              Am       Em**  Am*\nBut nothing ever happens - and I wonder.\n\n[Chorus]\n  C             G\nI wonder how, I wonder why\nAm                              Em\nYesterday you told me 'bout the blue blue sky\n    F              G                    C           G7\nAnd all that I can see is just a yellow lemon tree.\n    C                 G\nI'm turning my head - up and down,\n    Am                              Em\nI'm turning turning turning turning turning around\n    F              F#dim7              G           G7\nAnd all that I can see is just another lemon tree.\n\n[Interlude]\nAm  Am  Em  Em  Am  Am  Em  Em  Dm  Dm  Em  Em  Am    Em**  Am*\nDam     dadoudi....\n\n[Verse 3]\n    Am              Em\nI'm sitting here, I miss the power.\n    Am                 Em\nI'd like to go out, taking a shower,\n    Am                    Em\nBut there's a heavy cloud inside my head.\n  Am                   Em\nI feel so tired, put myself into bed,\n      Dm           Em              Am       Em**  Am*\nWhere nothing ever happens - and I wonder.\n\n[Bridge]\nE           Am\nIsolation - Is not good for me,\nG           C               E\nIsolation - I don't want to sit on a lemon tree.\n\n[Verse 4]\n    Am                   Em\nI'm stepping around in a desert of joy\nAm                    Em\nBaby, anyhow I'll get another toy\n    Dm              Em               Am       Em**  Am*\nAnd everything will happen - and you wonder.\n\n[Chorus]\n  C             G\nI wonder how, I wonder why\nAm                              Em\nYesterday you told me 'bout the blue blue sky\n    F              G                   C           G7\nAnd all that I can see is just another lemon tree.\n    C                 G\nI'm turning my head - up and down,\n    Am                              Em\nI'm turning turning turning turning turning around\n    F              F#dim7                 G           G7\nAnd all that I can see is just the yellow lemon tree.\n\n[Outro]\n  C             G\nI wonder how, I wonder why\nAm                              Em\nYesterday you told me 'bout the blue blue sky\n    F              G        F              G\nAnd all that I can see, and all that I can see,\n    F              G                    C\nAnd all that I can see is just a yellow lemon tree.",
+    "updatedAt": 1798155783900
+  },
+  {
+    "id": "ug_rz_93_x98a",
+    "title": "Bizarre Love Triangle",
+    "artist": "Frente!",
+    "key": "",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=ISKQDCLpDSY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/frente/bizarre-love-triangle-chords-1000227",
+    "content": "[Verse]\n\nF              G\n  Every time I think of you\n       Em                        Am\nI feel shot right through with a bolt of blue\n        F                          G\nIt's no problem of mine but it's a problem I find\nEm                       Am\nLiving a life that I can't leave behind\nF                   G\nThere's no sense in telling me\n    Em                     Am\nThe wisdom of a fool won't set you free\n              F\nBut that's the way that it goes\n              G\nAnd it's what nobody knows\n      Em           Am\nAnd every day my confusion grows\n\n[Chorus]\n\nF             G\nEvery time I see you falling\n  Em               Am\nI get down on my knees and pray\n  F                  G\nI'm waiting for that final moment\n      Em                   Am\nYou'll  say the words that I can't say\n\n[Verse]\n\nF                 G\n  I feel fine and I feel good\nEm               Am\nI'm feeling like I never should\n         F                            G\nWhenever I get this way, I just don't know what to say\n    Em                                 Am\nWhy can't we be ourselves like we were yesterday\nF                 G\nI'm not sure what this could mean\nEm                   Am\nI don't think you're what you seem\n     F\nI do admit to myself\n          G\nThat if I hurt someone else\n          Em                        Am\nThen I'll never see just what we're meant to be\n\n[Chorus]\n\nF             G\nEvery time I see you falling\n  Em               Am\nI get down on my knees and pray\n  F                  G\nI'm waiting for that final moment\n      Em                   Am\nYou'll  say the words that I can't say",
+    "updatedAt": 1798155784589
+  },
+  {
+    "id": "ug_rz_94_vdzx",
+    "title": "Kopi Dangdut",
+    "artist": "Fahmi Shahab",
+    "key": "Am",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=awKj7K4pOXs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/fahmi-shahab/kopi-dangdut-chords-2770258",
+    "content": "Ardi Al-Wayshappy\nEgaila Music Studio - Kuwait\n\n[Intro]\nAm  Am  Em  G7  F  Am  Am  E7\n\n[Verse]\nAm             Am                          Am\nKala kupandang kerlip bintang nan jauh disana\nAm                                    Dm\nSayup kudengar melodi cinta yang menggema\n       Dm                      Am\nTerasa kembali gelora jiwa mudaku\n           F             E7\nKarena tersentuh alunan lagu\n          Am G    Am\nSemerdu kopi dangdut\n\n[Verse]\nAm         Am                      Am\nApi asmara yang dahulu pernah membara\n                                     Dm\nSemakin hangat bagai ciuman yang pertama\n         Dm                    Am\nDetak jantungku seakan ikut irama\n            F       E7\nKarena terlena oleh pesona\n       Am   G   Am     E7\nAlunan kopi dangdut\n\n[Chorus]\nDm             G7         C\nIrama kopi dangdut yang ceria\nDm             G7         C\nMenyengat hati menjadi gairah\nB7                                 E7\nMembuat aku lupa akan cintaku yang telah lalu\n\n[Verse]\nAm         Am                      Am\nApi asmara yang dahulu pernah membara\n                                     Dm\nSemakin hangat bagai ciuman yang pertama\n         Dm                    Am\nDetak jantungku seakan ikut irama\n            F       E7\nKarena terlena oleh pesona\n       Am   G   Am     E7\nAlunan kopi dangdut\n\n[Interlude]\nAm Dm Am E7\nAm Am G Am E7\n\n[Spoken]\nAm\nDag dig dug detak jantungku, Sa sa sa sa sa bunyi darahku\nAm\nDag dig dug detak jantungku, Sa sa sa sa sa bunyi darahku\nAm\nNa na na mengapa kamu tak datang lagi menggodaku\nAm\nDulu hatiku membeku bagaikan segumpal salju\nAm\nKu tak mau peduli biar hitam biar putih\nAm\nMelangkah berhati hati asal jangan nyebur ke kali\n\n[Verse]\nAm         Am                      Am\nApi asmara yang dahulu pernah membara\n                                     Dm\nSemakin hangat bagai ciuman yang pertama\n         Dm                    Am\nDetak jantungku seakan ikut irama\n            F       E7\nKarena terlena oleh pesona\n       Am   G   Am     E7\nAlunan kopi dangdut\n\n[Chorus]\nDm             G7         C\nIrama kopi dangdut yang ceria\nDm             G7         C\nMenyengat hati menjadi gairah\nB7                                 E7\nMembuat aku lupa akan cintaku yang telah lalu\n\n[Verse]\nAm             Am                          Am\nKala kupandang kerlip bintang nan jauh disana\nAm                                    Dm\nSayup kudengar melodi cinta yang menggema\n       Dm                      Am\nTerasa kembali gelora jiwa mudaku\n           F             E7\nKarena tersentuh alunan lagu\n          Am G    Am\nSemerdu kopi dangdut\n\n[Verse]\nAm         Am                      Am\nApi asmara yang dahulu pernah membara\n                                     Dm\nSemakin hangat bagai ciuman yang pertama\n         Dm                    Am\nDetak jantungku seakan ikut irama\n            F       E7\nKarena terlena oleh pesona\n       Am   G   Am     E7\nAlunan kopi dangdut\n\n[Outro]\nAm                 E7\nKarna terlena oleh pesona\n       Am   G   Am\nAlunan kopi dangdut\nAm                 E7\nKarna terlena oleh pesona\n       Am   G   Am\nAlunan kopi dangdut",
+    "updatedAt": 1798155784593
+  },
+  {
+    "id": "ug_rz_92_emon",
+    "title": "Gugurnya Bunga Cinta",
+    "artist": "Laksamana",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=GBFS_A5TcYE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/laksamana/gugurnya-bunga-cinta-chords-949234",
+    "content": "Am          : X02210\nB           : XX4442\nC           : X32010\nD           : XX0232\nEm          : 022000\nF#(Gb)      : X44322\nG           : 320003\n\nEm\n  Izinkan aku sayang\nD              Em\n  Menyentuh perasaanmu\n           Am           B\n  Biar gelora cinta semalam\n\nEm\n  Izinkan aku sayang\nD         Em\n  Merindumu selalu\n            Am        B\n  Biar bergetar nalurimu\n\n  Am                Em\n  Walau berkali kau membenci\n  Am               Em\n  Cintaku takkan hilang\n  Am               Em\n  Himpunan semua kemaafan\n        C           B\n  Dengarkan oh rintihan\n\n    Am         D\n  Andainya kau pergi\n       G            Em\n  Gugurlah bunga cinta\n       Am       D            B\n  Terpadam mentari yang menyinar oh\n\n    Am         D\n  Pulanglah oh sayang\n            G        Em\n  Kau ku nanti penuh pasti\n       Am       F#\n  Rintihan kecundang\n    B          Em\n  Untukmu oh sayang\n\nEm\n  Ooo  Ooo  Oooh\n  D           Em\n  Pulanglah sayang",
+    "updatedAt": 1798155784602
+  },
+  {
+    "id": "ug_rz_96_s6r7",
+    "title": "At My Worst",
+    "artist": "Pink Sweat$",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=8CEJoCr_9UI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/pink-sweat/at-my-worst-chords-3256316",
+    "content": "[Intro]\nC Am Dm G\n\n[Verse 1]\n               C                   Am\nCan I call you baby? Can you be my friend?\n              Dm                      G\nCan you be my lover up until the very end?\n                C               Am\nLet me show you love, oh, no pretend\n            Dm                                 G\nStick by my side even when the world is caving in, yeah\n\n[Pre-Chorus]\n            C                Am\nOh, oh, oh, don't, don't you worry\n        Dm                 G\nI'll be there whenever you want me\n\n[Chorus]\n           C                          Am\nI need somebody who can love me at my worst\n             Dm                             G\nKnow I'm not perfect, but I hope you see my worth\n                 C                          Am\n'Cause it's only you, nobody new, I put you first\n        Dm                                 G\nAnd for you, girl, I swear I'd do the worst\n\n[Post-Chorus]\nC           Am\nOoh, ooh-ooh\n        Dm                  G\nOoh-ooh-ooh, ooh-ooh-ooh-ooh\n\n[Verse 2]\n               C                     Am\nIf you stay forever, let me hold your hand\n                 Dm                               G\nI can fill those places in your heart no one else can\n                C               Am\nLet me show you love, oh, no pretend, yeah\n              Dm                               G\nI'll be right here, baby, you know it's sink or swim\n\n[Pre-Chorus]\n            C                Am\nOh, oh, oh, don't, don't you worry\n        Dm                 G\nI'll be there whenever you want me\n\n[Chorus]\n           C                          Am\nI need somebody who can love me at my worst\n             Dm                             G\nKnow I'm not perfect, but I hope you see my worth, yeah\n                 C                          Am\n'Cause it's only you, nobody new, I put you first (You first)\n        Dm                            G\nAnd for you, girl, I swear I'd do the worst\n\n[Post-Chorus]\nC\nOoh,\n        Am               Dm\nooh-ooh-ooh-ooh-ooh, ooh-ooh-ooh-ooh\n                  G\nOoh-ooh-ooh, ooh, ooh-ooh\n        C                       Am\nOoh-ooh-ooh, ooh-ooh-ooh-ooh-ooh\n        Dm                   G\nOoh-ooh-ooh, ooh-ooh-ooh-ooh-ooh\n\n[Outro]\n           C                          Am\nI need somebody who can love me at my worst\n             Dm                             G\nKnow I'm not perfect, but I hope you see my worth\n                 C                          Am\n'Cause it's only you, nobody new, I put you first\n        Dm                            G\nAnd for you, girl, I swear I'd do the worst",
+    "updatedAt": 1798155784652
+  },
+  {
+    "id": "ug_rz_95_3ixc",
+    "title": "Let Me Down Slowly",
+    "artist": "Alec Benjamin",
+    "key": "Am",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=50VNCymT-Cs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/alec-benjamin/let-me-down-slowly-chords-2403605",
+    "content": "You can fingerpick all along the song:\n   Am              G                 Em              F\ne|-----------0---------------------|---------------------------------|\nB|-1-------1---1---0-------0-------|-0-------0h1-3---1-------1-------|\nG|-----2---------------0-------0---|-----0---------------2-------2---|\nD|---------------------------------|---------------------------------|\nA|-0-------------------------------|---------------------------------|\nE|-----------------3---------------|-0---------------1---------------|\n\n[Intro]\nAm   G   Em   F\n\n[Verse 1]\nAm              G\n  This night is cold in the kingdom\nEm               F\n  I can feel you fade away\nAm                        G\n  From the kitchen to the bathroom sink and\nEm                F\n  Your steps keep me awake\n\n[Pre-Chorus]\n      Am                         G\nDon't cut me down, throw me out, leave me here to waste\n  Em                  F\nI once was a man with dignity and grace\n        Am                                  G\nNow I'm slipping through the cracks of your cold embrace\n   Em            F\nSo please, please\n\n[Chorus]\n          Am                        G\nCould you find a way to let me down slowly?\n         Em                        F\nA little sympathy, I hope you can show me\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        F\nIf you're leaving baby let me down slowly\n\n             Am\nLet me down, down, let me down, down\nG                         Em                       F\nLet me down, let me down, down, let me down, down, let me down\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        F\nIf you're leaving baby let me down slowly\n\n[Verse 2]\nAm                   G\n  Cold skin, drag my feet on the tile\nEm                        F\n  As I'm walking down the corridor\nAm                      G\n  And I know we haven't talked in a while\nEm                      F\n  So I'm looking for an open door\n\n[Pre-Chorus]\n      Am                         G\nDon't cut me down, throw me out, leave me here to waste\n  Em                  F\nI once was a man with dignity and grace\n        Am                                  G\nNow I'm slipping through the cracks of your cold embrace\n   Em            F\nSo please, please\n\n[Chorus]\n          Am                        G\nCould you find a way to let me down slowly?\n         Em                        F\nA little sympathy, I hope you can show me\n       Am                       G\nIf you wanna go then I'll be so lonely\n         Em                        F\nIf you're leaving baby let me down slowly\n\n             Am\nLet me down, down, let me down, down\nG                         Em                       F\nLet me down, let me down, down, let me down, down, let me down\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        F\nIf you're leaving baby let me down slowly\n\n[Bridge]\n            Am               G       Em F\nAnd I can't stop myself from falling do-own\n            Am               G       Em F\nAnd I can't stop myself from falling down\n            Am               G       Em F\nAnd I can't stop myself from falling do-own\n            Am               G       Em F\nAnd I can't stop myself from falling down\n\n[Chorus]\n          Am                        G\nCould you find a way to let me down slowly?\n         Em                        F\nA little sympathy, I hope you can show me\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        F\nIf you're leaving baby let me down slowly\n\n             Am\nLet me down, down, let me down, down\nG                         Em                       F\nLet me down, let me down, down, let me down, down, let me down\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        F\nIf you're leaving baby let me down slowly\n       Am                       G\nIf you wanna go then I'll be so lonely\n          Em                        N.C.\nIf you're leaving baby let me down slowly",
+    "updatedAt": 1798155784662
+  },
+  {
+    "id": "ug_rz_97_5hji",
+    "title": "Baby One More Time",
+    "artist": "Britney Spears",
+    "key": "Cm",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/britney-spears/baby-one-more-time-chords-279810",
+    "content": "[Verse 1]\n\nAm\n   Oh baby, baby\n     E                 C\nHow was I supposed to know\n      Dm               E\nThat something wasn't right here\nAm\n   Oh baby, baby\n     E                   C\nI shouldn't have let you go\n     Dm                E\nAnd now you're out of sight, yeah\n\n[Pre-Chorus]\n\nAm                       E\nShow me, how you want it to be\n         C\nTell me, baby\n                 Dm        E\n'Cause I need to know now, oh, because\n\n[Chorus]\n\nAm                  E\n   My loneliness is killing me (and I)\nC                   Dm           E\n  I must confess, I still believe (still believe)\nAm                          E\n   When I'm not with you I lose my mind\nF       G  C\nGive me a sign\nDm           E\nHit me baby, one more time\n\n[Verse 2]\n\nAm\n   Oh baby, baby\n     E                   C\nThe reason I breathe is you\n Dm               E\nBoy you've got me blinded\nAm\n   Oh, pretty baby\n         E              C\nThere's nothing that I wouldn't do\n     Dm              E\nIt's not the way I planned it\n\n[Pre-Chorus]\n\nAm                       E\nShow me, how you want it to be\n         C\nTell me, baby\n                 Dm        E\n'Cause I need to know now, oh, because\n\n[Chorus]\n\nAm                  E\n   My loneliness is killing me (and I)\nC                   Dm           E\n  I must confess, I still believe (still believe)\nAm                          E\n   When I'm not with you I lose my mind\nF       G  C\nGive me a sign\nDm           E\nHit me baby, one more time\n\nAm\n   Oh baby, baby\nAm\n   Oh baby, baby\n\n[Interlude]\n\nAm\n  Oh baby, baby\n     E                 C     Dm  E\nHow was I supposed to know\nF                    G\n  Oh, pretty baby, I shouldn't have let you\nDm             F\nGooooooooooooo\n\n[Bridge]\n\nG           Am                 E\nI must confess, that my loneliness\n               C              Dm      E        F\nIs killing me now, don't you know I still believe\n                  G\nThat you will be here\n               F\nAnd give me a sign\nDm           G        G#dim\nHit me baby, one more time\n\n[Chorus]\n\nAm                  E\n   My loneliness is killing me (and I)\nC                   Dm           E\n  I must confess, I still believe (still believe)\nAm                          E\n   When I'm not with you I lose my mind\nF       G  C\nGive me a sign\nDm           E\nHit me baby, one more time\n\n           Am                 E\nI must confess that my loneliness\n              C              Dm     E\nIs killing me now (don't you know I still believe?)\nAm                    E\n   That you will be here\n    F    G     C\nand give me a sign?\nDm           E\nHit me baby, one more time",
+    "updatedAt": 1798155786642
+  },
+  {
+    "id": "ug_rz_100_e0nn",
+    "title": "Know Me Too Well",
+    "artist": "New Hope Club",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/new-hope-club/know-me-too-well-chords-2846087",
+    "content": "[Intro]\nBm   Em            A             F#\n         Ah-ah, ah-ah (Ah-ah, ah-ah)\n\n[Chorus]\nBm              Em                 A\n I spend my weekends tryna get you off\n          F#                       Bm\nMy mind again, but I can't make it stop\n             Em                         A                      F#\nI'm tryna pretend I'm good, but you can tell (Good but you can tell)\n\n[Verse 1]\nBm                                Em\nYou're right, I shoulda text you goodnight\n                 A\nI shoulda given more time\n                  F#\nI wish I had've known this before\n Bm                    Em\nNow I'm replaying our goodbye\n                 A\nBut it wasn't a goodbye\n                       F#\nAnd I still hear you slamming the door\n\n[Pre-Chorus]\n               Bm                   Em\nTry to hit you up, but you've had enough\n                  A                                         F#\nYou're screaming down the phone, ''You don't know what you lost'' (You don't know what you lost)\n              Bm                   Em\nI said, \"I'm fine,\" I didn't care that much\n    A                       F#                Bm\nBut I realise when you hang up, I messed this up\n\n[Chorus]\nBm              Em                 A\n I spend my weekends tryna get you off\n          F#                        Bm\nMy mind again, but I can't make it stop\n              Em                         A\nI'm tryna pretend I'm good, but you can tell (Uh)\n        F#                           Bm\n'Cause you know me, you know me too well\n\n[Post-Chorus]\n         Em\nAh-ah-ah-ah\n               A\nYou know me too well\n         F#\nAh-ah-ah-ah\n\n[Verse 2]\n     Bm                    Em\nLo puedo dejar para m&iacute;, jam&aacute;s volverte a llamar\n     A                            F#\nBut baby no puedo enga&ntilde;arme a m&iacute; misma, no\n       Bm                    Em\nPorque cada vez que me oyes, yo s&eacute; que t&uacute; me lees\n      A                          F#\nLo mejor ser&aacute; dejarte ir, y olvidarte\n\n[Pre-Chorus]\n               Bm                   Em\nTry to hit you up, but you've had enough\n                  A                                         F#\nYou're screaming down the phone, ''You don't know what you lost''\n              Bm                   Em\nI said, \"I'm fine,\" I didn't care that much\n    A                       F#                Bm\nBut I realise when you hang up, I messed this up\n\n[Chorus]\nBm              Em                 A\n I spend my weekends tryna get you off\n          F#                        Bm\nMy mind again, but I can't make it stop\n              Em                         A\nI'm tryna pretend I'm good, but you can tell (Uh)\n        F#                           Bm\n'Cause you know me, you know me too well\n\n[Post-Chorus]\n         Em\nAh-ah-ah-ah\n               A\nYou know me too well\n         F#\nAh-ah-ah-ah\n\n[Bridge]\nEm                       G\nOh, if we could take it back\n         Bm             A\nBaby, if I could, then I would (I would)\nEm                      G\nI would give you all I have\n         Bm             A\nBaby, if I could, then I would (I would)\n\n[Chorus]\nBm              Em                 A\n I spend my weekends tryna get you off\n          F#                        Bm\nMy mind again, but I can't make it stop\n              Em                         A\nI'm tryna pretend I'm good, but you can tell\nF#\nMmm, I`m not\nBm              Em                 A\n I spend my weekends tryna get you off\n          F#                        Bm\nMy mind again, but I can't make it stop\n              Em                         A\nI'm tryna pretend I'm good, but you can tell (Uh)\n        F#                           Bm\n'Cause you know me, you know me too well\n\n[Post-Chorus]\n         Em\nAh-ah-ah-ah\n               A\nYou know me too well\n         F#\nAh-ah-ah-ah\n                 Bm\nYou know me too well\n         Em\nAh-ah-ah-ah\n               A\nYou know me too well\n         F#\nAh-ah-ah-ah\n                      Bm\nSolo t&uacute; me conoces tan bien",
+    "updatedAt": 1798155786642
+  },
+  {
+    "id": "ug_rz_99_x3y0",
+    "title": "Yank",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/yank-chords-920223",
+    "content": "Chord dan lirik Wali Yank\n\nIntro : C#m B A G#\nC#m B A B C#m\n\nF#m        C#m\nYang... coba kau jujur padaku\nF#m                   C#m\nYang... foto siapa di dompetmu\nF#m                   C#m\nYang... kok kamu diam begitu\nF#m                    G#\nSa..yang... jawab atau ku pergi sayang\n\n[Chorus]\n    C#m\nAku tak mau bicara\n              B\nSebelum kau cerita semua\n        F#m\nApa maumu siapa dirinya\n               G#\ntak betah bila ada yang lain\n\n       C#m\nJangan hubungiku lagi\n           B\nIni bisa jadi yang terakhir\n             F#m\nAku ngerti kamu kau tak ngerti aku\n              G#\nSekarang atau tak selamanya\n\nIntro :  C#m B A B C#m\n\nF#m                    C#m\nYang... jangan kira ku tak tahu\nF#m                     C#m\nYang... tak mudah kau bodohiku\nF#m                     C#m\nYang... tolong dengarkanlah aku\nF#m                     G#\nSa yang... masih pantaskah kau ku panggil sayang\n\n[Chorus]\n    C#m\nAku tak mau bicara\n              B\nSebelum kau cerita semua\n        F#m\nApa maumu siapa dirinya\n               G#\ntak betah bila ada yang lain\n       C#m\nJangan hubungiku lagi\n           B\nIni bisa jadi yang terakhir\n             F#m\nAku ngerti kamu kau tak ngerti aku\n              G#\nSekarang atau tak selamanya\n\nSolo : C#m B F#m G#\n         C#m B F#m G#\n         C#m B F#m G#\n\n       C#m\nSayang ku mau bicara\n              B\nDan ku akan cerita semua\n        F#m\nApa mau ku siapa dirinya\n                 G#\nkarna memang tak ada yang lain\n\n      C#m\nTerus hubungi ku lagi\n               B\nJangan bilang ini yang terakhir\n             F#m\nAku ngerti kamu, kamu ngerti aku\n            G#\nAku sayang kamu selamanya\n\n[Chorus]\n    C#m\nAku tak mau bicara\n              B\nSebelum kau cerita semua\n        F#m\nApa maumu siapa dirinya\n               G#\ntak betah bila ada yang lain\n\n       C#m\nJangan hubungiku lagi\n           B\nIni bisa jadi yang terakhir\n             F#m\nAku ngerti kamu kau tak ngerti aku\n              G#\nSekarang atau tak selamanya\n\nEnding : C#m",
+    "updatedAt": 1798155786643
+  },
+  {
+    "id": "ug_rz_98_5iq7",
+    "title": "Jika",
+    "artist": "Ari Lasso",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ari-lasso/jika-chords-1719039",
+    "content": "[Intro] A#m Gm A#m\n\nGm       D            Gm\nJika teringat tentang dikau\n        Cm   F          A#  A D\njauh di mata dekat di hati\n   Gm       D          Gm\nSempat terpikir tuk kembali\n        Cm  F         A#\nwalau beda akan kujalani\n     Cm   E  D#              D\nTak ada niat untuk selamanya pergi\n  Em      B           Em\nJika teringat tentang dikau\n        Am   D          G F#m B\njauh di mata dekat di hati\n Em      B         Em\napakah sama yang kurasa\n         Am   D         G\ningin jumpa walau ada segan\n      Am  D  C                 B\ntak ada niat untuk berpisah denganmu\n\n[Reff]\n       Em           Am              D\nJika memang masih bisa mulutku berbicara\n       G                  C\nsantun kata yang ingin terucap\n        Am            B             Em\nKan kudengar caci dan puji dirimu padaku\n       Em         Am              D\nKita masih muda dalam mencari keputusan\n    G                 C\nmaafkan daku ingin kembali\n      Am       B            Em\nSeumpama ada jalan tuk kembali\n\n[Interlude] Gm Em Gm\n\nGm       D            Gm\nJika teringat tentang dikau\n        Cm   F          A#  A D\njauh di mata dekat di hati\n     Cm   E  D#              D\nTak ada niat untuk selamanya pergi\n  Em      B           Em\nJika teringat tentang dikau\n        Am   D          G F#m B\njauh di mata dekat di hati\n      Am  D  C                 B\ntak ada niat untuk berpisah denganmu\n\n[Reff]\n       Em           Am              D\nJika memang masih bisa mulutku berbicara\n       G                  C\nsantun kata yang ingin terucap\n        Am            B             Em\nKan kudengar caci dan puji dirimu padaku\n       Em         Am              D\nKita masih muda dalam mencari keputusan\n    G                 C\nmaafkan daku ingin kembali\n      Am       B            Em\nSeumpama ada jalan tuk kembali\n\n[Intro] Em\n\n[Overtone]\n       Fm           A#m             D#m\nJika memang masih bisa mulutku berbicara\n       G#                 C#\nsantun kata yang ingin terucap\n        A#m           C             Fm\nKan kudengar caci dan puji dirimu padaku\n       Fm         A#m             D#m\nKita masih muda dalam mencari keputusan\n    G#                C#\nmaafkan daku ingin kembali\n      A#m      C            Fm\nSeumpama ada jalan tuk kembali\n\n       Fm           A#m             D#m\nJika memang masih bisa mulutku berbicara\n       G#                 C#\nsantun kata yang ingin terucap\n        A#m           C             Fm\nKan kudengar caci dan puji dirimu padaku\n       Fm         A#m             D#m\nKita masih muda dalam mencari keputusan\n    G#                C#\nmaafkan daku ingin kembali\n      A#m      C            Fm\nSeumpama ada jalan tuk kembali\n\n[Coda] Fm Dm",
+    "updatedAt": 1798155786643
+  },
+  {
+    "id": "ug_rz_101_nlwv",
+    "title": "Selagi Ada Rindu",
+    "artist": "Pak Long",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/pak-long/selagi-ada-rindu-chords-932259",
+    "content": "[Intro]\n\nAm G F Am\nF  G Am\nAm G Dm Am\nC  G F G Am\n\n[Verse 1]\n\n  Am                  G\nselagi ada bulan mentari\n  F        G        Am\nselagi ada berkasihani\n  Am                     G\nselagi ada bulan dan bintang\n  F         G          Am\nselagi ada berkasih sayang\n  C                    G\nselagi ada ombak dan laut\n  Dm               Am\nselagi hatiku terpaut\n  C                    G\nselagi ada turunnya hujan\n  F         G        Am\nselagi ada rahmat tuhan\n   C                    G\nselagi ada langit dan bumi\n  F          G      Am\nselagi cintaku bersemi\n\n[Chorus]\n\nC              G\nselagi ada rindu\nDm            Am\nselagi ada waktu\nC              G\nbiar beribu batu\nF          G   Am\ningin aku bertemu\n\nC         G\noh kasih damailah\nDm         Am\nengkau disana\n   C        G\nku berdoa pada tuhan\n Dm           E\nagar kau bahagia..\n\nC              G\nselagi ada rindu\nDm            Am\nselagi ada waktu\nC              G\nbiar beribu batu\nF          G   Am\ningin aku bertemu\n\nF          G   Am\ningin aku bertemu",
+    "updatedAt": 1798155786655
+  },
+  {
+    "id": "ug_rz_106_35mq",
+    "title": "Terdiam Sepi",
+    "artist": "Nazia Marwiana",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=cTEjLrv-aNw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nazia-marwiana/terdiam-sepi-chords-3739667",
+    "content": "[Intro]\nAm G F E\n\n[Verse]\nAm\nTerlambat sudah\n   G\nAku menyadari\n       F        C\nSetelah hatiku ini terluka\n  Dm\nHatiku yang tulus selalu mencintai\nF                      E\nDan menyayangimu segenap jiwa..\n Am                G\nKini ku coba untuk merenungi\n     F              C\nDalam hati ini kucoba bertanya\n  Dm               Am\nApakah salahku hingga dirimu pergi\n  F                  G    Am\nCintaku menjadi harapku sia-sia\n      G\nDalam diam ku terpaku\n    Am\nMengingat kisah kita\n    F                    A\nSedih hatikku tiada berbicara\n   E                  F\nLemah diriku sungguh tidak berdaya\n      Dm                  E\nKepergianmu membuat ku tersiksa\n\n[Chorus]\nAm\nAndaikan waktu\n     Dm\nBisa kuputar kembali\n    G                 C       E\nKu ingin dirimu tetap ada disini\nF\nMelewati kisah\n          Dm\nCinta yang kita jalani\n       E          F       Am\nKu tak mampu bmlykrdila dirimu pergi\n\nAmTerdiam ku tenggelam\n  Dm\nMenitis sepi malam\n      G\nKusendiri menanggung\n       C            E\nSemua beban kau berikan\n  F\nMengalir air mata\nDm\nMembasahi pipi\n    E\nKutepiskan semua\n           Am\nDengan ikhlas hati\n\n[Interlude]\nDm G C F Dm E Am\n\n[Chorus]\nAm\nAndaikan waktu\n     Dm\nBisa kuputar kembali\n    G                 C       E\nKu ingin dirimu tetap ada disini\nF\nMelewati kisah\n          Dm\nCinta yang kita jalani\n       E          F       Am\nKu tak mampu bila dirimu pergi\nAm\nTerdiam ku tenggelam\n  Dm\nMenitis sepi malam\n      G\nKusendiri menanggung\n       C            E\nSemua beban kau berikan\n  F\nMengalir air mata\nDm\nMembasahi pipi\n    E\nKutepiskan semua\n             Am\nDengan ikhlas hati\n  F\nKu ikhlaskan engkau pergi\n    E                 Am\nDalam hatikupun sudah rela\n       F\nJika nanti kau kembali\n   E                Am\nPintu hatiku slalu terbuka",
+    "updatedAt": 1798155787298
+  },
+  {
+    "id": "ug_rz_104_ygdg",
+    "title": "Pada Syurga Di Wajahmu",
+    "artist": "Nash",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=2INN1YpYg3c",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nash/pada-syurga-di-wajahmu-chords-2322243",
+    "content": "Em           D\nTuhan sengaja menduga kita\n          C         B\nDi mana kesabaran manusia\n           Em              D\nEngkau isteri yang ku sanjungi\n             C        B    Em\nLambang semangat cinta dunia\n\n   Am             Em\nPasti engkau terkenangkan\nAm     B         Em\n  Peristiwa semalam\n  Am            Em\nSaatku menggadaikan cinta\n  F#                   B\nPada onak dan duri asmara\n\n           Em          D\nEntah di mana akal fikiran\n             C               B\nHingga sesat di jalan yang terang\n        Em             D\nIni suratan yang diberikan\n          C  B     Em\nMenguji kekuatan jiwa\n\n   Am             Em\nWaktu engkau ku lupakan\n  Am    B         Em\nDalam kemarau panjang\n  Am          D\nBetapa hatimu rela\n     G             B\nDemi melihatku bahagia\n\n        Em           D\nKau menahan segala siksa\n     C             B\nDi hati hanya berdoa\n         Em          D\nMengharapkan aku kan pulang\n C          B   Em     B\nAgar terang cahaya\n\n          Em           D\nKu yang hanyut di arus dosa\n     C             B\nDi laut ribut melanda\n        Em          D\nDan berenang ke pelabuhan\n  C          B   Em\nKasih sayang sebenar\n\n Am            Em\nAir mata cinta darimu\nAm    B       Em\nKu menjadi rindu\n  Am             D\nPada syurga di wajahmu\n   G               B\nTiada tanda kau berdosa\n\n      Em        D\nBiar aku cium tangan mu\n     C               B\nMembasuh lumpur di muka\n          Em             D\nKu yang hanyut berarus dosa\n     C        B    Em    B\nDi laut ribut melanda\n\n        Em           D\nKau menahan segala seksa\n     C             B\nDi hati hanya berdoa\n       Em          D\nKu berenang ke pelabuhan\n   C       B    Em   B\nMencari cinta sebenar\n\n         Em        D\nKan ku tahan apa hukuman\n     C             B\nDi hati hanya berdoa\n        Em           D\nBiar aku cium tangan mu\n  C      B     Em\nSekali lagi bersama\n\n          Em            D\nBukan sekali jalan berduri\n            C           B\nHanya tuhan yang pasti\n      Em\nMengerti...",
+    "updatedAt": 1798155787322
+  },
+  {
+    "id": "ug_rz_105_xjr7",
+    "title": "Marry Me",
+    "artist": "iamNEETA",
+    "key": "",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Br_ycfiiDvw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iamneeta/marry-me-chords-1778184",
+    "content": "[Intro]\nC  D  G  Em7  Am7  D  G  G\n\nC\nWe ran out of time now\nD\nTrapped in the wind now\nG\nNo chance when the fate came\nEm7\nI'm running like hell\nEm\nI wrote black and blue\n         Am7               D    G\nBut i see , all bloody red\n\n                        C\nIt shouldn't be like this\n                  D\nNow not the ending\n              G   Em7  Em\nShow me your love,love,love\n  Am7\nIt might be the end\n         D\nBut im not\n              G  G\nLosing you now\n\n         C  D\nMarry me... ow\n         G  Em7  Em\nMarry me... ow   ow\n             Am7 D\nStay with me...  ow\n             G  G7\nLive with me... oo\n\n                        C\nIt shouldn't be like this\n                  D\nNow not the ending\n              G   Em7   Em\nShow me your love,love,love\n  Am7\nIt might be the end\n         D\nBut im not\n              G  G\nLosing you now\n\nC  D7  G  Em   Am7  D  G  G\n\n        C   D\nMarry me... ow\n         G  Em7  Em\nMarry me... ow   ow\n             Am7 D\nStay with me...  ow\n             G  G7\nLive with me... oo\n\n                        C\nIt shouldn't be like this\n                  D\nNow not the ending\nDsus         G    Em7  Em\nShow me your love,love,love\n   Am7\nOne step to the end\n         D\nBut im not\n              G\nLosing you now",
+    "updatedAt": 1798155787357
+  },
+  {
+    "id": "ug_rz_102_aswc",
+    "title": "Si Jantung Hati",
+    "artist": "Ade Putra",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=iL1T7qRJbdc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ade-putra/si-jantung-hati-chords-2726013",
+    "content": "[Intro:]\nDm C Dm (2x)\nBb A F Dm\nA C Dm\n\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm\n Badanku kurus bukannya kurang makan\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\n Mataku merah bukannya kurang tidur\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Gm\n Sedih hatiku karena..\nBb &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp;Dm &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Bb &nbsp; &nbsp; &nbsp; C Dm A C Dm\n &hellip;.si jantung hati..Ooohh..&hellip;si Jantung Hati\n\n (*)\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm &nbsp; &nbsp; &nbsp;\n Minggu yang lalu si dia telah kembali\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm\n Hatiku rindu padanya setengah mati\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Gm\n Kisah cintaku dengannya..\n Bb &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp;Dm &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Bb &nbsp; &nbsp; C Dm A C Dm\n &hellip;.si jantung hati..Ooohh..&hellip;si Jantung Hati\n\n (**)\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\n Engkau berjanji&hellip;hanya aku yang kau nanti..\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm &nbsp; &nbsp; &nbsp;\n Waktu kupergi kau suntingkan bunga melati\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Bb &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; A\n Tapi kini semuanya hanya mimpi..\n\n (#)\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\n Aku bernyanyi sendiri menghibur hati\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dm\n Aku tak mau terluka kedua kali\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Gm\n Pengalamanku dengannya\n Bb &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp;Dm &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Bb &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp;Dm &nbsp; &nbsp; &nbsp;\n &hellip;.si jantung hati..Ooohh..&hellip;si Jantung Hati\n\n[Music]\nDm C Dm (2x)\nBb A F Dm\nA C Dm\n\n Kembali ke : (*), (**), (#)",
+    "updatedAt": 1798155787389
+  },
+  {
+    "id": "ug_rz_103_3m7a",
+    "title": "Teman Tapi Mesra",
+    "artist": "Ratu",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=srTakeCDx_0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ratu/teman-tapi-mesra-chords-923298",
+    "content": "[Intro]\nE\n\n[Verse 1]\n E\naku punya teman\n        F#m\nteman sepermainan\n       B\nkemana ada dia selalu\n E\nada aku\n\n  E\ndia amat manis\n         F#m\ndan juga baik hati\n      B\ndia slalu ada\n               E\nwaktu untuk membantuku\n\n[Pre-chorus]\n  C#m\nnamun aku bingung\n         F#m\nketika dia bilang cinta\n        B\ndan dia juga katakan\n               E\ntuk ingin jadi kekasihku\n\n[Chorus]\nB                  E\ncukuplah saja berteman denganku\n                F#m\njanganlah kau meminta lebih\n                  B\nku tak mungkin mencintaimu\n                           E\nkita berteman saja teman tapi mesra\n\nB                 E\naku memang suka pada dirimu\n           F#m\nnamun aku ada yg punya\n             B\nlebih baik kita berteman\n                           A\nkita berteman saja teman tapi mesra\n\n[Interlude]\nE\n\n[Verse 1]\n E\naku punya teman\n        F#m\nteman sepermainan\n       B\nkemana ada dia selalu\n E\nada aku\n\n[Pre-chorus]\n  C#m\nnamun aku bingung\n         F#m\nketika dia bilang cinta\n        B\ndan dia juga katakan\n               E\ntuk ingin jadi kekasihku\n\n[Chorus]\nB                  E\ncukuplah saja berteman denganku\n                F#m\njanganlah kau meminta lebih\n                  B\nku tak mungkin mencintaimu\n                           E\nkita berteman saja teman tapi mesra\n\nB                 E\naku memang suka pada dirimu\n           F#m\nnamun aku ada yg punya\n             B\nlebih baik kita berteman\n                           A\nkita berteman saja teman tapi mesra\n\n[Interlude]\nE F#m B E\nC#m F#m B E\n\n[Chorus]\nC#                  F#\ncukuplah saja berteman denganku\n                G#m\njanganlah kau meminta lebih\n                  C#\nku tak mungkin mencintaimu\n                           F#\nkita berteman saja teman tapi mesra\n\nC#                 F#\naku memang suka pada dirimu\n           G#m\nnamun aku ada yg punya\n             C#\nlebih baik kita berteman\n                           F#     C#\nkita berteman saja teman tapi mesra\n\nna nana na na na...\n\n[Outro]\nF# G#m C# F#",
+    "updatedAt": 1798155787409
+  },
+  {
+    "id": "ug_rz_108_rsc2",
+    "title": "Dinda",
+    "artist": "MASDO",
+    "key": "A",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/masdo/dinda-chords-2531949",
+    "content": "[Intro]\nA F#m Bm E\nC#m F# Bm E\n\n[Verse]\n A            F#m\nApa khabar dinda\n         Bm\nLama tak jumpa\n        E               A\nRasanya hampir dua purnama\n        F#m       Bm          E\nRindu didada tak siapa yang tahu\n\n   A            F#m\nDinda jauh di sana\n       Bm\nJauh dimata\n        E              A\nNamun dihati sentiasa ada\n     F#m        Bm         E\nMenemani dikala gundah gulana\n\nC#m\nDinda kanda pergi hanya\n  Bm       E\nSeketika cuma\nC#m\nInikan semua demi\n  Bm         E\nMasa depan kita\n\n[Chorus]\n   A                   F#m\nDinda jangan marah - marah\n  Bm                E\nTakut nanti lekas tua\n  C#m            F#\nKanda setia orangnya\n       Bm          E\nTakkan pernah mendua\n\n  A            F#m\nDari jutaan bintang\n   Bm               E\nDinda paling gemerlapan\n C#m             F#\nDari segenap wanita\n     Bm                  E\nDindalah yang paling menawan\n\n[Bridge]\nA F#m Bm E\nC#m F# Bm E\nBm C#m\n\n[Verse]\nC#m\nDinda kanda pergi hanya\n  Bm       E\nSeketika cuma\nC#m\nInikan semua demi\n  Bm         E\nMasa depan kita\n\n[Chorus]\n   A                   F#m\nDinda jangan marah - marah\n  Bm                E\nTakut nanti lekas tua\n  C#m            F#\nKanda setia orangnya\n       Bm          E\nTakkan pernah mendua\n\n  A            F#m\nDari jutaan bintang\n   Bm               E\nDinda paling gemerlapan\n C#m             F#\nDari segenap wanita\n     Bm                  E\nDindalah yang paling menawan\n\n[Outro]\nB G#m C#m F#\nD#m G# C#m F#\nB G#m C#m F#\nD#m G# C#m F#\nB",
+    "updatedAt": 1798155788693
+  },
+  {
+    "id": "ug_rz_110_hmda",
+    "title": "Masihkah Kau Ingat",
+    "artist": "Kopratasa",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/kopratasa/masihkah-kau-ingat-chords-1089291",
+    "content": "E              Am\nmasihkah kau ingat pada waktu itu\n                 G                     Am\nsekuntum bunga mekar ku selit ke rambutmu\nAm\nmasihkah kau ingat ia menjadi mimpi\n                G\ndan menjadi rindu\n                Am\nmasihkah kau ingat\n\n               Dm                 Am\nmasihkah kau ingat kita berlari-lari\n           Dm     F          E\ndi kaki langit mencari pelangi\nAm             Dm                  Am\nlalu hujan turun kita basah bersama\n               F                   E\nmasihkah kau ingat masihkah kau ingat\n\n               Am\nmasihkah kau ingat sekuntum bunga itu\n                 G                Am\ndi tapak tangan ini ia menjadi layu\nAm\nlalu ku genggam ia menjadi debu\n               G                  Am\nmasihkah kau ingat masihkah kau ingat\n\n               Dm                 Am\nmasihkah kau ingat kita berlari-lari\n           Dm     F          E\ndi kaki langit mencari pelangi\nAm             Dm                  Am\nlalu hujan turun kita basah bersama\n               F                   E\nmasihkah kau ingat masihkah kau ingat\n\n               Am\nmasihkah kau ingat sekuntum bunga itu\n                 G                Am\ndi tapak tangan ini ia menjadi layu\nAm\nlalu ku genggam ia menjadi debu\n               G                  Am\nmasihkah kau ingat masihkah kau ingat   6X\n\nnnnn",
+    "updatedAt": 1798155788694
+  },
+  {
+    "id": "ug_rz_107_kbyb",
+    "title": "Singkong Dan Keju",
+    "artist": "Bill & Brod",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bill-brod/singkong-dan-keju-chords-2724324",
+    "content": "[Verse 1]\n\n                   Em\nKau bilang Cinta padaku\n                  D\naku bilang pikir dulu\n        C\nSelera kita\n         D         Em\nterlalu jauh, berbeda\n\n[Verse 2]\n\n                Em\nParfummu dari Paris\n               D\nSepatumu dari Itali\n               C\nKau bilang demi gengsi\n        D             Em\nSemua serba, luar negeri\n\n[Pre-Chorus]\n\n             Am  D            Em\n Manakah mungkin, mengikuti caramu\n                 D\n Yang penuh hura-hura\n\n[Chorus]\n\nG               C  D            G   C   D   C D\n Aku suka Jaipong, kau suka disko\nG               C  D            G   C   D   C D\n Aku suka singkong, kau suka keju\nEm\n Aku dambakan\nD\n Seorang gadis\nC            B\n Yang sederhana\n      C    D           Em\n Aku ini hanya anak singkong\n\n[Instrumental]\n\nEm D C D Em\nEm D C D Em\n\n[Verse 3]\n\n                Em\nParfummu dari Paris\n               D\nSepatumu dari Itali\n               C\nKau bilang demi gengsi\n        D             Em\nSemua serba, luar negeri\n\n[Pre-Chorus]\n\n             Am  D            Em\n Manakah mungkin, mengikuti caramu\n                 D\n Yang penuh hura-hura\n\n[Chorus]\n\nG               C  D            G   C   D   C D\n Aku suka Jaipong, kau suka disko\nG               C  D            G   C   D   C D\n Aku suka singkong, kau suka keju\nEm\n Aku dambakan\nD\n Seorang gadis\nC            B\n Yang sederhana\n      C    D           Em\n Aku ini hanya anak singkong\n\n[Outro]\n\n   C    D           Em\n Aku hanya anak singkong",
+    "updatedAt": 1798155788694
+  },
+  {
+    "id": "ug_rz_109_tokz",
+    "title": "Baik Baik Sayang",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/baik-baik-sayang-chords-921378",
+    "content": "[Intro] C#m G#m A E A E B\n\n[Verse 1]\nE         G#m     C#m         G#m\nAku tak ingin kau menangis bersedih\nA        E      B\nSudahi air mata darimu\nE         G#m    C#m        G#m\nYang aku ingin arti hadir diriku\nA           E      B\nkan menghapus dukamu sayang\n\nA   B      E         C#m\nKarena bagiku kau kehormatanku\nF#m           B\nDengarkan dengakan aku\n\n[Chorus]\nC#m          G#m    A          E\nHanya satu pintaku untukmu dan hidupmu\nA         E        F#m      B\nBaik baik sayang ada aku untukmu\nC#m         G#m     A           E\nHanya satu pintaku di siang dan malammu\nA         E          F#m      B\nBaik baik sayang karna aku untukmu\n\n[Verse 2]\nE         G#m    C#m       G#m\nSemua keinginan akan aku lakukan\nA         E      B\nSekuat semampuku sayang\n\nA   B      E         C#m\nKarena bagiku kau kehormatanku\nF#m           B\nDengarkan dengakan aku\n\n[Chorus]\nC#m          G#m    A          E\nHanya satu pintaku untukmu dan hidupmu\nA         E        F#m      B\nBaik baik sayang ada aku untukmu\nC#m         G#m     A           E\nHanya satu pintaku di siang dan malammu\nA         E          F#m      B\nBaik baik sayang karna aku untukmu\n\n[interlude]\nC#m A B E\nC#m A B\n\n[Chorus]\nC#m          G#m    A          E\nHanya satu pintaku untukmu dan hidupmu\nA         E        F#m      B\nBaik baik sayang ada aku untukmu\nC#m         G#m     A           E\nHanya satu pintaku di siang dan malammu\nA         E          F#m      B\nBaik baik sayang karna aku untukmu\n\n[outro] E",
+    "updatedAt": 1798155788695
+  },
+  {
+    "id": "ug_rz_111_ucoz",
+    "title": "Permata Untuk Isteri",
+    "artist": "Kopratasa",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/kopratasa/permata-untuk-isteri-chords-1079707",
+    "content": "-Permata Untuk Isteriku\n\nCHORD CADANGAN (key chord: Em)\n\n     Em                     Am         Em\n   Telah ku siapkan satu daerah paling sunyi\n           B7            Em         B7\n   Dalam hati untuk kau isi sebagai isteri\n     Em                           Am           Em\n   Untuk kau penuhi dengan kemuliaan seorang wanita\n             B7                  Em\n   Untuk kau berinti dengan kelembutan\n                B7               Em\n   Untuk kau hargai dengan kasih sayang\n\nD                      Em\n   Ku ingin kau jadi wanita mulia\nD                    G\n   Yang tahu harga budi dan hati\nAm                           Em\n   Seorang lelaki bernama suami\n\n       B7            Em\n   Kerana engkau isteri\n                    Am                Em\n   Ku ingin kau mengerti bahawa hidup ini\n           B7                 Em\n   Tak semudah yang kita janjikan\n                  B7\n   Yang kita janjikan\n                Em\n   Kerana kau isteriku",
+    "updatedAt": 1798155788695
+  },
+  {
+    "id": "ug_rz_113_tpvt",
+    "title": "Menceceh Bujang Lapok",
+    "artist": "P. Ramlee",
+    "key": "C",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=bEeg4JK2XoI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/menceceh-bujang-lapok-chords-3718154",
+    "content": "[Verse]\nC       G        F\nOh menceceh,menceceh,\n     C        G        C\nmenceceh,menceceh,menceceh\nC       G        F\nOh menceceh,menceceh,\n     C        G        C\nmenceceh,menceceh,menceceh\n\n         C\nBujang lapuk pakai songkok\n                           G\nBasikal cabuk tak pernah gosok\n         F            C\nTayar kempis roda bengkok\n        G\nBadan pepes macam keropok\n\n         C\nBujang lapuk keliling kampung\n                         G\nNaik basikal hai pakai sarung\n       F              C\nMinum air dah naik kembung\n        G                  C\nSakit perut terpekik terlolong\n\n             C\nHai bujang lapuk tak boleh harap\n                         G\nBasikal cabuk dah naik kurap\n       C\nBaru putus hai urat saraf\n                      G\nMasuk angin keluar asap\n\n         C\nBujang lapuk... loyar buruk\n                      G\nSana sini hai bikin sibuk\n         F             C\nNaik basikal semacam beruk\n           G          C\nTak ada kerja tolak habuk\n\nC       G        F\nOh menceceh,menceceh,\n     C        G        C\nmenceceh,menceceh,menceceh\nC       G        F\nOh menceceh,menceceh,\n     C        G        C\nmenceceh,menceceh,menceceh\n\n   G    C\nOh menceceh...\n   G    C\nOh menceceh...\n   G    C\nOh menceceh...\n   G    C\nOh menceceh...",
+    "updatedAt": 1798155789423
+  },
+  {
+    "id": "ug_rz_112_6bcy",
+    "title": "Help",
+    "artist": "The Beatles",
+    "key": "A",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=N4KvafPbauw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/help-chords-17269",
+    "content": "Help!\n(Lennon/McCartney)\nThe Beatles\nHelp! (1965)\n\nA6  x02222\n\n[Intro]\n\nBm                Bm/A\nHelp! I need somebody\nG                 G/F#\nHelp! Not just anybody\nE\nHelp! You know I need someone,\nA\nHelp!\n\n[Verse]\n\nA                            C#m               F#m\nWhen I was younger, so much younger than today,\n                          D       G   A\nI never needed anybody's help in any way.\n                                C#m                 F#m\nBut now those days are gone I'm not so self-assured,\n                                        D    G       A\nNow I find I've changed my mind, I've opened up the doors.\n\n[Chorus]\n\n Bm                                 Bm/A    G                            G/F#\nHelp me if you can I'm feeling down, and I do appreciate you being 'round.\n E                                                  A\nHelp me get my feet back on the ground, won't you please please help me.\n\n[Verse]\n\n                              C#m                   F#m\nAnd now my life has changed in oh so many ways,\n                           D     G       A\nMy independence seemed to vanish in the haze.\n                         C#m                 F#m\nBut every now and then I feel so insecure,\n                                        D    G     A\nI know that I just need you like I've never done before.\n\n[Chorus]\n\n Bm                                 Bm/A    G                            G/F#\nHelp me if you can I'm feeling down, and I do appreciate you being 'round.\n E                                                 A\nHelp me get my feet back on the ground, won't you please please help me.\n\n[Verse]\n\nA                            C#m               F#m\nWhen I was younger, so much younger than today,\n                          D       G   A\nI never needed anybody's help in any way.\n                                C#m                 F#m\nBut now those days are gone I'm not so self-assured,\n                                        D    G       A\nNow I find I've changed my mind, I've opened up the doors.\n\n[Chorus]\n\n Bm                                 Bm/A    G                            G/F#\nHelp me if you can I'm feeling down, and I do appreciate you being 'round.\n E                                                  A               F#m\nHelp me get my feet back on the ground, won't you please please help me.\n             A  [ A6 ]\nHelp me, help me, ooo.",
+    "updatedAt": 1798155789426
+  },
+  {
+    "id": "ug_rz_116_seow",
+    "title": "Summer Of 69",
+    "artist": "Bryan Adams",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=9f06QZCVUHg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bryan-adams/summer-of-69-chords-843137",
+    "content": "[Riffs]    P.M. = palm muting\n   D (5)\ne|-----------------|-----------------|\nB|-3-----3---------|-----------------|\nG|-2-----2---------|-----------------|\nD|-0-0-0-0-0-0-0-0-|-0-0-0-0-0-0-0-0-|\nA|-----------------|-----------------|\nE|-----------------|-----------------|\n     P.M.  P.M.---------------------|\n\n   A (5)\ne|-----------------|-----------------|\nB|-----------------|-----------------|\nG|-2-----2---------|-----------------|\nD|-2-----2---------|-----------------|\nA|-0-0-0-0-0-0-0-0-|-0-0-0-0-0-0-0-0-|\nE|-----------------|-----------------|\n     P.M.  P.M.---------------------|\n\n[Intro]\nD\n\n[Verse 1]\nD\n   I got my first real six-string\nA\n   Bought it at the five-and-dime\nD\n   Played it 'til my fingers bled\nA\n   It was the summer of '69\n\n[Verse 2]\nD\n   Me and some guys from school\nA\n   Had a band and we tried real hard\nD\n   Jimmy quit, Jody got married\nA\n   I shoulda known we'd never get far\n\n[Chorus 1]\nBm             A\n    Oh, when I look back now\nD                         G\n    That summer seemed to last forever\nBm           A\n    And if I had the choice\nD                    G\n    Yeah, I'd always wanna be there\nBm                 A               D\n    Those were the best days of my life\n\n[Instrumental]\n(D)   A\n\n[Verse 3]\nD\n    Ain't no use in complainin'\nA\n    When you got a job to do\nD\n    Spent my evenin's down at the drive in\nA\n    And that's when I met you, yeah\n\n[Chorus 2]\nBm                   A\n    Standin' on your mama's porch\nD                          G\n    You told me that you'd wait forever\nBm                   A\n    Oh, and when you held my hand\nD                      G\n    I knew that it was now or never\nBm                 A               D\n    Those were the best days of my life\n(D)            A                               D       A\n         Oh yeah        Back in the summer of '69     Ohhh\n\n[Bridge]\nF               Bb\n   Man, we were killin' time\n        C\nWe were young and restless\n   Bb/D\nWe needed to unwind\nF          Bb                  C\n   I guess nothin' can last forever, forever no\n\n[Instrumental]\nD    A    x2\n\n[Verse 4]\nD\n   And now the times are changin'\nA\n   Look at everything that's come and gone\nD\n   Sometimes when I play that old six-string\nA\n   I think about you, wonder what went wrong\n\n[Chorus 3]\nBm                   A\n    Standin' on your mama's porch\nD                         G\n    You told me that it'd last forever\nBm                   A\n    Oh, and when you held my hand\nD                      G\n    I knew that it was now or never\nBm                 A               D\n    Those were the best days of my life\n\n[Outro]\n(D)            A                               D         A\n         Oh yeah        Back in the summer of '69     Uh-huh\n                      D         A\nIt was the summer of '69.    Oh yeah\n                   D          A\nMe and my baby in '69.       Ohhhhh, oh\nD                   A                          D\n         It was the summer, summer, summer of '69\n  A      D      A      D      A\nYeah\n\n(Fade out)",
+    "updatedAt": 1798155789499
+  },
+  {
+    "id": "ug_rz_114_oj4k",
+    "title": "Leaving On A Jet Plane",
+    "artist": "Chantal Kreviazuk",
+    "key": "G",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=bbt2G71uT1M",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/chantal-kreviazuk/leaving-on-a-jet-plane-chords-280541",
+    "content": "Leaving on a Jetplane...\nYou are free to give comments and suggestions; my e-mail add is krsgravity21@yahoo.com TY\n\nStroke:  //^|^/\nlegend: ^up\n        /down\n        |pause\n\nKey Signature: G\nTime Signature: 2/2\n\n[Intro] x2\nC G G C Am D7 D7\n\n[Verse 1]\n       G                   C\nAll my bags are packed I'm ready to go.\n    G                 C\nI'm standing here out side your door.\n  G                Am               D7\nI hate to wake you up to  say good bye.\n        G                   C\nBut the dawn is breaking it early morn.\n    G                  C\nThe taxi's waitin he's blownin his horn.\n G              Am               D7\nAlready I'm so lonesome I could die.\n\n[Chorus]\n   G           C\nSo kiss me and smile for me.\n G                  C\nTell me that you'll wait for me.\nG                   Am            D7\nHold me like you'll never let me go.\n          G      C                G\nCause I'm leavin on a jet plane.\n                C                   G\nDon't know when I'll be back again.\n    Am              D7\nOh, babe  I hate to go.\n\n[Verse 2]\n           G               C\nThere's is many times I've let you down.\n   G              C\nSo many time I've played around.\n  G            C                 D7\nI tell you now they don't mean a thing.\n      G               C\nEvery place I go I'll think of you.\n      G                C\nEv'ry song I sing I'll sing for you.\n     G                C                  D7\nWhen I come back I'll bring your wedding ring.\n\n[Verse 3]\nG            C\nNow the time come to leave you.\nG             C\nOne more time let me kiss you.\n     G               C             D7\nThen close your eyes I'll be on my way.\nG               C\nDream about the days to come.\n     G               C\nWhen I won't have to leave alone.\n G              C               D7\nAbout the times I won't have to say...\n\n[Chorus]\n    G      C               G\nI'm leavin on a jet plane.\n                C                   G\nDon't know when I'll be back again.\n    C               D7    G\nOh, babe,  I hate to go.\n\n[Chords]\nG              C              Am             D7\n   |---3---|      |---0---|       |---0---|      |---2---|\n   |---3---|      |---1---|       |---1---|      |---1---|\n   |---0---|      |---0---|       |---2---|      |---2---|\n   |---0---|      |---2---|       |---2---|      |---0---|\n   |---2---|      |---3---|       |---0---|      |---x---|\n   |---3---|      |---0---|       |---x---|      |---x---|\n\nx - do not strum",
+    "updatedAt": 1798155789516
+  },
+  {
+    "id": "ug_rz_115_8rq4",
+    "title": "Everything I Do I Do It For You",
+    "artist": "Bryan Adams",
+    "key": "Ebm",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Y0pdQU87dc8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bryan-adams/everything-i-do-i-do-it-for-you-chords-18587",
+    "content": "[Intro]\nC G F G\n\n[Verse]\nC                   G\nLook into my eyes, you will see\nF                G\nWhat you mean to me\n            C                  G\nSearch your heart, search your soul\n              F                     C         G\nAnd when you find me there you'll search no more\n\n[Chorus]\n      Dm                     C      Dm\nDon't tell me it's not worth tryin' for\n                                 C     Dm\nYou can't tell me it's not worth dyin' for\n              C\nYou know it's true\n             G               C\nEverything I do, I do it for you\n\n[Verse]\nC                     G\nLook into your heart, you will find\n        F                G\nThere's nothin' there to hide\n             C           G\nTake me as I am, take my life\n        F                    C    G\nI would give it all, I would sacrifice\n\n[Chorus]\n      Dm                     C        Dm\nDon't tell me it's not worth fighting for\n                                C      Dm\nI can't help it there's nothing I want more\n              C\nYou know it's true\n             G            C\nEverything I do, I do it for you\n\n[Bridge]\n        Bb            Eb\nThere's no love, like your love\n       Bb                F\nAnd no other, could give more love\n        C               G\nThere's nowhere, unless you're there\n        D             G\nAll the time, all the way\n\n[Solo]\n    F                                  C\ne|----------------------------------|-------------------------|\nB|----------------------------------|--------------9-9--------|\nG|--8h10vvvv----/10-8-6-------------|----6-6---/10------------|\nD|----------------------8/11-/13vv--|--8---------------11-11--|\nA|----------------------------------|-------------------------|\nE|----------------------------------|-------------------------|\n\n    F                                             C\ne|---------------9-----------------------------|---------------|\nB|--9/11-11vv------11-11vv-----11p9-11---------|---------------|\nG|-------------------------------------8/10vv--|--8-8-8^--6vv--|\nD|---------------------------------------------|---------------|\nA|---------------------------------------------|---------------|\nE|---------------------------------------------|---------------|\n\n[Chorus]\n              Dm                            G\nOh, you can't tell me it's not worth tryin' for\n        Dm                              G    F\nI can't help it, there's nothin' I want more\n              C                  G\nYeah, I would fight for you, I'd lie for you\n         F                      Fm\nWalk the wire for you, yeah I'd die for you\n\n[Outro]\n              C\nYou know it's true\n             G    F  Dm           C\nEverything I do, oh,     I do it for you...\n\n| h   Hammer on\n| p   Pull off\n| v   Vibrato\n| /   Slide up\n| ^   Bend",
+    "updatedAt": 1798155789524
+  },
+  {
+    "id": "ug_rz_120_pkhk",
+    "title": "Mengintai Dari Tirai Kamar",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/mengintai-dari-tirai-kamar-chords-1444501",
+    "content": "[Intro]\nF#m Bm C# F#m-E E-F#m\nF#m-G#-A-Bm-E-C#-D-Bm F#m-E E-F#m\n\n[Verse]\n             Bm        C#              F#m E-F#m\nDinginnya angin malam ini menyapa tubuhku\n              Bm               C#\nNamun tidak dapat dinginkan hatiku\n                F#m-E-D-F#m\nYang kau hangatkan\n\n               Bm               C#              F#m E-F#m\nTerasa tercabarnya kelakian ku ini dengan sikap mu\n                Bm            C#\nMentanglah aku ini insan kekurangan\n                  F#m-E-F#m-E F#m\nSenangnya kau mainkan\n\n[Chorus]\n             Bm              E\n        Siapalah ku ini untuk memintal buih\n             A           D\n        Yang memutih menjadi permaidani\n             Bm                                F#m E-F#m\n        Seperti mana yang tertulis dalam novel cinta\n\n        E F#m         Bm                E\n        Juga mustahil bagi ku menggapai bintang di langit\n             A                     D\n        Menjadikan hantaran syarat untuk milikimu\n          Bm         D                C#   D-C#\n        Semua itu sungguh aku tak termampu\n\n[Chorus]\n   D   E   F#m                Bm\nSilap aku juga kerna jatuh cinta\n         D  E                 F#m\nInsan sepertimu seanggun bidadari\n  D  E      F#m              Bm\nSeharusnya aku cerminkan diriku\n B/G#      Bm   D       C#                   F#m-E-D-F#m\nSebelum tirai kamar aku buka untuk mengintai mu\n\n[Solo]\nBm-A-G#m-F#m-E-F#m-G#m\nA-G#m-F#m-E-F#m\n\n        Bm C# F#m E-D E D C#\n        F#m-E-F#m E-F#m\n\n[Outro]\nBm E A F#m Bm C# F#m....",
+    "updatedAt": 1798155790968
+  },
+  {
+    "id": "ug_rz_119_4r3b",
+    "title": "Siapa Di Hatimu",
+    "artist": "Rahmat",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/rahmat/siapa-di-hatimu-chords-1878578",
+    "content": "[Intro]\nAm G F E\n\n[Verse 1]\nAm                   G\nTerasa bagai ditusuk sembilu bisa\nF                   E\nPedihnya entah bila akan terhenti\nDm                  G\nBerkasih di rimba asmara berapi\n     C                  Am\nTerbakar hanya aku sendiri\n        E\nOh mengapa\n\n[Break]\nAm G F E\n\n[Verse 2]\nAm                       G\nKe mana hilang janji dan sumpah setia\nF                     E\nKe mana tumpah selaut harum kasturi\nDm                   G\nApakah mungkin kan terulang kembali\n     C                 Am\nAsyiknya cinta bagai dulu\n       E                            Am\nAtau serapuhnya mimpi yang pulang pagi\n\n[Bridge]\nC              G\nSemakin ingin aku lupakan\n        Dm                      Am\nDan semakin bayang wajah mu kan menjelma\n                      G\nDi manakah puncanya derita\n        Dm          Am\nKu sendiri tidak pasti sayang\n\n[Chorus]\nAm                    G\nSiapa merebut seri cinta\n                    Dm\nWaktu aku buka jendela\n                     Am\nDi keheningan pagi indah\n\nAm                     G\nSiapa sejambak mawar merah\n                   Dm\nHarum dikamar hati mu\n                       Am\nHingga diriku disingkirkan\n\n         G\nRedup senja di kaki malam\n          F\nMenghilangkan warnai lalang\n          E                        Am\nDan cinta kini bagaikan perkasihan mimpi\n\n[Solo]\nDm Am F B7 E Am",
+    "updatedAt": 1798155790969
+  },
+  {
+    "id": "ug_rz_118_jbae",
+    "title": "Sentuhan Kecundang",
+    "artist": "Ekamatra",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ekamatra/sentuhan-kecundang-chords-1220162",
+    "content": "Intro : F#m  G#  C#  F#m  Bm  C#\n        G#-C#-F#m  Bm  C#  F#m  F#m\n\n F#m    Bm    E         A\nKita tempuh segala rintangan\nG#   C#       F#m\nKecundang jua menimpa\n F#m   Bm     E        A\nKita telah mencuba segala\n  Bm    G#       C#\nNamun tewas akhirnya\n\n      F#m           Bm\nPutus tak bisa disambung\nE              A\nKusut tak terhurai\n       F#m           Bm\nHilang tak bisa diganti\n  C#        F#m\nPatah kekeringan\n\nBm         E    A          D\nCinta terlarang bagai terbuang\n         Bm\nDalam rimba yang gelap\nC#          F#m\nDan penuh duri...\n\nF#m          Bm\nMestikah aku meratap\nE            A\nMembinasakan diriku\nD       Bm\nAtau ku biar saja\nG#    C#\nIa berlalu\n\nF#m           Bm\nSentuhan kali terakhir\nE           A\nAbadi dalam hatiku\nD            Bm\nTak dapat ku menghalang\n   G#  C#   D-C#-F#m\nPerpisahan ini...\n\nSolo : Bm  G#  C#  F#m\n       D  E  C#  A#\n       Bm  D  C#  C#\n       D  E  C#  A#\n       Bm  E  A  D\n       C#  C#  F#m  F#m\n\n      F#m           Bm\nPutus tak bisa disambung\nE              A\nKusut tak terhurai\n       F#m           Bm\nHilang tak bisa diganti\n  C#        F#m\nPatah kekeringan\n\nBm         E    A          D\nCinta terlarang bagai terbuang\n         Bm\nDalam rimba yang gelap\nC#          F#m\nDan penuh duri...\n\nF#m          Bm\nMestikah aku meratap\nE            A\nMembinasakan diriku\nD       Bm\nAtau ku biar saja\nG#    C#\nIa berlalu\n\nF#m           Bm\nSentuhan kali terakhir\nE           A\nAbadi dalam hatiku\nD            Bm\nTak dapat ku menghalang\n   G#  C#\nPerpisahan...\n\nF#m           Bm\nSentuhan kali terakhir\nE           A\nAbadi dalam hatiku\nD            Bm\nTak dapat ku menghalang\n   G#  C#\nPerpisahan...\n\nF#m           Bm\nSentuhan kali terakhir\nE           A\nAbadi dalam hatiku\nD            Bm\nTak dapat ku menghalang\n   G#  C#\nPerpisahan...\n\nF#m           Bm\nSentuhan kali terakhir\nE           A\nAbadi dalam hatiku\nD            Bm\nTak dapat ku menghalang\n   G#  C#   D-C#-F#m\nPerpisahan ini...\n\nGuitar Chords by rizal wahap",
+    "updatedAt": 1798155790969
+  },
+  {
+    "id": "ug_rz_121_1c89",
+    "title": "Alasanmu",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/alasanmu-chords-1504737",
+    "content": "[Intro]\nD F#m G Gm A\n\n[Verse 1]\nBm                                  F#m\nIklhasnya hati seringkali disalah erti\nBm                                   A\nTulusnya budi tidak pernah engkau hargai\nD                                F#m\nBerlalu pergi dengan kelukaan ini\nG                    A\nKu mengalah, ku bersabar\n\n[Verse 2]\nBm                                F#m\nBertentang mata seolah-olah tiada apa\nBm                                A\nBerpaling muka ada saja yang tidak kena\nD                           F#m\nMencari sebab serta alasan yang kukuh\nG            A                 D\nSupaya tercapai hajat mu\n\n[Pre-Chorus]\nA                 D\nManis dibibir memutar kata\nG                                          A\nMalah kau tuduh akulah segala penyebabnya\nF#                                G\nSiapa terlena pastinya terpukau\n         A\nPujukmu, rayumu, suaramu\nD                                        F#\nYang menagih simpati dan harapan\n\n[Chorus]\nD       A\nEngkau pastinya tersenyum\nG                  D\nDengan pengunduran diriku\nG            D\nTetapi bagiku pula\nA             D\nSuatu ketenangan\n\nD                   A\nAndainya kita terus bersama\nG                D\nBelum tentu kita bahagia\nG            D\nSelagi tidak kau ubah\nA         D\nCara hidupmu\n\n[Verse 3]\nBm                                 F#m\nAda rahmatnya bila tidak lagi bersama\nBm                          A\nTerasa jauh diriku ini dengan dosa\nD                                F#m\nKu tinggalkan mu walau tanpa kerelaan\nG                   A                D\nYang nyata kau tidak berubah\n\n[Instrumental]\nD F#m G Gm\nD A\n\n[Verse 4]\nBm                                F#m\nBertentang mata seolah-olah tiada apa\nBm                                A\nBerpaling muka ada saja yang tidak kena\nD                           F#m\nMencari sebab serta alasan yang kukuh\nG            A                 D\nSupaya tercapai hajat mu\n\n[Pre-Chorus]\nA                 D\nManis dibibir memutar kata\nG                                          A\nMalah kau tuduh akulah segala penyebabnya\nF#                                G\nSiapa terlena pastinya terpukau\n         A\nPujukmu, rayumu, suaramu\nD                                        F#\nYang menagih simpati dan harapan\n\n[Chorus]\nD       A\nEngkau pastinya tersenyum\nG                  D\nDengan pengunduran diriku\nG            D\nTetapi bagiku pula\nA             D\nSuatu ketenangan\n\nD                   A\nAndainya kita terus bersama\nG                D\nBelum tentu kita bahagia\nG            D\nSelagi tidak kau ubah\nA         D\nCara hidupmu\n\n[Outro]\nE                B\nKatalah apa yang kau ingin\nA                E\nSelagi kau dapat berkata\nA              E\nMemang begitu sikapmu\nB            E\nSemenjak dahulu\n\nE                   B\nAndainya kita terus bersama\nA                E\nBelum tentu kita bahagia\nA            E\nSelagi tidak kau ubah\nB         A\nCara hidupmu\n\nF#m B E",
+    "updatedAt": 1798155790970
+  },
+  {
+    "id": "ug_rz_117_h5c2",
+    "title": "Heaven",
+    "artist": "Bryan Adams",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bryan-adams/heaven-chords-20606",
+    "content": "C/E    0-x-2-0-1-0\nG/B    x-2-x-0-0-3\nGsus4  3-x-0-0-1-3\n\n[Intro]\n   C      Am     G  F\ne|-0---0--0---0--3--1--|\nB|-1-3----1-3----3--1--|\nG|-0------2------0--2--|\nD|-2------2------0--3--| x2\nA|-3------0------2--3--|\nE|---------------3--1--|\n\ne|---------------------|\nB|----8-6-5------------|\nG|--5-------5----------|\nD|------------7--------|\nA|---------------------|\nE|---------------------|\n\n[Verse]\nC      Am                 G\n  Oh   thinking about our younger years\n          Dm           Am\nThere was only you and me\n         Bb                 G\nWe were young and wild and free\nC     Am                    G\n  Now nothing can take you away from me\n           Dm               Am\nWe've been down that road before\n            Bb     Bb/A\nBut that's over now\n            G\nYou keep me coming back for more\n\n[Chorus]\nF           G          Am\nBaby you're all that I want\n            C                F\nWhen you're lying here in my arms\n    F          G         Am             G\nI'm finding it hard to believe we're in heaven\n    F       G          Am\nAnd love is all that I need\n      C                      F\nAnd I found it there in your heart\n    F         G      Am              G\nIt isn't too hard to see we're in heaven\n\nC      Am     G  F\n\n[Verse]\nC      Am                       G\n   Oh, once in your life, you find someone\n         Dm               Am\nWho will turn your world around\n          Bb                     G\nBring you up when you're feelin' down\nC       Am                          G\n  Yeah, nothing can change what you mean to me\n             Dm                Am\nOhh, there's lots that I could say\n         Bb          Bb/A\nBut just hold me now\n            G\n'Cause our love will light the way\n\n[Chorus]\n    F           G          Am\nAnd baby you're all that I want\n            C                F\nWhen you're lying here in my arms\n    F          G         Am             G\nI'm finding it hard to believe we're in heaven\n      F       G          Am\nYeah, love is all that I need\n      C                      F\nAnd I found it there in your heart\n   F         G       Am           G        G\nIt isn't too hard to see we're in heaven, yes\n\n[Bridge]\nDm                  C/E    F\n  I've been waiting for so long\n     F        G   Am\nFor something to arrive\n                     G/B\nFor love to come along\nC Dm                   C/E      F\n    Now our dreams are coming true\n                              C\nThrough the good times and the bad\n              Gsus4             G\nYeah, I'll be standing there by you\n\n[Solo]\n| F G Am    | C F |\n| F G Am    | G |\n\ne|-----------------|--------------------|\nB|------------5-5--|--5-6-8-8-8-6-5-----|\nG|-5-5-5-7-7-------|-----------------5--|\nD|-----------------|--------------------|\nA|-----------------|--------------------|\nE|-----------------|--------------------|\n\ne|-----------------|--------------|\nB|------------5-5--|--------------|\nG|-5-5-5-7-7-------|--7--5--7--4~-|\nD|-----------------|--------------|\nA|-----------------|--------------|\nE|-----------------|--------------|\n\n[Chorus]\n    F           G          Am\nAnd baby you're all that I want\n            C                F\nWhen you're lying here in my arms\n    F          G         Am             G\nI'm finding it hard to believe we're in heaven\n    F       G          Am\nAnd love is all that I need\n      C                      F\nAnd I found it there in your heart\n    F         G      Am           G\nIt isn't too hard to see we're in heaven, heaven\n\n[Outro]\nF    G  Am      C  F\nWhoa oh oh..\n       F          G            Am                G\nYou're all that I want, you're all that I need\n\nF    G  Am      C  F\nF    G  Am      G\n\n(fade)",
+    "updatedAt": 1798155790970
+  },
+  {
+    "id": "ug_rz_123_iaev",
+    "title": "Rindu Aku Rindu Kamu",
+    "artist": "Doel Sumbang",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=hunU1rYhiCE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/doel-sumbang/rindu-aku-rindu-kamu-chords-1779913",
+    "content": "Intro : Am F Dm F E\n        Am F Dm E Am\n\nAm                    Dm\nkelap kelip di tengah-tengah laut\nG              Am\nlampu perahu nelayan\nF\nsembilan ribu bintang\nDm\nsempurna bentuk bulan\nF      Dm    E\nperhiasan malam..\n\nAm                      Dm\nbatang-batang panjang pohon kelapa\nG                      Am\nkerang-kerang di pasir putih\nF                 Dm\ndi antara mereka&hellip;..kita duduk berdua\nF       E        Am\nmenyanyikan lagu cinta&hellip;.\n\n*)\n          Em                  Am\nya..o..o..asiknya menikmati malam\n       Em                       Am\nindah pantai indah laut suasana sunyi\n          Em                     Am\nya..o..o..asiknya menghabiskan malam\n       F           Dm       E\nrindu aku..rindu kamu jadi satu\n\nReff:\n      Am                 Dm\n  ketika tiba-tiba ombak di laut pasang\n        G                   Am\n  cinta kita berdua juga pasang sayang\n      Am                 Dm\n  ketika tiba-tiba ombak di laut surut\n        G                 Am\n  cinta kita berdua tetap pasang\n\nMusik : Am F Dm E\n        Am G Dm Am (2x)\n        Em Am (3x)\n        F E Am\n\nAm                    Dm\nkelap kelip di tengah-tengah laut\nG              Am\nlampu perahu nelayan\nF\nsembilan ribu bintang\nDm\nsempurna bentuk bulan\nF      Dm    E\nperhiasan malam..\n\nAm                      Dm\nbatang-batang panjang pohon kelapa\nG                      Am\nkerang-kerang di pasir putih\nF                 Dm\ndi antara mereka&hellip;..kita duduk berdua\nF       E        Am\nmenyanyikan lagu cinta&hellip;.\n\n*)\n          Em                  Am\nya..o..o..asiknya menikmati malam\n       Em                       Am\nindah pantai indah laut suasana sunyi\n          Em                     Am\nya..o..o..asiknya menghabiskan malam\n       F           Dm       E\nrindu aku..rindu kamu jadi satu\n\nReff:\n      Am                 Dm\n  ketika tiba-tiba ombak di laut pasang\n        G                   Am\n  cinta kita berdua juga pasang sayang\n      Am                 Dm\n  ketika tiba-tiba ombak di laut surut\n        G                 Am\n  cinta kita berdua tetap pasang",
+    "updatedAt": 1798155791656
+  },
+  {
+    "id": "ug_rz_126_zc2j",
+    "title": "Aku Masih Sayang",
+    "artist": "ST12",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=xKiB1lmRYnY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/st12/aku-masih-sayang-chords-1720274",
+    "content": "[Intro] A C#m D A\n\nA\nkau rinduku,\n                   C#m\njiwaku indah memanggil dirimu\n                   D                   A\nmataku terbangun untuk menanti, menantimu\n\nA\njangan pernah\n                       C#m\nkau ragukan cinta yang sesunggunhnya\n                   D                    A\nitu bisa menghancurkan semua, bukan begitu\n\n[Chorus]\n Bm                 E\naku sungguh masih sayang padamu\n  C#m                   F#m\njangan sampai kau meninggalkan aku\n  Bm                E           A\nbegitu sangat berharga dirimu bagiku\n    Bm                E\ndan ku pastikan setia dihatimu\n    C#m               F#m\nkan ku korbankan semuanya untukmu\n    Bm                 E            D\nsungguh kuberharap kau pun begitu padaku\n\nF#m              E\n coba engkau rasakan\n                  D           A\ncinta yang begitu kan mengesankan\nA-G#m-F#m               E\n       yakin pasti dapatkan\n                 D           D C#m Bm A G#m F#m\nkemesraan yang penuh bintang\n\n[Interlude] Bm E C#m F#m Bm E A\n\n[Spoke]\naku sungguh masih sayang padamu\njangan sampai kau meninggalkan aku\nbegitu sangat berharga dirimu bagiku\n\n Bm                E\nAku pastikan setia dihatimu\n    C#m               F#m\nkan ku korbankan semuanya untukmu\n    Bm                 E            A\nsungguh kuberharap kau pun begitu padaku\n\n Bm                 E\naku sungguh masih sayang padamu\n  C#m                   F#m\njangan sampai kau meninggalkan aku\n  Bm                E           A\nbegitu sangat berharga dirimu bagiku\n    Bm                E\ndan ku pastikan setia dihatimu\n    C#m               F#m\nkan ku korbankan semuanya untukmu\n    Bm                 E            A\nsungguh kuberharap kau pun begitu padaku\n\n[Coda] Bm E C#m F#m Bm E A\n       Bm E C#m F#m Bm E A",
+    "updatedAt": 1798155791664
+  },
+  {
+    "id": "ug_rz_122_yl9x",
+    "title": "Frozen - Do You Want To Build A Snowman",
+    "artist": "Misc Cartoons",
+    "key": "",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=TeQ_TTyLGMs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-cartoons/frozen-do-you-want-to-build-a-snowman-chords-1450507",
+    "content": "Toddler Anna: Elsa? (knocks)\n\n                       C\nDo you want to build a snowman?\n                     G\nCome on let's go and play\n                Am\nI never see you anymore\n     F\nCome out the door,\n                      G\nIt's like you've gone away\n                   Am\nWe used to be best buddies\n    C\nAnd now we're not\n  Am             E       F\nI wish you would tell me why\n                       C\nDo you want to build a snowman?\n                        F\nIt doesn't have to be a Snowman\n\nYoung Elsa: Go away, Anna\n                     C\nToddler Anna: Okay, bye\n\n                        C\nDo you wanna build a snowman?\n                              G\nOr ride our bike around the halls\n                          Am\nI think some company is overdue\n                F                             G\nI've started talking to the pictures on the walls\n(Hang in there, Joan)\n                   Am\nIt gets a little lonely\n                  C\nAll these empty rooms\n         Am         E        F\nJust watching the hours tick by\n(Tic-Tock, Tic-Tock)\n\n                           C\nPlease, I know you're in there\n                               G\nPeople are asking where you've been\n                                      Am\nThey say have courage, and I'm trying to\n                        F                G\nI'm right out here for you, just let me in\n              Am\nWe only have each other\n           C\nIt's just you and me\nAm            E   F\nWhat are we gonna do?\n                        C\nDo you wanna build a snowman?",
+    "updatedAt": 1798155791676
+  },
+  {
+    "id": "ug_rz_125_ily2",
+    "title": "Masih Mencintainya",
+    "artist": "Papinka",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=g-_bCqd7hZU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/papinka/masih-mencintainya-chords-1236499",
+    "content": "Papinka : Masih Mencintainya\n\n[Intro]\n\nC G Am Em F C Dm G\n\n[Verse]\n\n C                  G\nJika teringat tentang dirimu\n   Am             Em\nBerlinang air mataku\n     F             C\nKu rindu saat saat bersamamu\n Dm                G\nKasih sayangmu padaku\n\n C                G\nNamun kini kau bukan miliku\n      Am                Em\nDan berakhir sudah cintaku\n      F          C\nBiarkan saja hatiku bicara\n      Dm            G\nKu masih sayang padamu\n\n F            G\nAku slalu mendoakanmu\n C   G         Am\nAgar kau bahagia\n          F             G\nBersama dirinya...slamanya\n\n[Refrain]\n\n             C              G\nMengapa mudahnya hatimu mendua\n               Am               Em\nKu lapangkan dada walau ku terluka\n           F               C\nSemoga bahagia bersama dirinya\n               Dm        G\nKerna kau tlah memilih dia\n\n             C                G\nBertapa sakitnya apa yang kurasa\n              Am                  Em\nTuhan kuatkanlah hatiku yang terluka\n            F                C\nSemoga ku bisa tuk melupakannya\n               Dm        G\nKarna ku masih mencintainya\n\n[Verse]\n\n  C              G\nNamun kini kau bukan miliku\n      Am                Em\nDan berakhir sudah cintaku\n      F           C\nBiarkan saja hatiku bicara\n Dm                 G\nKu masih sayang padamu\n\n F            G\nAku slalu mendoakanmu\n C   G         Am\nAgar kau bahagia\n           F            G\nBersama dirinya...slamanya\n\n F C Dm Am F G\n\n[Refrain]\n\n               C             G\nMengapa mudahnya hatimu mendua\n               Am               Em\nKu lapangkan dada walau ku terluka\n             F              C\nSemoga bahagia bersama dirinya\n               Dm        G\nKarna kau tlah memilih dia\n\n              C               G\nBertapa sakitnya apa yang kurasa\n              Am                  Em\nTuhan kuatkanlah hatiku yang terluka\n             F               C\nSemoga ku bisa tuk melupakannya\n               Dm        G\nKarna ku masih mencintainya\n\n[Outro]\n\nA F C  Dm G C",
+    "updatedAt": 1798155791770
+  },
+  {
+    "id": "ug_rz_124_nqxr",
+    "title": "Sea Shanty Medley",
+    "artist": "Home Free",
+    "key": "",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=lLGLUSzzuWU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/home-free/sea-shanty-medley-chords-3789323",
+    "content": "[The Wellerman]:\n\n[Verse 1]\n      Bm\nThere once was a ship that put to sea\n        Em                       Bm\nAnd the name of the ship was the Billy o' Tea\n    Bm\nThe winds blew hard, her bow dipped down\nF#                   Bm\nBlow, my bully boys, blow (huh!)\n\n[Chorus]\nG            D\nSoon may the Wellerman come\n   Em                 Bm\nTo bring us sugar and tea and rum\nG                 D\nOne day, when the tonguin' is done\n      F#                 Bm\nWe'll take our leave and go\n\n[Verse 2]\nBm\nShe'd not been two weeks from shore\n     Em             Bm\nWhen down on her, a right whale bore\n    Bm\nThe captain called all hands and swore\n     F#                 Bm\nHe'd take that whale in tow (huh!)\n\n[Chorus]\nG            D\nSoon may the Wellerman come\n   Em                 Bm\nTo bring us sugar and tea and rum\nG                 D\nOne day, when the tonguin' is done\n      F#                 Bm\nWe'll take our leave and go\nG         D\nDa-da, da-da-da-da\n   Em              Bm\nDa-da-da-da, da-da-da-da-da\nG         D\nDa-da, da-da-da-da\nF#          Bm\nDa-da-da-da-da\n\n[Drunken Sailor]:\n\n[Verse 1]\nEm\nWhat will we do with a drunken sailor\nD\nWhat will we do with a drunken sailor\nEm\nWhat will we do with a drunken sailor\nG     D      Em\nEarly in the morning\n\n[Verse 2]\nEm\nPut him in the brig until he's sober\nD\nPut him in the brig until he's sober\nEm\nPut him in the brig until he's sober\nG     D      Em\nEarly in the morning\n\n[Chorus]\nEm\nWay hay and up she rises\nD\nWay hay and up she rises\nEm\nWay hay and up she rises\nG     D      Em\nEarly in the morning\n\n[Leave Her, Johnny]:\n\n[Verse 1]\n    D\nOh, the wind was foul and the sea ran high\nA                  D\nLeave her, Johnny, leave her\n    G          D         A         D\nShe shipped it green and none went by\n         A              D\nAnd it's time for us to leave her\n\n[Chorus]\nA                  D\nLeave her, Johnny, leave her\n    G                  D\nOh, leave her, Johnny, leave her\n        G         D            A           D\nFor the voyage is long and the winds don't blow\n         A              D\nAnd it's time for us to leave her\n\n[Cape Cod Girls]:\n\n[Verse 1]\n     D#\nThem Cape Cod ships ain't got no sails\n           G#    D#\nHaul away, haul away\n       D#\nThey'd all blown off in the Northeast gales\n                           A#  D#\nAnd we're bound away for Australia\n\n[Verse 2]\n   D#\nSo heave her up my bully, bully boys\n           G#    D#\nHaul away, haul away\nD#\nHeave her up and don't you make a noise\n                           A#  D#\nAnd we're bound away for Australia\n\n[Santiana]:\n\n[Verse 1]\n     Fm       G#       D#\nHey! Santiana gained a day\n Fm       D#\nAway Santiana\n   D#                        Cm\n\"Napoleon of the West\", they say\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Chorus]\n      Fm                G#        D#\nWell, heave 'er up and away we'll go\n Fm       D#\nAway Santiana\nD#                          Cm\nHeave 'er up and away we'll go\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Verse 2]\n        Fm                      G#         D#\nShe's a fast clipper ship and a bully good crew\n Fm       D#\nAway Santiana\n       D#                   Cm      Fm\nAnd an old salty yank for a captain too\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Chorus]\n      Fm                G#        D#\nWell, heave 'er up and away we'll go\n Fm       D#\nAway Santiana\nD#                          Cm\nHeave 'er up and away we'll go\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Verse 3]\nFm       G#         D#\nSantiana fought for gold\n Fm       D#\nAway Santiana\n D#                          Cm      Fm\nAround Cape Horn through the ice and snow\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Chorus]\n      Fm                G#        D#\nWell, heave 'er up and away we'll go\n Fm       D#\nAway Santiana\nD#                          Cm\nHeave 'er up and away we'll go\n Fm       Cm        Fm\nAlong the plains of Mexico\n\n[Outro]\n   C#        D#     Fm\nSo leave her Johnny off we'll go\n    C#      D#     C#        D#\nThe drunken sailor Wellerman whaler\nC#     D#      Fm\nBound away for Mexico",
+    "updatedAt": 1798155791819
+  },
+  {
+    "id": "ug_rz_128_3apa",
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "key": "Ab",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=syFZfO_wfMQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/one-direction/night-changes-chords-1678440",
+    "content": "[Intro]\n\ne|-10----------10----------|\nB|-------10----------10----|\nG|----12----12----12----12-|  x4\nD|-------------------------|\nA|-------------------------|\nE|-------------------------|\n\n[Verse 1]\nG\nGoing out tonight, changes into something red\nEm7\n  Her mother doesn't like that kind of dress\nBm\nEverything she never had\n                 D\nShe&rsquo;s showing off\nG\nDriving too fast, moon is breaking through her hair\nEm7\n  She's heading for something that she won&rsquo;t forget\nBm                                              D\n  Having no regrets is all that she really wants\n\n[Chorus]\nC                    D\n  We're only getting older baby\nC                         D\n  And I've been thinking about it lately\nC              D\n  Does it ever drive you crazy\nG        D/F#        Em\nJust how fast the night changes\nC                        D\n  Everything that you've ever dreamed of\nC              D\n  Disappearing when you wake up\nC                        D\n  But there&rsquo;s nothing to be afraid of\nG    D/F#        Em\nEven when the night changes\nC               D             G\n  It will never change me and you\n\n[Verse 2]\nG\nChasing her tonight, doubts are running &lsquo;round her head\nEm7\n  He&rsquo;s waiting, hides behind his cigarette\nBm                                                D\nHeart is beating loud, she doesn't want it to stop\nG\nMoving too fast, moon is lighting up her skin\nEm7\n  She&rsquo;s falling, doesn't even know it yet\nBm                                        D\nHaving no regrets is all that she really wants\n\n[Chorus]\nC                    D\n  We're only getting older baby\nC                        D\n  And I've been thinking about it lately\nC              D\n  Does it ever drive you crazy\nG        D/F#        Em\nJust how fast the night changes\nC                        D\n  Everything that you've ever dreamed of\nC              D\n  Disappearing when you wake up\nC                        D\n  But there&rsquo;s nothing to be afraid of\nG    D/F#        Em\nEven when the night changes\nC               D             A\n  It will never change me and you\n\n[Breakdown]\nA  F#m  D E\n\n[Bridge]\nA\n  Going out tonight, changes into something red\nF#m\n  Her mother doesn't like that kind of dress\n  C#m                                            E\nReminds her of a missing piece of innocence she lost\n\n[Final Chorus]\nD                    E\n  We're only getting older baby\nD                         E\n  And I've been thinking about it lately\nD              E\n  Does it ever drive you crazy\nA        E/G#       F#m\nJust how fast the night changes\nD                        E\n  Everything that you've ever dreamed of\nD              E\n  Disappearing when you wake up\nD                         E\n   But there&rsquo;s nothing to be afraid of\nA    E/G#        F#m\nEven when the night changes\nD                        E\n  Everything that you've ever dreamed of\nD              E\n  Disappearing when you wake up\nD                      E\nBut there&rsquo;s nothing to be afraid of\nA    E/G#        F#m\nEven when the night changes\n\n[Outro]\nD               E\n  It will never change, baby\nD               E\n  We will never change, baby\nD               E             A\n  It will never change me and you",
+    "updatedAt": 1798155791956
+  },
+  {
+    "id": "ug_rz_129_7qzp",
+    "title": "Selimut Tetangga",
+    "artist": "Republik",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/republik/selimut-tetangga-chords-1515509",
+    "content": "Thxs to D'coz Pergiwati IV Semarang:\nAbdi Subekti\nSuut\nBang Must\n\nIntro: C F\n        Am C Dm G\n\nAm            C\nBersabarlah sayang aku akan pulang\nDm             G\nJangan dengarkan gosip murahan tentang aku\nAm             C\nBerjanjilah sayang tuk slalu setia\nDm             G\nMeskipun ku tak di sampingmu\n\nF              G\nTak usah menangis meratapi aku\nF               G\nTak perlu kau berfikir ku meninggalkanmu\n\n[Chorus]\n F                   G\nMana mungkin selimut tetangga\n        Em             Am\nHangati tubuhku dalam kedinginan\n   Dm                 G\nMalah malam panjang setiap tidurku\n      C           Gm\nSelalu kesepian\n\n    F                 G\nMana mungkin selimut tetangga\n        Em            Am\nHangati tubuhku dalam kedinginan\n       Dm             G\nMalah malam panjang setiap tidurku\n      C       E\nSelalu kesepian\n\nAm                    C\nBerjanjilah sayang tuk slalu setia\nDm                   G\nMeski ku tak s'lalu di sampingmu\n\nF              G\nTak usah menangis meratapi aku\nF            G\nTak perlu kau berfikir ku meninggalkanmu\n\nWoouwoowww.....\n\n(INTRO)\nAm C Dm G\n\nF                G\nTak usah menangis meratapi aku\nF                     G\nTak perlu kau berfikir ku meninggalkanmu\n\n[Chorus]\n   F             G\nMana mungkin selimut tetangga\n   Em          Am\nHangati tubuhku dalam kedinginan\n   Dm             G\nMalah malam panjang setiap tidurku\n   C       Gm\nSelalu kesepian\n\n   F          G\nMana mungkin selimut tetangga\n   Em          Am\nHangati tubuhku dalam kedinginan\n       Dm          G\nMalah malam panjang setiap tidurku\n             C\nSelalu kesepian\n\nAm            C\nBersabarlah sayang aku akan pulang\n\n***********AREY1987***********************************",
+    "updatedAt": 1798155793703
+  },
+  {
+    "id": "ug_rz_132_gwjb",
+    "title": "Mencari Alasan",
+    "artist": "Exists",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/mencari-alasan-chords-1215258",
+    "content": "Intro: D A G Gm A\nBm                          F#m\nikhlasnya hati, sering kali di salah arti\nBm                           A\ntulusnya cinta, tidak pernah engkau hargai\nD                      F#m\nberlalu pergi dengan kelukaan ini\n   G            A\nku mengalah, ku bersabar\n\n(*)\nBm                         F#m\nberpaling muka bila saling bertatap mata\nBm                        A\nseolah kita tiada pernah saling mencinta\nD                      F#m\nmencari sebab serta mencari alasan\n  G       A          D\nsupaya tercapai hasratmu\n\n[bridge]\nA\nmanis di bibir..\nD\nmemutar kata..\n      G                          A\nmalah kau tuduh akulah segala penyebabnya\nF#m                    G                 A\nsiapa terlena pastinya terpana wujudnya, rayunya, suaranya\n       D                     F#m\nyang meminta simpati dan harapan\n\nReff:\nD               A\nengkau pastinya tersenyum\n   G               D\ndengan pengunduran diriku\nG           D\ntetapi bagi diriku\nA            D\nsuatu ketenangan\nD                   A\nandainya kita terus bersama\n  G              D\nbelum tentu kita bahagia\nG            D\nselama tidak kau rubah\nA\ncara hidupmu\nBm                     F#m\nada baiknya bila tidak lagi bersama\nBm                   A\nterasa jauh diri ku ini dengan dosa\nD                       F#m\naku tinggalkan walau tanpa kerelaan\n     G         A         D\nyang nyata kau tidak berubah\nInt: D F#m G Gm\n     D A\nback to: (*), bridge, Reff\nE                B\nkatakan apa yang kau ingin\n  A              E\nselagi kau dapat berkata\nA             E\nmemang begini sikapmu\nB            E\nsemenjak dahulu\nE                   B\nandainya kita terus bersama\n  A              E\nbelum tentu kita bahagia\nA            E\nselama tidak kau rubah\nB          A F#m Bm E\ncara hidupmu\n\nEksistensialisme adalah petunjuk hidup\n\nbaca buku 'Nietzsche' oleh ST Sunardi & video TTC 'Existentialism & Meaning of Life' by Robert Solomon\n\nhttp://id.wikipedia.org/wiki/Eksistensialisme\nhttp://en.wikipedia.org/wiki/Existentialism",
+    "updatedAt": 1798155793703
+  },
+  {
+    "id": "ug_rz_131_cb0w",
+    "title": "Sandiwara Cinta",
+    "artist": "Republik",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/republik/sandiwara-cinta-chords-1427850",
+    "content": "[intro] C D G  Am D\n\n      G        D/F#      Em\naku tahu ini semua tak adil\n      Am                 D\naku tahu ini sudah terjadi\n           G       D/F#        Em\nmau bilang apa aku pun tak sanggup\n         Am                  D\nair mata pun tak lagi mau menetes\n\n      G         D/F#      Em\nalasannya seringkali ku dengar\n      Am                   D\nalasannya seringkali kau ucap\n          G          D/F#      Em\nkau dengannya seakan ku tak tahu\n          Am                     D         G\nsandiwara apa yang telah kau lakukan kepadaku\n\n[chorus]\n           C      D          G\njujurlah sayang aku tak mengapa\n        Am    D             G\nbiar semua jelas telah berbeda\n         C      D            Em\njika nanti aku yang harus pergi\n       Am   D           G\nku terima walau sakit hati\n\n          G            D/F#   Em\nmungkin ini jalan yang engkau mau\n         Am                     D\nmungkin ini jalan yang kau inginkan\n          G          D/F#     Em\nkau dengannya seakan ku tak tahu\n          Am  G C\nsandiwara apa\n          Am  G C\nceritanya apa\n       D\naku tahu\n\n[chorus]\n           C      D          G\njujurlah sayang aku tak mengapa\n        Am    D             G\nbiar semua jelas telah berbeda\n         C      D            Em\njika nanti aku yang harus pergi\n       Am   D           G\nku terima walau sakit hati\n\n[solo] C D G\n       Am D G\n\n[chorus]\n           C      D          G\njujurlah sayang aku tak mengapa\n        Am    D             G\nbiar semua jelas telah berbeda\n         C      D            Em\njika nanti aku yang harus pergi\n       Am   D           G\nku terima walau sakit hati\n       Am   D           G\nku terima walau sakit hati",
+    "updatedAt": 1798155793704
+  },
+  {
+    "id": "ug_rz_130_g90i",
+    "title": "Disaat Aku Mencintaimu",
+    "artist": "Dadali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dadali/disaat-aku-mencintaimu-chords-1107051",
+    "content": "Intro: Am Em F C Dm Am F E\n\nAm Em\nMengapa kau pergi, Mengapa kau pergi\nF C\nDi saat aku mulai mencintaimu,\nDm Am\nberharap engkau jadi kekasih hatiku,\nF E\nMalah kau pergi jauh dari hidupku,\n\nAm Em\nMenyendiri lagi, Menyendiri lagi,\nF C\nDi saat kau tinggalkan diriku pergi,\nDm Am\nTak pernah ada yang menhiasi hariku,\nF E\nDi saat aku terbangun dari tidurku,\n\nAm Dm G C\nAku inginkan diri mu, datang dan temui aku,\nF Dm E\nKan ku katakan padamu, aku sangat mencintai dirimu,\nAm Dm G C\nAku inginkan diri mu, datang dan temui aku,\nF Dm E\nKan ku katakan padamu, aku sangat mencinta\n\nAm Em\nMenyendiri lagi, Menyendiri lagi,\nF C\nDi saat kau tinggalkan diriku pergi,\nDm Am\nTak pernah ada yang menghiasi hariku,\nF E\nDi saat aku terbangun dari tidurku,\n\nC#m F#m\nSemoga engkau kan mengerti,\nB E\nTentang perasaan ini\nA F#m\nMaaf ku telah terbuai,\nG#\nAkan indahnya cinta\nC#m F#m\nMaaf sungguhku tak bisa,\nB E\nUntuk kembali padamu\nA F#m\nMaaf ku telah terbuai,\nG#\nAkan indahnya cinta\n\nAm Dm G C\nAku inginkan diri mu, datang dan temui aku,\nF Dm E\nKan ku katakan padamu, aku sangat mencintai dirimu,\nAm Dm G C\nAku inginkan diri mu, datang dan temui aku,\nF Dm E\nKan ku katakan padamu, aku sangat mencinta",
+    "updatedAt": 1798155793704
+  },
+  {
+    "id": "ug_rz_127_3dqi",
+    "title": "Gerhana Cinta Luka",
+    "artist": "Iklim",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iklim/gerhana-cinta-luka-chords-949239",
+    "content": "[Intro]\nE  A  B  E  B\n\n[Verse 1]\n      E\nSinar mentari senja\n       E\nMendung menyelubungi\n        A\nMelingkar jiwa\n      B\nKau hadir bagai mimpi\n     B\nLaksana embun pagi\n       E\nYang menyirami\n\n     E\nPintamu keterlaluan\n      E\nMahligai puncak kayangan\n            A\nTak bisa ku tunaikan\n     B\nHanyalah syair sendu\n       B                     E\nYang dapat kudendangkan untukmu\n\n[Pre-Chorus]\nC#m                  G#m7\nKita hanyut di buai gelora\nC#m                  G#m\nKita layarkan kamar bahtera\nA\nAkhirnya tenggelam\nF#m              B\nKaram di lautan cinta\n\n[Chorus]\nF#m                 B\nPatah tumbuh hilang berganti\n        C#m\nMengertilah\nF#m              B\nWalaupun berbeza zahirnya\n      E D#m C#m7\nTerimalah\n\n[Solo]\nA  | Am\nE  | C#m\nA  | Am\nB\n\nE  | B\n\n[Pre-Chorus]\nC#m                  G#m7\nKita hanyut di buai gelora\nC#m                  G#m\nKita layarkan kamar bahtera\nA\nAkhirnya tenggelam\nF#m              B\nKaram di lautan cinta\n\n[Chorus]\nF#m                 B\nPatah tumbuh hilang berganti\n        C#m\nMengertilah\nF#m              B\nWalaupun berbeza zahirnya\n      E D#m C#m7\nTerimalah\n\n  A\nJangan dikesal\n    F#m           B\nKiranya kau tersiksa\n  A\nSuratan takdir\n     F#m             B\nYang telah menimpa kita\n\n[Verse 2]\n     E\nTerlerai janji setia\n      E                     A\nMusnahlah segalanya mahkota impian\n     B\nAndainya aku tiada\n    B                     E\nUsahlah ditangiskan kehilangan\n\n     E\nKilauan cinta yang suci\n         E                 A\nYang kau curahkan dulu kini gerhana\n    B\nBiarpun sebak di dada\n                          A    E\nRelakan kumelangkah selamanya\n\n[Outro]\nE  A  E",
+    "updatedAt": 1798155793704
+  },
+  {
+    "id": "ug_rz_133_c10c",
+    "title": "Tiara",
+    "artist": "Kris",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=OxJ_JAbS-hA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/kris/tiara-chords-1903950",
+    "content": "[Intro]\nEm  B  Em  B\nEm  D  Am  Em\nC  B  Em  Em\n\n[Verse]\nAm                                       E\nTiara... menggamit kenangan zaman persekolahan\n                                         Am\nTiara... ku mimpi kita bersanding atas kayangan\n            A                     Dm\nSeakan bisa ku sentuh peristiwa semalam\n         Am             E\nDi malam pesta engkau bisikkan\n      F               E\nKata azimat di telinga\n\n[Verse 2]\nEm                                      B\nKita... terpaksa berpisah untuk mencari arah\n                                      Em\nKita... dipukul ombak hidup alam yang nyata\n              E                  Am\nEngkau jauh meniti puncak menara gading\n        Em                B\nYang menjanjikan hidup sempurna\n      C                  D\nTapi aku hanya tunduk ke bumi\n            Em\nHidup tertekan\n\n[Chorus 1]\n  A     A             Dm\nJika kau bertemu aku begini\n   F                                  E\nBerlumpur tubuh dan keringat membasah bumi\n        Am           Am\nDi penjara terkurung terhukum\n  G           C\nHanya bertemankan sepi\n  Am                Em      C         D    Em\nBisakah kau menghargai cintaku yang suci ini...\n      Am        Em      B              Em\nOh! Tiara... pedihnya dapatkah kau merasakan...\n\n[Guitar Solo]\nAm  Am  Em  Em\nC  Am  B  B\nEm  C  D  G\nAm  Em  B  Em\nC  C  Em  Em\n\n[Chorus 2]\n  Em     E             Am\nJika kau bertemu aku begini\n   C                                  B\nBerlumpur tubuh dan keringat membasah bumi\n        Em           Am\nDi penjara terkurung terhukum\n  D           G\nHanya bertemankan sepi\n  Am              Em           C         D      Em\nBisakah.. masih bisakah engkau hargai cintaku lagi\n      Am     Em      B              Em\nOh! Tiara pedihnya dapatkah kau merasakan\n      Am     Em         C           D      Em\nOh! Tiara pedihnya dapatkah kau merasakannya...",
+    "updatedAt": 1798155794351
+  },
+  {
+    "id": "ug_rz_135_50hs",
+    "title": "Andai Ku Tahu",
+    "artist": "UNGU",
+    "key": "",
+    "capo": "7 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=2HVIwbz39os",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ungu/andai-ku-tahu-chords-431909",
+    "content": "Artist: Ungu\nSong: Andai ku tahu\n\n[Intro]\nD\n\n[Verse 1]\nD                   Em\nAndai ku tahu&hellip;kapan tiba ajalku\nA                            D\nKuakan memohon, Tuhan tolong panjangkan umurku\n                    Em\nAndai ku tahu&hellip;kapan tiba masaku\nA                                D\nKuakan memohon, Tuhan jangan Kau ambil nyawaku\n\n[Chorus]\n                      Em\nAku takut akan semua dosa-dosaku\nA                         D\nAku takut dosa yang terus membayangiku\n\n[Bridge]\n                          Em\nAndai ku tahu&hellip;Malaikat-Mu kan menjemputku\nA                         D\nIjinkan aku mengucap kata taubat pada-Mu\n\n[Chorus]\nD                    Em\nAku takut akan semua dosa-dosaku\nA                         D\nAku takut dosa yang terus membayangiku\n                       Em\nAmpuni aku dari segala dosa-dosaku\nA                     D\nAmpuni aku menangisku bertobat pada-Mu\n\n[Verse 2]\nBm        Em     A          D\nAku manusia yang takut neraka\nBm           Em    A\nNamun aku juga tak pantas di surga&hellip;.\nD                   Em\nAndai ku tahu&hellip;kapan tiba ajalku\nA                         D\nIjinkan aku mengucap kata Taubat pada-Mu",
+    "updatedAt": 1798155794367
+  },
+  {
+    "id": "ug_rz_137_5qfc",
+    "title": "Bila Rindu",
+    "artist": "Fuad Rahman",
+    "key": "Em",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IILkmcbT7Do",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/fuad-rahman/bila-rindu-chords-4406747",
+    "content": "Em                Am\nBerarak awan yang kelabu\nD                 G\nSeakan ku dilanda rindu\nC               Am\nMembawa kenangan semalam\nC       B\nSewaktu bersamamu\n\nEm             Am\nTerasa indahnya dunia\nD               G\nSaat kita masih bersama\nC                Am\nTerukir kenangan yang silam\nB7          Em\nMembuat ku terlena\n\nAm                D\nBila rindu ku sebut namamu\nG                     Em\nBila resah menyesak di dada\nAm                    D\nBila rindu ku panggil namamu\nG                   Em\nBila resah gelisah terasa\nAm             C          B7\nKemanakah hati ini kan ku bawa\n\nAm              D\nKau ku nanti di hujung rindu\nG                    Em\nDan bertemu di dalam khayalan\nAm              D\nKan ku nanti di puncak rasa\nG                      Em\nAsmara cinta membakar jiwa\nAm              G       B7\nKu berikan hati ini kepadamu\nEm\nKekasihku",
+    "updatedAt": 1798155794379
+  },
+  {
+    "id": "ug_rz_136_d9tw",
+    "title": "Percaya Padaku",
+    "artist": "UNGU",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=cduP3XoN3mI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ungu/percaya-padaku-chords-1053805",
+    "content": "[intro] A E F#m D 2x\n\nA\nAku tak tahu apa yang kurasakan\nE\nDalam hatiku saat pertama kali\nF#m                 D\nLihat dirimu melihatmu\n\nA\nSeluruh tubuhku terpaku dan membisu\nE\nDetak jantungku berdetak tak menentu\nF#m                           D\nSepertinya aku tak ingin berlalu\n\n[chorus]\nA\nBerikan cintamu juga sayangmu\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n   A\nKu berikan cintaku juga sayangku\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n\nA\nSaat ku tahu kau akan pergi jauh\nE\nIzinkan aku tuk selalu menatimu\nF#m                    D\nUntuk katakan ku ingin dirimu\n\nA\nAgar kau tahu betapa ku terlalu\nE\nMencintaimu aku akan menunggu\nF#m                    D\nHingga dirimu kembali untukku\n\n[chorus]\nA\nBerikan cintamu juga sayangmu\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n   A\nKu berikan cintaku juga sayangku\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n\n[solo] A E F#m D\n\nA\nTolonglah aku bagaimana diriku\nE\nUngkapkan itu rasa yang membelenggu\nF#m                   D\nDalam hatiku ku cinta padamu\n\n[chorus]\nA\nBerikan cintamu juga sayangmu\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n\n   A\nKu berikan cintaku juga sayangku\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku\n\nA\nBerikan cintamu juga sayangmu\nE\nPercaya padaku ku kan menjagamu\nF#m                         D\nHingga akhir waktu menjemputku",
+    "updatedAt": 1798155794437
+  },
+  {
+    "id": "ug_rz_134_9k5k",
+    "title": "Gemuruh",
+    "artist": "Wings (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=MB-f0DAek7o",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wings-malaysia/gemuruh-chords-1005770",
+    "content": "SEARCH & WINGS\n\nGemuruh\n\nintro; Am,F(2x),G,C,Em,Am,F,G,Am\n\nAm              F          G           Am\n\n  Di dalam gerimis, penuh rahmat, dia tersungkur\n\n              F            G\n\n  cendawan akrab, sesegar pagi\n\n          C        E\n\n  dan permai damaikan\n\n                 F   G         C   Em   Am G\n\n  nun di pinggir rimba, lantas mendambakan\n\n               F         G             Am\n\n  cinta sempurna, dari jiwa, bakal surinya\n\n                F           G         Am\n\n  di dalam kelambu, mendung ungu, dia tersalut\n\n                F        G        C   Em   Am G\n\n  kilauan kayangan, pedoman, ikhtiar dan arah\n\n                  F        G         C  Em  Am G\n\n  persis aku tak mengangankan, hidup sederhana\n\n         F          G         Am\n\n  menyamai, hari-hari, mimpi-mimpi nya..\n\nC            G        Dm              Am\n\n**sendiri meratapi sekalungan sengsara\n\nC             G        Am                     E\n\n  dan menelan siksa pahit maung pada pujangga\n\nF           G          E               F\n\n  terbukti kasihnya hanya sengatan berbisa\n\n         Am            E          Am\n\n  menguntum gerigis besi kaca dan pawaka\n\n    Am          G           F          E\n\ntak tersedar menyeresapi ke pusat keinsanan\n\n    Am         G     F                 E\n\nmembibitkan titis-titis sepekat warna darah dan dosa\n\n....2x\n\nsolo(Am..C,G,Em,Am,F,G..Am,F,Em,A)\n\n(repeat **)",
+    "updatedAt": 1798155794444
+  },
+  {
+    "id": "ug_rz_142_qd9m",
+    "title": "Segalanya Ku Terima",
+    "artist": "Illusi",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/illusi/segalanya-ku-terima-chords-4425122",
+    "content": "&nbsp; Em\nAku yang kehilangan\nEm\nDalam diri sendiri\nD &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Em\nTerkurung dalam bayanganmu\n\n&nbsp;Em\nGelak ketawa engkau\n\nBagai bertahun dulu\n&nbsp; D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Em\nMenyeretku ke syurga kita\n\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nitu mimpi yang terkenang\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nMembuat aku terbuang\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nTika memapah semangat\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Em\nYang masih ada\n\n&nbsp;Em\nCerita silam ini\n\nMenjadi racun bisa\n&nbsp;D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Em\nDan kini aku pun melara\n\n&nbsp;Em\nTerlemas di dataran\n\nDilambung ombak hidup\n&nbsp;D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Em\nPun aku masih menantimu\n\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nAkan tersingkapkah cinta\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nYang telah sekian lama\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nKita dodoikan bersama\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Em\nDi mimpi ngeri\n\n&nbsp;Am &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Em\nBiarpun masih tergagah\n&nbsp;D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; G\nMenjulang cinta yang patah\n&nbsp; Am &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Em\nSebenarnya aku kesepian\n&nbsp; C &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;B\nDan aku masih cinta\n\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nDiri ini penuh luka\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nYang tidak akan tertutup\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C\nMeskipun ada pengganti\n&nbsp;B &nbsp; &nbsp; &nbsp; &nbsp; Em\nSeiras wajah",
+    "updatedAt": 1798155795879
+  },
+  {
+    "id": "ug_rz_138_oxur",
+    "title": "Sayunk I Love You",
+    "artist": "Chombi",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/chombi/sayunk-i-love-you-chords-4404347",
+    "content": "[Intro]\nE C#m F#m B\nE C#m F#m B E E\n\n[Verse 1]\nE              C#m\nAsmara dilanda angin curiga\nF#m            B\nSedia ribut tropika kan tiba\nE            C#m\nSiapa wanita yang kau bersama\nF#m                B\nManjanya bertiktok tiktok berdua\n          E   B\nAla shweetnya\n\n[Verse 2]\nE               C#m\nRupanya kamu berdua saudara\nF#m             B\nSepupu oh belah kakak emaknya\nE                 C#m\nKenapa awak tak cakap dari mula\nF#m     A      B\nTermarah emosi pun tak sengaja\n             E  B\nSayunk sorrylah\n\n[Chorus]\n  E\nBuah hati dinda\n   C#m\nCemburu tandanya\n            F#m              B  B7\nKasih dan sayangku masih setia\n  E\nBuah hati dinda\n     C#m\nYang paling ku damba\n             F#m\nHilangkanlah duka\nA         B\nMarilah sayang kita\n      E   B  E\nberdansa\n\n[Instrumental]\nE C#m F#m B\nG#m C#m D B\nC B C B B7\n\n[Bridge]\n  E\nBuah hati dinda\n   C#m\nCemburu tandanya\n               B C B7\nYou dengar tak\n\n[Chorus]\n  E\nBuah hati dinda\n   C#m\nCemburu tandanya\n            F#m              B  B7\nKasih dan sayangku masih setia\n  E\nBuah hati dinda\n     C#m\nYang paling ku damba\n             F#m\nHilangkanlah duka\nA         B\nMarilah sayang kita\n      E   B7\nberdansa\n\n[Verse 3]\nE                C#m\nPesanku jangan buat hal selalu\nF#m              B\nCukuplah di hatimu hanya aku\nE            C#m\nTerimalah seadanya diriku\nF#m    A   B\nKalbuku berbunga-bunga kernamu\n\n[Outro]\n               E C#m F#m B\nSayunk I Love You\n               E C#m F#m B\nSayunk I Love You\n               E  E\nSayunk I Love You",
+    "updatedAt": 1798155795879
+  },
+  {
+    "id": "ug_rz_139_sgi6",
+    "title": "Ada Gajah Dibalik Batu",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/ada-gajah-dibalik-batu-chords-1728494",
+    "content": "[Intro] Bm G Bm G F# G Bm\n\nBm                                A\nEe Ee (ah) ada yang lagi deketin aku\nA                   G    A       Bm\nEe Ee (ah) Aku pura-pura nggak tau\n\nBm                            A\nEe Ee (ah) tiap hari nanyain aku\nA\nEe Ee (ah) Udah makan, udah mandi\nudah tidur, udah, udah, udah, udah\n          Bm\nnanya melulu\n\n                  G\nTeng, teng, teng, teng\n            A\nTeng, teng, teng\n            F#\nTeng, teng, teng\n\n[Chorus]\n      Bm\nAda gajah dibalik batu\n          A\nBatunya hilang gajahnya datang\n      Em\nAku tau maksud dirimu\n       G    A      Bm\nDiam-diam suka padaku\n\n      Bm\nAda gajah di balik batu\n          A\nBatunya hilang gajahnya datang\n         Em\nJangan diam-diam begitu\n          G          F#   Bm\nKetiban gajah kamu baru tau\n\nBm                            A\nEe Ee (ah) Usaha sih boleh usaha\nA                       G    A    Bm\nEe Ee (ah) Tapi nggak gitu juga kelees\n\nBm                            A\nEe Ee (ah) tiap hari nanyain aku\nA\nEe Ee (ah) Udah makan, udah mandi\nudah tidur, udah, udah, udah, udah\n          Bm\nnanya melulu\n\n                  G\nTeng, teng, teng, teng\n            A\nTeng, teng, teng\n            F#\nTeng, teng, teng\n\n[Chorus]\n      Bm\nAda gajah dibalik batu\n          A\nBatunya hilang gajahnya datang\n      Em\nAku tau maksud dirimu\n       G    A      Bm\nDiam-diam suka padaku\n\n      Bm\nAda gajah di balik batu\n          A\nBatunya hilang gajahnya datang\n         Em\nJangan diam-diam begitu\n          G          F#   Bm\nKetiban gajah kamu baru tau\n\n[Intro] Bm...\n        Bm  Em Em A  Bm\n        Bm  Em Em G  F#\n\n[Chorus]\n      Bm\nAda gajah dibalik batu\n          A\nBatunya hilang gajahnya datang\n      Em\nAku tau maksud dirimu\n       G    A      Bm\nDiam-diam suka padaku\n\n      Bm\nAda gajah di balik batu\n          A\nBatunya hilang gajahnya datang\n         Em\nJangan diam-diam begitu\n          G          F#   Bm\nKetiban gajah kamu baru tau\n\n      Bm\nAda gajah dibalik batu\n          A\nBatunya hilang gajahnya datang\n      Em\nAku tau maksud dirimu\n       G    A      Bm\nDiam-diam suka padaku\n\n      Bm\nAda gajah di balik batu\n          A\nBatunya hilang gajahnya datang\n         Em\nJangan diam-diam begitu\n          G          F#   Bm\nKetiban gajah kamu baru tau\n\n          G          F#   Bm\nKetiban gajah kamu baru tau\n          G   A\nKetiban gajah..\n                             Bm\nkamu baru tau (kamu baru tau)",
+    "updatedAt": 1798155795879
+  },
+  {
+    "id": "ug_rz_141_2up1",
+    "title": "Aishiteru",
+    "artist": "Zivilia",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/zivilia/aishiteru-chords-1071768",
+    "content": "[intro] A E F#m E A\n\nA                                         E\nMenunggu sesuatu yang sangat menyebalkan bagiku\n                                F#m\nsaat ku harus bersabar dan trus bersabar\n                         C#m\nmenantikan kehadiran dirimu\n                             A\nentah sampai kapan aku harus menunggu\n                                E\nsesuatu yang sangat sulit tuk kujalani\n                           F#m\nhidup dalam kesendirian sepi tanpamu\n                              E\nkadang kuberpikir cari penggantimu\n                  A\nsaat kau jauh disana\n\nA                                    E\nGelisah sesaat saja tiada kabarmu kucuriga\n                           F#m\nentah penantianku takkan sia-sia\n                            C#m\ndan berikan satu jawaban pasti\n                             A\nentah sampai kapan aku harus bertahan\n                          E\nsaat kau jauh disana rasa cemburu\n                          F#m\nmerasuk kedalam pikiranku melayang\n                           E\ntak tentu arah tentang dirimu\n                          A\napakah sama yang kau rasakan\n\n[chorus]\n   A                        E\nwalau raga kita terpisah jauh\n                         F#m\nnamun hati kita selalu dekat\n                            E\nbila kau rindu pejamkan matamu\ndan rasakan a a a aku\nA                                     E\nkekuatan cinta kita takkan pernah rapuh\n                      F#m\nterhapus ruang dan waktu\n                       E\npercayakan kesetiaan ini\n                         A\npada ketulusan a a ai aishiteru\n\n[bridge] B                                  G#m\nhapus sendiri pikiran melayang terbang\n                   F#\nperasaan resah gelisah\n                             E\njalani kenyataan hidup tanpa gairah\n\n   B                           G#m\nlupakan segala misi dan ambisimu\n                             F#\nakhiri semuanya cukup sampai di sini\n                                 E\ndan buktikan pengorbanan cintamu untukku\nkumohon kau kembali\n\n[solo]  A E F#m E 2x\n\nA                                    E\nGelisah sesaat saja tiada kabarmu kucuriga\n                           F#m\nentah penantianku takkan sia-sia\n                            C#m\ndan berikan satu jawaban pasti\n                             A\nentah sampai kapan aku harus bertahan\n                          E\nsaat kau jauh disana rasa cemburu\n                          F#m\nmerasuk kedalam pikiranku melayang\n                           E\ntak tentu arah tentang dirimu\n                          A\napakah sama yang kau rasakan\n\n[chorus]\n   B                        F#\nwalau raga kita terpisah jauh\n                         G#m\nnamun hati kita selalu dekat\n                            F#\nbila kau rindu pejamkan matamu\ndan rasakan a a a aku\nB                                     F#\nkekuatan cinta kita takkan pernah rapuh\n                      G#m\nterhapus ruang dan waktu\n                       F#\npercayakan kesetiaan ini\n                         B\npada ketulusan a a ai\n\n[chorus]\n   B                        F#\nwalau raga kita terpisah jauh\n                         G#m\nnamun hati kita selalu dekat\n                            F#\nbila kau rindu pejamkan matamu\ndan rasakan a a a aku\nB                                     F#\nkekuatan cinta kita takkan pernah rapuh\n                      G#m\nterhapus ruang dan waktu\n                       F#\npercayakan kesetiaan ini\n                         B\npada ketulusan a a ai aishiteru\n          F#\nwooou wo wooo\n          G#m F# B\nwooou wo wooo",
+    "updatedAt": 1798155795879
+  },
+  {
+    "id": "ug_rz_140_hhni",
+    "title": "Masa Lalu",
+    "artist": "Zizan",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/zizan/masa-lalu-chords-1394503",
+    "content": "[intro] G D Em Bm C Em D\n\nG                D\nDerai tetesan air mata\nEm             Bm\nkurasa kini kering sudah\nC             G\nmeratapi masa lalu ku\nEm                  D\nyang tak berpihak kepadaku\n\nG               D\nkini engkau ada di mana\nEm              Bm\nku tak tahu apa kabarnya\nC                 G\nmungkinkah kini kutemui\nEm                   D\ndirimu yang aku cintai\n\n[chorus]\n         Em           D\ntertulis kisah cerita kita\n          C           G\nbegitu indah masa laluku\n        D              G\ndia menangis di pelukanku\n         D                G\nlalu berkata pertahankan aku\n\n          Em          D\ndi mana kini masa laluku\n           C              G\napakah engkau mendengar laguku\n               D             G\nyang tlah tersaji hanya untukmu\n              D               G\nsebagai pelengkap cerita hidupku\n\n[int] Em D C G\n      Em D C D E\n\n[chorus]\n         F#m          E\ntertulis kisah cerita kita\n          D           A\nbegitu indah masa laluku\n        E              A\ndia menangis di pelukanku\n          E               A\nlalu berkata pertahankan aku\n\n          F#m         E\ndi mana kini masa laluku\n           D                A\napakah engkau mendengar laguku\n               E             A\nyang tlah tersaji hanya untukmu\n              E               A\nsebagai pelengkap cerita hidupku\n\n          F#m         E\ndi mana kini masa laluku\n           D                A\napakah engkau mendengar laguku\n               E             A\nyang tlah tersaji hanya untukmu\n             E               A\nsbagai pelengkap cerita hidupku\n\n             E   F#m   E/G#\nsbagai pelengkap huuuu huuuu\n            A\ncerita hidupku",
+    "updatedAt": 1798155795879
+  },
+  {
+    "id": "ug_rz_146_bknh",
+    "title": "My Stupid Heart",
+    "artist": "Walk off the Earth",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=q8YDA2HwfeE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/walk-off-the-earth/my-stupid-heart-chords-4619402",
+    "content": "Please keep this in mind when playing and rating this tab. Thanks.\n\nSONG:   MY STUPID HEART (FULL VERSION)\nARTIST: WALK OFF THE EARTH\nVIDEO:  https://youtu.be/q8YDA2HwfeE\nTAB BY: DON CZARSKI\n\n                       MY STUPID HEART (FULL VERSION)\n                        * NOT for the kids version *\n                             WALK OFF THE EARTH\n\n[Intro]\nEm G C G C G D\n\n[Verse]\n Em                   G               C      G\nCan't believe that I haven't figured out by now\n              C       G                  D      Em\nEvery time I call you up, all you do is let me down\n\n Em                      G               C        G\nShoulda known there was nothing 'bout us I could change\n               C           G                 D        Em\nEvery time we tried to be friends it always ends the same\n\n[Pre-Chorus]\n         Em      C     G\nBut when I tried to remember\n         Em        C          D\nAll the pain that we've been through\n          Em     C       G\nSomething in me says whatever\n        Em        C       D\nAnd it brings me back to you\n\n[Chorus]\n           Em\nMy stupid heart\n       G\nDon't know\n   C               G\nI tried to let you go\n   C             G\nSo many times before\n      D\nThen wound up at your door\n\n           Em\nMy stupid heart\n     G\nToo late\n   C           G\nAlready on my way\n   C              G\nIf we go down in flames\n   D                                Em  Em G\nAgain then you can blame my stupid heart\n         C G\nWooh wooh\n       C G\nOh shit\n    D\nOkay\n                         Em\nYou can blame my stupid heart\n\n[Verse]\nEm             G            C       G\nEvery now and then I get inside my head\n                   C      G\nTry to leave your text unread\n               D       Em\nBut I wind up here instead (wooh)\n\n Em             G                    C       G\nShoulda bit my tongue while we were still ahead\n          C         G\nI always had to be right\n             D       Em\nTill we had nothing left\n\n[Pre-Chorus]\n         Em      C     G\nBut when I tried to remember\n         Em        C          D\nAll the pain that we've been through\n          Em     C       G\nSomething in me says whatever\n        Em        C       D\nAnd it brings me back to you\n\n[Chorus]\n           Em\nMy stupid heart\n       G\nDon't know\n   C               G\nI tried to let you go\n   C             G\nSo many times before\n      D\nThen wound up at your door\n\n           Em\nMy stupid heart\n     G\nToo late\n   C           G\nAlready on my way\n   C              G\nIf we go down in flames\n   D                                Em  Em G\nAgain then you can blame my stupid heart\n         C G\nWooh wooh\n       C G\nOh shit\n    D\nOkay\n                         Em  G\nYou can blame my stupid heart\n\n[Outro]\n         C G\nWooh wooh\n       C G\nOh shit\n    D\nOkay\n                         Em\nYou can blame my stupid heart\n\nAlright",
+    "updatedAt": 1798155796165
+  },
+  {
+    "id": "ug_rz_145_7zi4",
+    "title": "Lemak Manis",
+    "artist": "Roslan Madun",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=ZWCcygxl6Ro",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/roslan-madun/lemak-manis-chords-3017309",
+    "content": "[Intro]\n\nC  Fm C Fm C Fm Fm\n\n[Verse 1]\nFm                 Bbm\nSopan-santun Anak melayu\nBbm      Fm              C           Fm\nSenyum terukir, senyum terukir bila disapa\nFm                      Bbm\nDalam pantun, ku kirim rindu\nBbm     Fm                C            Fm\nRindu mengalir, rindu mengalir di dalam kata\n\n[Chorus]\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\n[interlude]\nC  Fm C Fm C Fm Fm\n\n[Verse 2]\nFm                   Bbm\nPohon sena, Pohon meranti\nBbm          Fm      C                   Fm\nDi tengah-tengah, Di tengah-tengah buluh perindu\nFm                   Bbm\nAdik di sana, Abang di sini\nBbm          Fm         C                 Fm\nDi tengah-tengah, Di tengah-tengah rindu menderu\n\n[Chorus]\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\n[interlude]\nC  Fm C Fm C Fm Fm\n\n[Verse 3]\nFm                     Bbm\nHujan di hulu, Tak reda-reda\nBbm       Fm            C             Fm\nRibutlah turun,Ributlah turun bertalu- talu\nFm                      Bbm\nAbang di hulu, Adik di kuala\nBbm        Fm           C               Fm\nKu hanyut rindu, Ku hanyut rindu dalam perahu\n\n[Chorus]\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\nFm      Bbm           D#\nLemak manis (Alah amboi-amboi)\nG#                     C#\nSantan kelapa (Alah amboi-amboi)\nC#             G\nKu pandanglah  manis (Alah amboi-amboi)\nC     Fm\nAnak siapa\n\nSong:Roslan madun\nPantun:T.Alias Taib",
+    "updatedAt": 1798155796554
+  },
+  {
+    "id": "ug_rz_144_asfr",
+    "title": "Iklim - Seribu Kali Sayang",
+    "artist": "Misc Unsigned Bands",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IOxo1Qnb7lw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-unsigned-bands/iklim-seribu-kali-sayang-chords-918080",
+    "content": "Gm\n   Berdosakah diriku\n                   Cm\n   Terpaksa melepaskan\n                    F\n   Cintamu yang serapuh\n                     A#\n   Dahan nan kering usang\n                      Cm\n   Yang akhirnya kan patah\n                  Gm\n   Terhempas ke merata\n                    D#\n   Oh sungguh memilukan\n                      D\n   Tak dapat ku bayangkan\n\nCm   Gm    D#   D\n\n                 Gm\n   Seribu kali sayang\n                     Cm\n   Sangkaku kan ke mati\n                  F\n   Cerita kasih kita\n                 A#\n   Rupanya seketika\n                 Cm\n   Setelah merelakan\n                    Gm\n   Setelah kau bisikkan\n                    D\n   Segugus janji-janji\n                      Gm\n   Tergamak kau mungkiri\n\n      F                     A#\n   Apakah sebenar yang terjadi\n              D              Gm\n   Hingga kau bersikap demikian\n             Cm\n   Sedangkan kau\n                   Gm\n   Sesungguhnya percaya\n           D              Gm\n   Kasihku tak berbelah bagi\n\n     Gm\n   Aduhai tak sanggup ku kenangkan\n                  Cm\n   Semua telah nyata cintamu gurauan\n              F\n   Datang dan hilang semahu hatimu\n               A#\n   Itulah falsafah pegangan cintamu\n                   Cm                 D\n   Namun harus kau ingat hati yang manakah\n                   Gm\n   Selamanya kan sabar\n\n                 Gm\n   Seribu kali sayang\n                     Cm\n   Sangkaku kan ke mati\n                  F\n   Cerita kasih kita\n                 A#\n   Rupanya seketika\n                 Cm\n   Setelah merelakan\n                    Gm\n   Setelah kau bisikkan\n                    D\n   Segugus janji-janji\n                      Gm\n   Tergamak kau mungkiri\n\n                    D\n   Segugus janji-janji\n                      Gm\n   Tergamak kau mungkiri",
+    "updatedAt": 1798155796582
+  },
+  {
+    "id": "ug_rz_143_0owv",
+    "title": "Ayam Den Lapeh",
+    "artist": "Anita Sarawak",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=x9kvxgrEImQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/anita-sarawak/ayam-den-lapeh-chords-4378430",
+    "content": "[Intro]\nBm    F#    G    F#   Bm\n\n[Verse]\nBm          Em            A\nLuruihlah jalan Payo Kumbuh\nA       D            Bm\nBabelok jalan kayu jati\nG\nDima hati den endakkan rusoh\nF#         Bm\nAyam den lapeh\n        F#            Bm\nHey hey ayam den lapeh\n\n[Verse]\nBm       Em            A\nMandaki jalan Pandai Sikit\n        D          Bm\nMunurun jalan Kabiyaro\nG\nDima hati den nak Kema cetek\nF#         Bm\nAwak tak kecoh\nBm     F#           Bm\nHey hey ayam den lapeh\n\n[Chorus]\nB      Em           A\nSikur capang sikur lapeh\n         D            G\nSikur tabang sikur lapeh\nC#mb5               F#\nLapehlah juo nan karimbo\nF#           Bm/B\nHey lamalang juo\n\n[Chorus]\nB       Em               A\nPagar Ruyung hey Batu Sangkar\n          D            G\nTampek bajalan urang baso\nC#mb5\nDuduk tamanuang tiok sabanta\nF#        Bm\nAi takana juo\n       F#       Bm\nOh oi ayam den lapeh\n\n[Solo]\nG    C    Bm   F#\n\nBm  A  G F# Bm\n\n[Verse]\nBm          Em            A\nLuruihlah jalan Payo Kumbuh\nA       D            Bm\nBabelok jalan kayu jati\nG\nDima hati endakkan rusoh\nF#         Bm\nAyam den lapeh\n        F#            Bm\nHey hey ayam den lapeh\n\n[Verse]\nBm       Em            A\nMandaki jalan Pandai Sikit\n        D          Bm\nMunurun jalan Kabiyaro\nG\nDima hati den nak Kema cetek\nF#         Bm\nAwak tak kecoh\nBm     F#           Bm\nHey hey ayam den lapeh\n\n[Chorus]\nB      Em           A\nSikur capang sikur lapeh\n         D            G\nSikur tabang sikur lapeh\nC#mb5               F#\nLapehlah juo nan karimbo\nF#           Bm/B\nHey lamalang juo\n\n[Chorus]\nB       Em               A\nPagar Ruyung hey Batu Sangkar\n          D            G\nTampek bajalan urang baso\nC#mb5\nDuduk tamanuang tiok sabanta\nF#        Bm\nAi takana juo\n       F#       Bm\nOh oi ayam den lapeh\n       F#       Bm\nOh oi ayam den lapeh\n       F#       Bm\nOh oi ayam den lapeh\n       F#       Bm\nOh oi ayam den lapeh\n       F#       Bm\nOh oi ayam den lapeh\n       F#       Bm\nOh oi ayam den lapeh",
+    "updatedAt": 1798155796639
+  },
+  {
+    "id": "ug_rz_147_89zm",
+    "title": "Ikan Dalam Kolam",
+    "artist": "Elcorona Gambus",
+    "key": "Am",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=uWLC_r8S5uA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/elcorona-gambus/ikan-dalam-kolam-chords-4717304",
+    "content": "[Intro]\nAm\n\n[Verse 1]\nAm\nBila ingin melihat ikan\nF          E\ndi dalam kolam\nDm          C\nTenangkan dulu airnya\nE         Am\nsebening kaca\n\nAm\nBila mata tertuju pada\nF        E\ngadis pendiam\nDm         C\nCaranya tak sama\nE             Am\nmenggoda dara lincah\n\nInt. Am  F  E\n     E   Dm  Am\n     Am  F  E\n     E  Dm  Am\n\n[Reff]\nAm            E\nJangan, jangan dulu\nE\nJanganlah di ganggu\nDm        C\nBiarkan saja\n       E           Am\nbiar duduk dengan tenang\n\nAm           E\nSenyum, senyum dulu\nE\nSenyum dari jauh\nDm           C\nKalau dia senyum tandanya\nE        Am\nhatinya mau\n\nMusic. Am Dm C E\n       Dm C E Am\n       Am Dm C E\n       Dm C E Am\n\n[Verse 2]\nAm\nBila ingin melihat ikan\nF          E\ndi dalam kolam\nDm              C\nTenangkan dulu airnya\nE        Am\nsebening kaca\n\nAm\nBila mata tertuju pada\nF         E\ngadis pendiam\nDm        C\nCaranya tak sama\nE           Am\nmenggoda dara lincah\n\nE\nJangan, jangan dulu\nE\nJanganlah di ganggu\nDm       C\nBiarkan saja\n    E          Am\nbiar duduk dengan tenang\n\nE\nSenyum, senyum dulu\nE\nSenyum dari jauh\nDm         C\nKalau dia senyum tandanya\nE       Am\nhatinya mau\n\nMusic. Am Dm C E\n       Dm C E Am\n       Am Dm C E\n       Dm C E Am\n\n[Reff]\nAm\nBila ingin melihat ikan\nF          E\ndi dalam kolam\nDm          C\nTenangkan dulu airnya\nE         Am\nsebening kaca\n\nAm\nBila mata tertuju pada\nF          E\ngadis pendiam\nDm           C\nCaranya tak sama\nE              Am\nmenggoda dara lincah\n\nE\nJangan, jangan dulu\nE\nJanganlah di ganggu\nDm        C\nBiarkan saja\n    E          Am\nbiar duduk dengan tenang\n\nE\nSenyum, senyum dulu\nE\nSenyum dari jauh\nDm              C\nKalau dia senyum tandanya\nE       Am\nhatinya mau",
+    "updatedAt": 1798155796666
+  },
+  {
+    "id": "ug_rz_148_9750",
+    "title": "Lagenda",
+    "artist": "Sheila Majid",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=iO5XFANH74A",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sheila-majid/lagenda-chords-1517970",
+    "content": "Sheila Majid &ndash; Lagenda\n\nD                  G\nSejuta bintang di angkasa\n   D      A\nSinarnya mempesona\nBm                 G\nSebutir bintang di taman seni\n   D      A\nCahayanya berseri\nG             D    A\nBiar bertahun masa beredar\nG             D             A\nSatu wajah satu nama takkan pudar\n\nBm                 G\nTetap jelas di ruang mata\n   D      A\nSetiap gerak gaya\nBm                 G\nBergetaran merdu sinar\n   D        A\nDi persada budaya\nG             D    A\nHingga kini menjadi sebutan\nG             D             A\nTetap terpahat namamu di ingatan\n\nD         G\nKaulah satu satunya\nD         G\nDi antara berjuta\nD        G     A\nInsan teristimewa\n\nD         G\nPatah tak tumbuh lagi\nD         G\nHilang belum berganti\nD        G     A\nKerana kau tersendiri\n\n     G         A\nKau kebanggaan kita\n     G         D\nKau budayawan bangsa\nG      A       D\nEngkau... lagenda\n\nD         G\nKaulah satu satunya\nD         G\nDi antara berjuta\nD        G     A\nInsan teristimewa\n\nBy : Zaky",
+    "updatedAt": 1798155796883
+  },
+  {
+    "id": "ug_rz_153_1tzd",
+    "title": "Hitungan Cinta",
+    "artist": "Papinka",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/user/tab/view?h=vgmD__aZQBzy0ZBM5v1r83WC&tab_id=20280703",
+    "content": "D                      G\nSatu tambah satu di kurang satu\n    A        D\nitulah cintaku\n\nBm              Em\nDua di kurang satu\n      A       D\ncintaku untukmu\n\nD                      G\nBila ada cinta datang padaku\n      A         D\njanganlah cemburu\n\n  Bm                   Em\nKarena ku takkan selingkuh\n        A        D\nku kan setia padamu\n\nReff:\n     Bm                       G\nSatu cinta hanya untuk kamu saja\n     A                     D\nSatu cinta takkan terbagi dua\n       Bm                      G\nKarena cinta ku bukan cinta biasa\n      A                 D\nKarena cinta aku bisa gila\n\nD            G        A       D\nKalau kau tak percaya cintaku belahlah dadaku\nBm       Em    A          D\nSungguh ku cinta padamu honey i love you\n\nBack to Reff: 2x\n\nAuauauauau uauauaua.. 2x\n\nHoney ku cinta padamu\n\nAuauauauau uauauaua..\n\nHoney ku sayang padamu\n\nBack to Reff: 2x",
+    "updatedAt": 1798155798625
+  },
+  {
+    "id": "ug_rz_151_c416",
+    "title": "Ku Dihalaman Rindu",
+    "artist": "Lefthanded",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/user/tab/view?h=LWKAhdmPSz6604udbgEo0tYv&tab_id=20257609",
+    "content": "[Intro]\nAm   Em   G   Am\nAm   G    G   Am\n\n[Interlude]\nAm           F        G   Am\nUuuuu uuuuu uuuuu uuuuu uuuuu\nAm           F        G   Am\nUuuuu uuuuu uuuuu uuuuu uuuuu\n\n[Verse 1]\nAm                      F\nDitengah kepekatkan malam\nAm                 Em\nBerdiri aku di halaman rindu\nG                  Am\n dihembus kenangan lalu\n\nAm                 F\nMenjelmalah seraut wajah\nAm                  Em\nsekuntum bunga yang pernah ku puja\nG             Am\n tapi layu akhirnya\n\n[Interlude]\nAm   G   G   Am\n\n[Verse 2]\nAm         F\nIngin ku tembus tembok silam\nAm      Em\ndan memperbaiki kesilapan kita\nG             Am\n yang tiada kita rasa\n\nAm                 F\ndahulu maaf tak bererti\nAm                 Em\ndarah muda menguasai diri\nG                  Am\n begitu mudah membenci\n\n[Chorus]\nC                 G/B\n  Ku dihalaman rindu\n           Dm               Am\nhanya berteman bunga yang layu\nC                 G/B\n  Ku dihalaman rindu\n        Dm  F       Am\nTiada harum tiada madu\n\n[Bridge]\nAm          F        G      Am\nOhh.. kesalku.. membeku di kalbu\n\n[Solo]\nF   Dm   G   Am   x2\n\n[Chorus]\nC                 G/B\n  Ku dihalaman rindu\n           Dm               Am\nhanya berteman bunga yang layu\nC                 G/B\n  Ku dihalaman rindu\n        Dm  F       Am\nTiada harum tiada madu\n\nC                 G/B\n  Ku dihalaman rindu\n           Dm               Am\nhanya berteman bunga yang layu\nC                 G/B\n  Ku dihalaman rindu\n        Dm  F       Am\nTiada harum tiada madu\n\n[Outro]\nAm          F        G      Am\nOhh.. kesalku.. membeku di kalbu\nAm      F            G        Am\nOhh.. sayangku.. penawar rinduku\n\nAm         F         G      Am\nOhh.. kasihku hanyalah untukmu\nAm      F            G        Am\nOhh.. sayangku.. penawar rinduku",
+    "updatedAt": 1798155798625
+  },
+  {
+    "id": "ug_rz_149_xcl2",
+    "title": "Semangat Yang Hilang",
+    "artist": "XPDC",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/xpdc/semangat-yang-hilang-chords-373434",
+    "content": "-Semangat Yang Hilang\n(Lagu: Izo XPDC  Lirik: JS Kevin)\n\nCHORD CADANGAN (key chord: C)\n\n          EADGBE\nAm      : X02210\nC       : 032010\nDm      : XX0231\nF       : 033211\nG       : 320001\n\n[Intro]\nC G Am F Dm G     X2\n\n   C           G\n   Jika engkau seorang\n   Am           F\n   Juang hingga titisan\n   Dm            G\n   Rempuh tak berharapan\n\n   C         G\n   Nanti aku di sana\n   Am        F\n   Di ufuk pemikiran\n   Dm           G\n   Lalu menghayatinya\n\n     C           G\n   Didalam kubur manapun\n   Am        F\n   Jasad aku ditanam\n   Dm     G\n   Aku akulah jua\n\n   C       G\n   Kita laksanakan\n   Am        F\n   Mata hati yang damai\n      Dm       G\n   Di sana kejujuran\n\n   C       G\n   Semarak impian\n     F            G\n   Segunung harap dipulang\n   C         G\n   Usahlah diragukan\n   F      G\n   Keupayaan diri\n\n   C         G\n   Hati yang membara\n     F           G\n   Mengikutkan kata apa\n   C          G\n   Jawapannya di sini\n   F          G\n   Semangat kita hilang\n\nF                  G\n   Semangat yang hilang oohh\nF              G\n   Kita cari pulang\n\n    C       F\n    Semarak impian\n      G            C\n    Segunung harap dipulang\n    Am        Dm\n    Usahlah diragukan\n      G       C\n    Keupayaan sendiri\n    C         F\n    Hati yang membara\n      G           C\n    Mengikutkan kata apa\n    Am         Dm\n    Jawapannya di sini\n      G           C\n    Semangat kita yang hilang\n\n[Solo]\nC G C G\nC G Am F  X2\nC G Am\n\n   C         F\n   Malu bertanya kawan\n     G          C\n   Sesat cari jalan pulang\n   Am      Dm\n   Biar ia berkesan\n      G          C\n   Di lubuk hati terpendam",
+    "updatedAt": 1798155798635
+  },
+  {
+    "id": "ug_rz_150_fagi",
+    "title": "Retak Adunan Berbelah Bagi",
+    "artist": "Ella",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ella/retak-adunan-berbelah-bagi-chords-3417947",
+    "content": "Am\nBerabad telah kita bercinta\n          Dm              E\nMengapa kini engkau berubah\n          Dm                 Am\nSedangkan aku masih kekal setia\n             F                     E\nMengharap kasih menjadi bintang jiwa\n\n                  Am\nMana janjimu akan setia\n           Dm             E\nMenyayangi ku siang malammu\n           Dm              Am\nMelindungi dari bara sengsara\n            F                E\nMempertahankan mahligai bersama\n\n           F\nKini tiada erti membenar janji\n      Dm\nJanji manis mu dulu\n                         E\nHingga jadi api membakar dada ini\n\n(1)\n      Am                  Dm\nHati ini hancur dan luluh kerana mu\n      G                   C\nHati ini hancur dan luluh kerana mu\n         Dm\nTergamak kau berpaling dan teguh memilih dia\n         E\nSemenjak hatimu dicuri jelita\n\n(2)\n      Am                  Dm\nHati ini hancur dan luluh kerana mu\n      G                   C\nHati ini hancur dan luluh kerana mu\n          Dm\nSeandainya ada lagi cinta di hati ini\n     E                     Am\nAkan kubenamkan sepi hanya selamanya\n\n(break)\nrepeat (1) & (2) twice\n\n                    Am\nSemalaman di cermin kenangan\n     Dm                   E\nJari berdarah diretak setia\n           Dm                    Am\nMenanggung luka di sebalik senyuman\n      F                       E\nHanya kerana aku seorang wanita\n\n      F\nLemah tiada daya\n                   Dm\nHati kecewa dengan janji manismu\n                        E\nKini jadi api membakar dada ini",
+    "updatedAt": 1798155798635
+  },
+  {
+    "id": "ug_rz_152_p4f9",
+    "title": "Baldu Biru",
+    "artist": "Ella",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ella/baldu-biru-chords-1854922",
+    "content": "[Intro]\n\nDm\n\nELLA:\n\n[Verse]\nDm            Am7\nSehelai Baldu Biru\n                 Gm\nYang Kau Berikan Dulu\n    Am7           Dm\nLambang Cinta Mu Itu\n\nDm                 Am7\nku Simpan Di Kalbu Ku\n                Gm\nPasti Jua ku Buntu\nAm7             Dm\nOhh.........Buntu\n\n[Interlude]\n\nDm  A#  Gm  Am7  Dm\n\n Dm             Am7\nCinta Si Baldu Biru\n                  Gm\nYang ku Dambakan Dulu\nAm7               Dm\nTernyata Hanya Palsu\n\nAWIE:\n\n Dm                Am7\nAnggaplah Baldu Biru\n              Gm\nSemurni Cinta Ku\nAm7    Dm\nKepada Mu\n\n[Interlude]\n\nDm  A#  Gm  Am7  Dm\n\nAWIE:\n\nDm               Am7\nSejenak ku Teringat\n                Gm\nSaat Manis ku Dulu\nAm7              Dm\nSemadi Di Hati Ku\n\nDm                Am7\nIngin ku Bersamamu\n               Gm\nSeperti Masa Lalu\nAm7     Dm\nku Merindu\n\n[Interlude]\nDm - E - F - C - Gm\n\nELLA:\n[Verse]\nGm\nTangisan Beribu...\nGm\nCelaru ku Celaru....\nGm               Dm\nRindu ku Menghantui\n\n[Interlude]\n\nDm - E - F - C - Gm\n\nAWIE:\n\n[Verse]\n\nGm                 Gm\nOhh....Hampa ku Hampa\nGm                 A\nCinta Kau Yang ku Damba\nA            A\nMeranalah....Oooo...\n\nELLA:\n\n[Chorus]\n\nA#      F          Gm\nMalam Terus Kelabu\n               Dm\nBaru Kini ku Tahu\n\nAWIE & ELLA:\nGm               Dm         A\nBagai Ditusuk Sembilu...Ooo\n\nAWIE:\n A\nBaldu Biru Itu\nA#\nYang ku Beri Dulu\nGm   Am7       Dm\nMenghiasi Kamar mu\n\n[Solo]\n\nA#  F  Gm  Dm  E  F  Gm  Dm  A  A#\n\nELLA:\n\n[Chorus]\n\nA#             F\nMalam Terus Kelabu.\nGm             Dm\nBaru Kini ku Tahu\n\nAWIE & ELLA:\nGm               Dm         A\nBagai Ditusuk Sembilu...Ooo\n\nAWIE:\n A\nBaldu Biru Itu\nA#\nYang ku Beri Dulu\nGm   Am7       Dm\nMenghiasi Kamar mu\n\n[Outro]\n\nELLA:\nDm            Am7\nBaldu Biru Mu Dulu\n                  Gm\nMembaluti Tubuh Ku\n\nAWIE:\nAm7       Dm    A#\n Ku Terharu........\n\nAWIE & ELLA:\n             Gm\n....Oooo............\nAm7     Dm        A#\nKu Terharu..........\n          Gm\n....Oooo.......\n      Am7     Dm\nBaldu Biru......\n             A#\nKu Terharu.....\n\nELLA:\n          Gm      Am7\nOh Oh Oh.............\nDm        A#       Gm\nBaldu Biru...........\n   Am7    Dm   A#  Gm\nKu Terharu............\n   Am7    Dm\nBaldu....Biru",
+    "updatedAt": 1798155798635
+  },
+  {
+    "id": "ug_rz_157_vidl",
+    "title": "Kasihnya Laila",
+    "artist": "Jinbara",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=qnVeaW6W9sM",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jinbara/kasihnya-laila-chords-271400",
+    "content": "Em\nSeisi alam menagih kasihnya laila\n\nDibalik selendang sembunyi nurkasihmu\n\n[Intro]\n\nEm Em Em Bm\nD  C  D  Em\n\n        Em\nBagai mimpi..\n\nKau ku temu..\n                                 Bm\nGadis yang ku dambakan terserlah ayu\n         D                       C\nTerbit kasihku namun tertunduk malu\n         D                    Em\nKerna ku tahu bezanya kau dan aku\n\nEm\nKau menjelma..\n\nBak cahaya..\n                              Bm\nSuluhku yang terabadi dalam dada\n      D                    C\nAssalamualaikum hulur bersapa\n        D                 Em\nBersama kita mencipta bahagia\n\nG          D           C          Em  Em F#m\nDibalik selendang sembunyi nurkasihmu\nG          D         C     D\nTersimpul hatimu hatiku satu\nG            D           C        Em  Em F#m\nPersis si majnun menagih kasihnya laila\nG          D         C      B C Am\nTerbelah dunia tetap bersama\n\n[Solo]\n\nC    Em    C    Em\nC    Em    C\nEm   D     C    Bm\nAm   G     F#m  Em\n\nG          D           C          Em  Em F#m\nDibalik selendang sembunyi nurkasihmu\nG          D         C     D\nTersimpul hatimu hatiku satu\nG            D           C        Em  Em F#m\nPersis si majnun menagih kasihnya laila\nG          D         C      B C Am\nTerbelah dunia tetap bersama\n\nEm         D        Bm          C  D\nBawaku bersamamu gapai sejahtera\nEm         D        Am\nDikenangi kau aku suci\n  B\nTitisan kasih\n\nEm      D            Bm        C  D\nSeisi alam pun pastikan merestui\nEm          D           Bm\nMoga kasih lailaku kan kekal\n   C        D Em\nAbadi...........................",
+    "updatedAt": 1798155799310
+  },
+  {
+    "id": "ug_rz_154_98dd",
+    "title": "Kau Yang Satu",
+    "artist": "wow",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Zu4wZ5uDTV4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wow/kau-yang-satu-chords-3769745",
+    "content": "## by: Jia Mei ##\n\n[Intro]\nDm\n\n[Verse]\n\n     Dm\nTanpamu\n            Gm\nAkulah yang rindu\n            A\nTanpa diri mu\n                Dm\nHilanglah manjaku\n\n      Dm\nKasih mu\n           Gm\nKata naluriku\n      A\nCinta mu\n             Bb A\nHanya dihatiku\n\n         Dm\nIzinkan aku\n            Gm\nSelami hati mu\n         A\nIzinkan aku\n              Dm\nBisikkan cintaku\n\n     Dm\nJanjiku\n               Gm\nPada kau yang satu\n     A\nDiriku\n                Bb A\nHanyalah untuk mu\n\n[Chorus]\n                 Dm\nEngkaulah yang satu\n            Bb\nPujaan hatiku\n              Gm      A\nSucinya cintaku pada mu\n\n       Dm\nSayangku\n                 Bb\nHanya kau yang satu\n                Gm\nKasih dan rinduku\n       A\nMilik mu\n\n[Solo]\nDm Bb\nGm A\nDm Bb\nGm A\nA\n\n                 Dm\nEngkaulah yang satu\n            Bb\nPujaan hatiku\n              Gm      A\nSucinya cintaku pada mu\n\n       Dm\nSayangku\n                 Bb\nHanya kau yang satu\n                Gm\nKasih dan rinduku\n       A\nMilik mu\n\n                 Dm\nEngkaulah yang satu\n            Bb\nPujaan hatiku\n              Gm      A\nSucinya cintaku pada mu\n\n       Dm\nSayangku\n                 Bb\nHanya kau yang satu\n                Gm\nKasih dan rinduku\n       A\nMilik mu",
+    "updatedAt": 1798155799324
+  },
+  {
+    "id": "ug_rz_155_glgv",
+    "title": "Seribu Bintang",
+    "artist": "Alleycats",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=bnrcfP4OTLg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/alleycats/seribu-bintang-chords-3360860",
+    "content": "[Intro]\nFm Eb Db Fm\n\n[Verse]\nFm\nIngin kupergi jauh darimu\n     F     Eb  Bbm\nAgar kukenal erti rindu ini\n       Ab       Gm\nIngin aku menyelami jiwamu\nBbm        C\nAgar kukenal dirimu kasih\n\nFm\nIngin aku membenci dirimu\n    Db       F\nTapi kebencian tiada padaku\n                Bbm\nWalau apa yang kau sangkakan\n    Gm   C   Fm\nAku tetap cinta padamu\n\n[Interlude]\nAb F Ab\n\n[Verse]\nFm\nTelah lama kuhidup melara\nEb              C\nTelah kugagal dalam bercinta\nFm                C\nKini kau datang dengan seribu bintang\nF      Bbm    Db\nBintang yang dulu sembunyi\nG         C          Db\nBintang yang tiada bererti\nFm         F         Fm F\nKalau kau sudi menyentuhi hatiku\nCm      Fm       C\nAku kan selalu dekat padamu\nF        Eb       Db\nTapi jangan kau hanya cuba\nGm       C        Fm\nUntuk mempermainkan cintaku",
+    "updatedAt": 1798155799331
+  },
+  {
+    "id": "ug_rz_156_6al2",
+    "title": "Bukan Cinta 1 Atau 2",
+    "artist": "Gamma1",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=t05Bd6xSn6c",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/gamma1/bukan-cinta-1-atau-2-chords-5042383",
+    "content": "[Intro]\nAm  F  C  G\nAm  F  C  E Am\nE  F  G  G#  Am\n\n[Verse]\n  Am               Dm               Am\n  Coba kau katakan padaku dia itu siapa\n  Am               Dm                           Am\n  Jangan kau permainkan karena ku tak mau kecewa\n  Am             Dm                           Am\n  Harus dengan apa ku jelaskan agar kau percaya\n  Am         Dm                       Am\n  Dia itu tak lebih bagiku hanya teman biasa\n\n[Refrain]\n  E           Am             F\n    ini bukan cerita cinta 1 atau 2\n    C                       G                   Am\n  Yang membuat aku harus bingung pilih-pilih kamu atau dia\n  Am               F\n  Bukan 1 atau 2\n      C                     E                       Am\n  Ku berharap kau percaya cintaku padamu tulus apa adanya\n\n[Interlude]\nAm  F  C  G\nAm  F  C  E Am\nE  F  G  G#  Am\n\n[Verse]\n  Am               Dm                       Am\n  Mengapa kau masih ragu dan seakan tak percaya\n  Am               Dm                   Am\n  Dengan semua ketulusan cinta yang aku punya\n  Am               Dm                         Am\n  Ku hanya merasakan kini engkau telah berdusta\n  Am             Dm                 Am\n  Semoga ini hanya sebuah firasatku saja\n\n[Refrain]\n  E                         Am             F\n    ini bukan cerita cinta 1 atau 2\n      C                         G                   Am\n  Yang membuat aku harus bingung pilih-pilih kamu atau dia\n  Am                 F\n  Bukan   1 atau 2\n      C                         E                       Am\n  Ku berharap kau percaya cintaku padamu tulus apa adanya\n\n[Interlude]\nAm  C  G\nAm  F  C  E  Am\n\n  Am               F\n  Cinta satu atau dua\n    C                     G                   Am\n  Yang membuat aku harus bingung pilih-pilih kamu atau dia\n  Am                     F\n  Bukan satu atau dua\n    C                     E                       Am\n  Ku berharap kau percaya cintaku padamu tulus apa adanya\n\n  Am                   F\n  Cinta satu atau dua\n    C                     G                     Am\n  Yang membuat aku harus bingung pilih-pilih kamu atau dia\n  Am                     F\n  Bukan satu atau dua\n        C                     E                       Am\n  Ku berharap kau percaya cintaku padamu tulus apa adanya\n\n  Am                   F\n  Cinta satu atau dua\n          C                         G                   Am\n  Yang membuat aku harus bingung pilih-pilih kamu atau dia\n  Am                     F\n  Bukan satu atau dua\n    C                           E                       E7\n  Ku berharap kau percaya cintaku padamu tulus apa adanya\n  Em     Dm     C   Bm   Am\n  Ho  oo    oo   oo    oo",
+    "updatedAt": 1798155799366
+  },
+  {
+    "id": "ug_rz_158_qcsi",
+    "title": "Sedangkan Lidah Lagi Tergigit",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=m8RtBxbU1oo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/user/tab/view?h=QeHx8HTngX25DfpQQU_YY0gv&tab_id=20709673",
+    "content": "P.Ramlee - Sedangkan Lidah Lagi Tergigit\n\n[Intro]\n\n                     C/G\n-|-----0-----------|-----------------|-\n-|---------3-1---- |-1---------------|-\n-|-------------2-0-|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n   +   +   +   +     +   +   +   +\n\n            C             Dm\nSedangkan lidah lagi tergigit\n      G            C\nApa pula suami isteri\n\n             C                 F\nBuang yang keruh ambil yang jernih\n  G    C     G   C\nBaru teguh peribadi\n\n                     Dm\n-|-----1---0-------|-----------------|-\n-|-----------3-1---|-3---------------|-\n-|---------------2-|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n   +   +   +   +     +   +   +   +\n\n   G                 C\n-|-----0-----------|-----------------|-\n-|---------3-1---- |-1---------------|-\n-|-------------2-0-|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n-|-----------------|-----------------|-\n   +   +   +   +     +   +   +   +\n\n      C              Em\nApa guna kita bertengkar\n   F               Bb   C\nSuami isteri harus bersabar\n\n  F     C               Bb\nKasih sayang rukun dan damai\n           C        Bb   G\nHidup seperti dalam mahligai\n        C    G      C\nMaaf hamba wahai dinda\n\n              C               F\nBuang yang keruh ambil yang jernih\n   G    C     G   C\nBaru teguh peribadi\n\n      C            Em\nSuami isteri mesti berpakat\n   F            Bb    C\nRumah tangga mendapat berkat\n\n  F    C          Bb\nApa guna selisih faham\n         C      Bb   G\nKalau kini aman tenteram\n        C    G      C\nPohon ampun wahai kanda\n\n              C               F\nBuang yang keruh ambil yang jernih\n   G    C     G   C\nBaru teguh peribadi",
+    "updatedAt": 1798155799397
+  },
+  {
+    "id": "ug_rz_160_pseq",
+    "title": "Farhana",
+    "artist": "Jinbara",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jinbara/farhana-chords-534561",
+    "content": "[Intro]\nAm                E\n   Kau hadir tika ku duka\nF                    E\n   Dalam cahya dikau menjelma\nDm                  Am\n   Kau hilang dalam gembira\n      B               E\n   Membuatkan ku terluka\n\n[Verse]\nAm                     C\n   Manis senyum mu bak puteri\nAm                     G\n   Bumi kenyalang yang menawan\nAm               G\n   Termimpi-mimpi ku mencari\nF                  E\n   Siapa si cantik rupawan\nAm                    C\n   Indah kumbang dari kuntumnya\nAm                   G\n   Bagai bunga merah serinya\nAm           G\n   Jauh rindu dari cinta\nF                      E\n   Dalam mencari makna setia\n\n[Chorus]\n     Am         G\nFarhana oh Farhana\n    Dm               Am\nKau biarkan ku tersiksa\n        E               Am\nMenagih cintamu yang rahsia\n        F         E\nMemberi makna segalanya\n     Am         G\nFarhana oh Farhana\n       Dm           Am\nKau cantik tapi berbisa\n      E              Am\nIndah rupa mu tak terkata\n      F              E\nDek renungan sinar mata",
+    "updatedAt": 1798155800749
+  },
+  {
+    "id": "ug_rz_161_tunj",
+    "title": "Emang Dasar",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/emang-dasar-chords-1728503",
+    "content": "[Intro] C Am F G (2x)\n\n C\nAku tahu kamu\n       Am\nKamu seorang bajingan\n F\nAku tahu kamu\n           G\nKau banyak jurus andalan\n  C\nMatamu stereo\n        Am\nLihat kekiri kekanan\n F\nApalagi menawan\n        G\nPasti bakal kebobolan\n\n[Bridge]\n  Em\nTapi ada satu hal\n       Am\nYang harus kamu tahu\n       Dm\nWanita juga tak mau\n       E\nBila terus terus kau tipu\n\n[Chorus]\n  Am\nSatu pasangan tak cukup\n       Dm\nDua simpanan juga tak cukup\n        G\nEmang dasar ah Emang dasar\n         C        E\nEh dasar Kamu Bajingan\n  Am\nKamu mau apalagi\n       Dm\nKamu mau yang gimana lagi\n           G\nAh Emang dasar, Emang dasar\n         C        E\nEh dasar Kamu Bajingan\n\n[Interlude] Am G F G Em\n            Am G F G D C B\n\n[Bridge]\n  Em\nTapi ada satu hal\n       Am\nYang harus kamu tahu\n       Dm\nWanita juga tak mau\n       E\nBila terus terus kau tipu\n\n[Chorus]\n  Am\nSatu pasangan tak cukup\n       Dm\nDua simpanan juga tak cukup\n        G\nEmang dasar, Emang dasar\n         C        E\nEh dasar Kamu Bajingan\n  Am\nKamu mau apalagi\n       Dm\nKamu mau yang gimana lagi\n        G\nEmang dasar, Emang dasar\n         C        E\nEh dasar Kamu Bajingan\n\n  Am\nSatu Pasangan tak cukup\n       Dm\nDua simpanan juga tak cukup\n        G\nEmang dasar, Emang dasar\n         C        E\nEh dasar Kamu Bajingan\n\n   Am             Dm\nUooo uooo wooo wooo\n   G               C        E\nUooo uooo Eh Dasar Kamu Bajingan\n   Am             Dm\nUooo uooo wooo wooo\n   G               C        E\nUooo uooo Eh Dasar Kamu Bajingan\n   Am             Dm\nUooo uooo wooo wooo\n   G               C        E    Am\nUooo uooo Eh Dasar Kamu Bajingan",
+    "updatedAt": 1798155800750
+  },
+  {
+    "id": "ug_rz_162_2nje",
+    "title": "Sekuntum Mawar Merah Sebuah Puisi",
+    "artist": "Alleycats",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/alleycats/sekuntum-mawar-merah-sebuah-puisi-chords-2784910",
+    "content": "- Sekuntum Mawar Merah Sebuah Puisi\n\n[Verse 1]\n\nEm                      C\nSekuntum mawar merah sebuah puisi\n Bm          C\nUntuk gadis pilihan oh..\nB7         Em\nDi bulan Februari\n\n[Verse 2]\n\nEm                            C\nMulanya cinta bersemi dan kehadiran\n     Bm    C\nRibuan mimpi-mimpi oh\nB7           Em\nDi bulan Februari\n\n[Chorus]\n\nAm                 Em\nKemesraanmu dan cintaku\nAm                G\nBerlagu dalam irama nan syahdu\nB7             Em\nTapi mengapa hanya sementara\nC           Am            B7\nCinta yang menyala padam tiba-tiba\n\nEm                    C\nTerkenang kembali lagu cinta lama\n           Bm\nKisah mawar merah berduri\n       C\nMenusuk di hati\nB7              Em\nHaruskah ku ulangi\n\nAm                    Em\nApakah dosaku dan apakah salahku\nAm                       G\nSering gagal dalam bercinta\nB7                 Em\nMengapa cinta hanya sementara\nC           Am            B7\nApi yang menyala padam tiba-tiba\n\nEm                           C\nTerkenang kembali lagu cinta lama\n                        Bm\n Kisah mawar merah berduri\n            C\n Menusuk di hati\nB7           Em\nHaruskah ku ulangi\n\n[Outro]\n\nEm                         C\nSekuntum mawar merah sebuah puisi\nB7            Em\nDi bulan Februari",
+    "updatedAt": 1798155800750
+  },
+  {
+    "id": "ug_rz_163_ymzl",
+    "title": "Tunggu Sekejap",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/tunggu-sekejap-chords-1005737",
+    "content": "[Verse]\nG/Cmaj7 G7 Amin7\nTunggu sekejap wahai kanda\nDmin Dmin(+7) Dmin7\nKerana hujan masih renyai\nDmin\nTunggu sekejap\nE7 Emaj\nDalam pelukan asmara ku\n\nC B7\nJangan bimbang\nBmaj7 Emin\nWalaupun siang akan menjelma\nD C#7\nMalam ini\nC# B#7 A7\nBelum puas bercumbu dengan kau\n\nA/Dmaj7 A7 Bmin7\nTunggu sekejap wahai kasih\nEmin Emin(+7) Emin7\nTunggulah sampai hujan teduh\nEmin\nMari ku dendang\nF#7 F#maj\nJangan mengenang orang jauh\n\n[Chorus]\nD C#7\nJangan pula\nA7 C7 B7\nJangan tinggalkan daku sorang\nEmin F#min7\nTunggu sekejap kasih\nDmaj7\nTunggu",
+    "updatedAt": 1798155800750
+  },
+  {
+    "id": "ug_rz_159_cy4u",
+    "title": "Buih Jadi Permadani",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/buih-jadi-permadani-chords-1868249",
+    "content": "Exists &ndash; Buih Jadi Permadani\n\nCapo di fret 2\n\n[Intro] Em Am B G-D Em\n        Em-F#m-G-Am-D B C\n        D Em D\n        C Em\n\nEm          Am           B\n Dinginnya angin.. malam ini\n          Em\nmenyapa tubuhku\nD-Em             Am\n   namun tidak dapat\n            B\ndinginkan panasnya\n        Em D C Em\nhatiku ini\n\nEm              Am\nterasa terhempasnya\n           B            Em\nkelakianku ini dengan sikapmu\nD-Em             Am\n   apakah karna aku\n          B\ninsan kekurangan\n               Em    D Em D\nmudahnya kau mainkan\n\n[Chorus]\nEm              Am\nmungkinkah diri ini\n      D                 G\ndapat merubah buih yang memutih\n   C             - Bm\nmenjadi permadani\n     Am\nseperti pinta yang kau ucap\n  D         Em   D Em\ndalam janji cinta\n\nEm            Am\njuga mustahil bagiku\n          D\nmenggapai bintang dilangit\n   G\nsiapalah diriku\n      C          - Bm\nhanya insan biasa\n    Am        C\nsemua itu sungguh aku\n      B\ntiada mampu\n\n  C    D    Em                Am\nSalah aku juga karna jatuh cinta\n        C   D                Em\ninsan sepertimu seanggun bidadari\n\n  C D       Em               Am\nseharusnya aku cerminkan diriku\n    Am    Bm    C        B\nsebelum tirai hati.. aku buka\n               Em\nuntuk mencintaimu\n\n[Interlude] Am-G Em D Em G Em D Em\n            Am B Em C\n            D C B Em-G-D Em\n[Chorus]\nEm              Am\nmungkinkah diri ini\n      D                 G\ndapat merubah buih yang memutih\n   C             - Bm\nmenjadi permadani\n     Am\nseperti pinta yang kau ucap\n  D         Em   D Em\ndalam janji cinta\n\nEm            Am\njuga mustahil bagiku\n          D\nmenggapai bintang dilangit\n   G\nsiapalah diriku\n      C          - Bm\nhanya insan biasa\n    Am        C\nsemua itu sungguh aku\n      B     C-B\ntiada mampu\n\n  C    D    Em                Am\nSalah aku juga karna jatuh cinta\n        C   D                Em\ninsan sepertimu seanggun bidadari\n\n  C D       Em               Am\nseharusnya aku cerminkan diriku\n    Am    Bm    C        B\nsebelum tirai hati.. aku buka\n               Em D C Em\nuntuk mencintaimu\n\n[Outro] Em Am D G Em\n        Em Am B Em",
+    "updatedAt": 1798155800751
+  },
+  {
+    "id": "ug_rz_166_z4eb",
+    "title": "Kugadaikan Cintaku",
+    "artist": "gombloh",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=4rLrAYGNeIU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/gombloh/kugadaikan-cintaku-chords-1800424",
+    "content": "Intro: G Em C D\nLaaa  lalala lala&hellip;\n\nG        Em      C           D\nDi radio aku dengar lagu kesayanganmu\nG           Em      C            D\nKutelepon di rumah mu sedang apa sayangku\nG              Em\nKuharap engkau mendengar\nC       D      G          D\nDan kukatakan rindu\n\nG           Em   C               D\nMalam minggu pukul tujuh aku apel di rumah mu\nG            Em       C           D\nKubersiul dan bernyanyi membayangkan dirimu\nG           Em    C       D        G      G7\nBercanda dan bercumbu duduk berdua denganmu\n\nC        D        G     Em\nTetapi mimpi apa aku semalam\nC          D            G    G7\nKulihat engkau duduk berdua\nC          D          G       Em\nBercanda mesra dengan seorang pria\nC         D        G\nKau cubit kau peluk kau cium\n\nG         Em     C           D\nDi radio aku dengar lagu kesayangan mu\nG        Em      C            D\nKututupi telingaku dengan dua tanganku\nG           Em    C        D         G    C\nBiarlah cepat berlalu dan kugadaikan cintaku\nD        G     C\nKugantungkan cintaku yeee..\nD      G\nKugadaikan cintaku &hellip;\n\nInterlude: G Em C D D7 G\nLaaa  lalala lala&hellip;",
+    "updatedAt": 1798155801486
+  },
+  {
+    "id": "ug_rz_168_tcvu",
+    "title": "Perawan Atau Janda",
+    "artist": "Cita Citata",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=HgFTKuo8i7I",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/cita-citata/perawan-atau-janda-chords-1720833",
+    "content": "Cita Citata &ndash; Perawan Atau Janda\n\n[Intro] F#m   E   D E F#m\n\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                              D     E     F#m\nPerawan memang menawan, janda lebih menggoda\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                             D     E   F#m\nPerawan memang cantik, janda lebih menarik\n\n       F#m\nKalau abang pilih perawan, Masih muda masih segelan\n      E                      D    E    F#m\nBelum disentuh orang.. belum berpengalaman\n\n       F#m\nKalau abang pilih janda, Sudah pasti lebih dewasa\n      E                      D    E    F#m\nSudah bermain cinta.. Banyak pengalamannya\n\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                            D     E  F#m\nPerawan memang bohai, janda lebih aduhai\n\n[Interlude] F#m   E   D E F#m\n            F#m...\n            F#m   E   D E F#m\n\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                              D     E     F#m\nPerawan memang menawan, janda lebih menggoda\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                             D     E   F#m\nPerawan memang cantik, janda lebih menarik\n\n       F#m\nKalau abang pilih perawan, Masih muda masih segelan\n      E                      D    E    F#m\nBelum disentuh orang.. belum berpengalaman\n\n       F#m\nKalau abang pilih janda, Sudah pasti lebih dewasa\n      E                      D    E    F#m\nSudah bermain cinta.. Banyak pengalamannya\n\n F#m                                  E\nAbang pilih yang mana perawan atau janda\n                            D     E  F#m\nPerawan memang bohai, janda lebih aduhai\n\n[Coda] F#m   E   D E F#m",
+    "updatedAt": 1798155801501
+  },
+  {
+    "id": "ug_rz_165_nwdc",
+    "title": "Bunyi Gitar",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=G2q57m4hTW8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/bunyi-gitar-chords-1169232",
+    "content": "P. Ramlee &ndash; Bunyi Gitar\n\nIntro: C-C Bb C x2\nC Cm C G C F-Fm C G\nC-C Bb C\n\nC\nOh bunyi gitar\nCm\nIrama twist\nC\nTidak Sabar\nG\nSi gadis manis\n\nC\nDengar lagu rancak gembira\nF-Fm\nHatinya rindu tergoda\nC\nIngin dapat teman\nG C-C Bb C\nMenari suka ria\n\nC\nSungguh merdu\nCm C\nLagu ini&hellip;siapa mahu&hellip;\nG\nBoleh menari\n\nC\nPilih satu teman sendiri\nF-Fm\nAtaukah si hitam manis\nG C-C Bb C\nKalau sudi mari, kita menari twist\n\nBb C\nOh gitar berbunyi\nBb C\nMenawan hati sedang berahi\nF Am\nOh rancaknya irama\n\nD\nDapat mikat sukma\nD\nGadis dan teruna\nG\nMari cari teman gembira\n\nC\nGitar solo\nCm\nDan melodi\nC\nIkut tempo\nG\nKalau menari\n\nC\nSila adik sila cik abang\nF-Fm\nMarilah kita berdendang\nC\nIrama gembira\nG C-C Bb C\nHati jadi riang\n2x",
+    "updatedAt": 1798155801503
+  },
+  {
+    "id": "ug_rz_167_yrru",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "key": "A",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=V1Z586zoeeE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/harry-styles/as-it-was-chords-4134073",
+    "content": "For chords with no capo transpose +2 and play D Bm E A.\n\n[Intro]\nN.C.                                          Am D G\nCome on Harry, we wanna say \"Goodnight\" to you\n\n[Verse 1]\nC\nHoldin' me back\n          Am\nGravity's holdin' me back\n              D\nI want you to hold out the palm of your hand\n             G\nWhy don't we leave it at that?\nC\nNothin' to say\n               Am\nAnd everything gets in the way\n             D\nSeems you cannot be replaced\n            G\nAnd I'm the one who will stay, oh-oh-oh\n\n[Chorus]\nC              Am             D\n  In this world, it's just us\n    G                            C\nYou know it's not the same as it was\n             Am             D\nIn this world, it's just us\n    G                            C\nYou know it's not the same as it was\n      Am         D\nAs it was, as it was\n    G\nYou know it's not the same\n\n[Verse 2]\nC\nAnswer the phone,\n               Am\n\"Harry, you're no good alone\n            D\nWhy are you sitting at home on the floor?\n           G\nWhat kinda pills are you on?\"\nC\nRingin' the bell\n             Am\nAnd nobody's coming to help\n           D\nYour daddy lives by himself\n                 G\nHe just wants to know that you're well, oh-oh-oh\n\n[Chorus]\nC              Am             D\n  In this world, it's just us\n    G                            C\nYou know it's not the same as it was\n             Am             D\nIn this world, it's just us\n    G                            C\nYou know it's not the same as it was\n      Am         D\nAs it was, as it was\n    G\nYou know it's not the same\n\n[Bridge]\nC\nGo home, get ahead, light-speed internet\nAm\nI don't wanna talk about the way that it was\nD\nLeave America, two kids, follow her\nG\nI don't wanna talk about who's doin' it first\n\n[Outro]\n      Am D\n(Hey!)\n      G\nAs it was\n    C                            Am\nYou know it's not the same as it was\n      D          G\nAs it was, as it was",
+    "updatedAt": 1798155801642
+  },
+  {
+    "id": "ug_rz_164_2pr3",
+    "title": "Nujum Pak Belalang",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=K1BHecAmx44",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/nujum-pak-belalang-chords-3822938",
+    "content": "[Verse]\n        G\nDengarlah tuan satu cerita\n                         C\nCerita dongeng orang tua-tua\n          D                G\nKisah tuk nujum yang terus mata\n         D\nBukannya betul semuanya auta\n\n         G\nKisahnya konon di Bringin Rendang\n                            C\nDari hal tok nujum yang dah terbilang\n            D               G\nTelek menelek semua temberang\n         C    D       G\nAhli nujum Pak belalang\n\n      C\nWahai nujum Pak belalang\n                  G\nTok nujum serekap jarang\nWahai nujum Pak belalang\n                      D\nHilang pisau di telek parang\n      G\nWalau begitu hatinya jujur\n               C\nKian lama kian masyhur\n       D                  G\nHingga sultan sangat percaya\n            C  D      G\nAkhirnya jadi menantu raja",
+    "updatedAt": 1798155801650
+  },
+  {
+    "id": "ug_rz_172_te1t",
+    "title": "Whiskey In The Jar",
+    "artist": "Metallica",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=OIh3nO6-V_A",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/metallica/whiskey-in-the-jar-chords-1148352",
+    "content": "[Intro]\n\n| Em   | Em   | G    | G    | x2\n\n[Verse]\n\n   G                      Em\nAs I was going over - The Cork and Kerry Mountains\n  C                             G\nI saw Captain Farrell - And his money he was counting\n  G                              Em\nI first produced my pistol - And then produced my rapier\n      C                            G\nI said \"Stand and deliver - Or the devil he may take ya\"\n\n| Em   | Em   | G    | G    | x2\n\n  G                              Em\nI took all of his money - And it was a pretty penny\n  C                                   G\nI took all of his money - Yeah, and I brought it home to Molly\n    G                             Em\nShe swore that she loved me - No, never would she leave me\nC                                              G\n But the devil take that woman - Yeah, for you know she tricked me easy\n\n[Chorus]\n\n      D\nMusha rain dum-a-do dum-a-da\nC\n  Whack for my daddy-o\nC\n  Whack for my daddy-o\n       G\nThere`s whiskey in the jar-o\n\n| Em   | Em   | G    | G    | x2\n\n[Verse]\n\nG                         Em\nBeing drunk and weary - I went to Molly`s chamber\nC                             G\n Taking Molly with me - But I never knew the danger\n     G                               Em\nFor about six or maybe seven - Yeah, in walked Captain Farrell\nC                                     G\nI jumped up, fired my pistols - And I shot him with both barrels\n\n[Chorus]\n\n      D\nMusha rain dum-a-do dum-a-da\nC\n  Whack for my daddy-o\nC\n  Whack for my daddy-o\n       G\nThere`s whiskey in the jar-o\n\n[Solo]\n\n| Em   | Em            | G     |\n            Yeah yeah, whiskey\n| G       | Em     | Em   | C    | C    |\n    Oh oh, whiskey\n\n| G    | G    | D    | D    | C    | C    | C    | C    | G    | G    |\n\n| Em   | Em   | G    | G    |\n\n[Verse]\n\n    G                               Em\nNow some men like the fishing - And some men like the fowling\nC                                G\n  And some men like to hear - To hear the cannonball a-roaring\nG                       Em\nMe, I like sleeping - Especially in my Molly`s chamber\nC                                  G\n  But here I am in prison - Here I am with a ball and chain, yeah\n\n[Chorus]\n\n      D\nMusha rain dum-a-do dum-a-da\nC\n  Whack for my daddy-o\nC\n  Whack for my daddy-o\n       G\nThere`s whiskey in the jar-o, yeah\n\n| Em   | Em   | G    | G    |\n\n[Outro]\n\n      G\nMusha rain dum-a-do dum-a-da\n      G\nMusha rain dum-a-do dum-a-da\n      G\nMusha rain dum-a-do dum-a-da\n      G                       G\nMusha rain dum-a-do dum-a-da\n\nExtra parts in long version of the song\nhttps://www.youtube.com/watch?v=OIh3nO6-V_A\n\n[Solo]\n\n| Em   | Em            | G     |\n            Yeah yeah, whiskey\n| G       | Em     | Em   | C    | C    | G    | G    |\n    Oh oh, whiskey\n\n| G    | G    | Em  | Em    | C    | C    | G    | G    |\n\n| D    | D    | C    | C    | C    | C    | G    | G    |\n\n| Em   | Em   | G    | G    | x2\n\n[After Last Chorus]\n\n| Em   | Em   | G    | G    |\n                       Whiskey in the\n| Em   | Em   | G    | G    |\njar-o",
+    "updatedAt": 1798155802005
+  },
+  {
+    "id": "ug_rz_171_7fpl",
+    "title": "Sayap Ilusi",
+    "artist": "Wings (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wings-malaysia/sayap-ilusi-chords-1701947",
+    "content": "Wings / Awie - Sayap Ilusi\n\n[Intro]\nD   G  A   D   G  A   D\n\nD          G    A         D\n   semakin jauh aku renungi diri\nD          G     A        D\n   semakin dekat kekasih di hati\nD          G    A       D\n   dia mentari akulah sinarnya\nD        G     A       D\n   dia lautan  akulah airnya\n\nG  A  D\n\nD           G    A       D\n   kalaulah ada  selain dari mu\nD         G      A         D\n   biar ku hancur dan menjadi debu\n\nBm      G\n  bila hadir cinta yang satu\nA                      Bm\ntidak ku peduli sejuta seteru\nBm         G\n menghukum aku dengan dusta\nA            Bm\nneraca dunia hakimnya\n\n       G\nkerana cinta\nA                  Bm\nbiar aku di anggap gila wooo...\nBm       G\n terbang dengan sayap illusi\nA                    Bm     D\nbertutur dalam bahasa hati\n\nG  A  D\nG  A  D\n\n Bm      G\n  bila hadir cinta yang satu\nA                      Bm\ntidak ku peduli sejuta seteru\nBm         G\n menghukum aku dengan dusta\nA            Bm\nneraca dunia hakimnya\n\nBm         G    A\n    bila hadir cinta yang satu\n   Bm             A     Bm\n   jangan ditanya siapa dia\n  A           G\n   tanya dia siapa kita\n    A                   Bm\n   dan pulang ke mana akhirnya\nBm          G\n   kerana cinta\n   A                   Bm\n   biar aku di anggap gila wooo...\nBm      A            G\n   terbang dengan sayap illusi\n   A                    Bm\n   bertutur dalam bahasa hati\n\nD     G     A   D   G   A   D\n   oooooooooooo.......",
+    "updatedAt": 1798155803845
+  },
+  {
+    "id": "ug_rz_170_ool4",
+    "title": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift",
+    "key": "G",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/taylor-swift/we-are-never-ever-getting-back-together-chords-1175300",
+    "content": "Instead of playing Cadd9, you can also use a Csus2 chord.\nJust play whichever you think sounds better :)\n\nHere's the tab for the picking part\nif you want to play it.\nOtherwise, you can just use the chords below and strum it.\n\ne|--3--------------------------|--3---------------------------|\nB|--3----------------3---3-----|--3-----------------0---0-----|\nG|--0--------0-----0-------0---|--2---------0-----0-------0---|\nD|--2------------0-----------0-|--0-------------2-----------0-|\nA|--3----x---------------------|------x-x---------------------|\nE|-------x-----3---------------|------x-x-----0---------------|\n\n[Intro]\n\nCadd9 G D Em7\n\n[Verse]\n\nCadd9                    G\nI remember when we broke up the first time\nD                           Em7\nsaying this is it I've had enough cause like\n   Cadd9                        G\nwe haven't seen each other in a month\n         D               Em7\nwhen you said you needed space what?\n\nCadd9                          G\nThen you come around again and say\n       D                              Em7\nbaby I miss you and I swear I'm gonna change\n         Cadd9                          G\nTrust me remember how that lasted for a day\n        D                        Em7\nI say I hate you we break up you call me I love you\n\n[Pre-Chorus]\n\nCadd9 G     D              Em7\nOoh      we called it off again last night\n    Cadd9 G D             Em7\nbut ooh     this time I'm telling you I'm telling you\n\n[Chorus]\n\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9          G                    D                     Em7 D/F#\nYou go talk to your friends talk to my friends talk to me\n    Cadd9  G                  D D\nbut we are never ever ever ever getting back together\nCadd9 G    D    Em7\n       like ever\n\n[Verse]\n\n    Cadd9                         G\nI'm really gonna miss you picking fights\n       D                                 Em7\nand me falling for it screaming that I'm right\n              Cadd9                            G\nAnd you would hide away and find your peace of mind\n          D                        Em7\nwith some indie record that's much cooler than mine\n\n[Pre-Chorus]\n\nCadd9 G     D             Em7\nOoh     you called me up again tonight\n    Cadd9 G D             Em7\nBut ooh     this time I'm telling you I'm telling you\n\n[Chorus]\n\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9          G                     D                   Em7 D/F#\nYou go talk to your friends talk to my friends talk to me\n    Cadd9  G             D     D\nbut we are never ever ever ever getting back together\n\n[Interlude]\n\nCadd9 G D Em7 D/F#\nOoh,    ooh,\nCadd9 G D Em7 D/F#\nooh,    oh\n\n[Bridge]\n\n(quietly, but getting louder)\n\nCadd9     G          D       Em7\nI used to think that we were forever ever\n    Cadd9     G   D         Em7\nand I used to say never say never\nCadd9            G               D                     Em7\nUgh so he calls me up and he's like 'I still love you and I'm like 'I'm just sick of it I mean\nCadd9                   G                              D (strum once)\nthis is exhausting you know like, we are never getting back together like ever\n\n[Chorus]\n\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9  G             D         Em7  D/F#\nWe are never ever ever getting back together\nCadd9          G                     D                   Em7 D/F#\nYou go talk to your friends talk to my friends talk to me\n    Cadd9  G             D     Em7      D/F#\nbut we are never ever ever ever getting back together\n\nCadd9 G D            Em7  D/F#\nWe (ooh ooh) getting back together\nCadd9 G D                Em7  D/F#\nWe (ooh ooh) oh, getting back together\nCadd9             G                   D                 Em7 D/F#\nYou go talk to your friends talk to my friends talk to me\n    Cadd9  G             D     D\nbut we are never ever ever ever getting back together\n\n| x  Dead note",
+    "updatedAt": 1798155803845
+  },
+  {
+    "id": "ug_rz_174_wd6p",
+    "title": "Nenekku Pahlawanku",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/nenekku-pahlawanku-chords-1096891",
+    "content": "chord by:iz ziee\n[Intro] Bm F#m G A Bm\n\nBm             Em\njujur aku mengaku\n   A              Bm\nku sakit hati padamu\n     B             Em\nmengapa kau lukai aku\n     F#m              Bm\nmengapa putuskan diriku\n\nBm              Em\nuntung ada nenekku\n  A                Bm\nnenek bilang kepadaku\n      B            Em\nbahwa bila gugur satu\n     F#m               Bm\nakan tumbuh sepuluh ribu\n\n[chorus]\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n          Bm        F#m\nwalau kau telah lukai aku\n        G           A\nnenek bilang kuat-kuat\n\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n            Bm          A\nwalau kau pergi jauh dariku\n        G          A\nnenek bilang kuat kuat\n\n[solo] Bm F#m G A Bm\n\nBm            Em\nmau tahu rasanya\n  A             Bm\nsakit hati itu apa\n      Bm                 Em\npernahkah kau disengat lebah\n    A               Bm\nitu lebih pedih katanya\n\n   Bm              Em\noh nenekku pahlawanku\n        A              Bm\npantang mundur nasehatiku\n      B            Em\nbahwa bila gugur satu\n     F#m              Bm\nakan tumbuh sepuluh ribu\n\n[chorus]\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n          Bm        F#m\nwalau kau telah lukai aku\n        G           A\nnenek bilang kuat-kuat\n\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n            Bm          A\nwalau kau pergi jauh dariku\n        G           A\nnenek bilang kuat kuat\n\n[solo] Bm F#m G D\n       Bm F#m G A\n\n           Bm          F#m\njangan kau menangisiku hu hu hu\n        G              D\nlebih baik kau tertawa ha haha\n        Bm             F#m\naku tak pergi jauh darimu\n    G                  A\nnenekku bilang salah faham\n        Bm          F#m\ntuk apa menangisiku hu hu hu\n        G              D\nlebih baik kau tertawa ha ha ha\n        Bm          F#m\naku tak pergi jauh darimu\n        G              A\nnenekku bilang salah faham\n\n[chorus]\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n          Bm        F#m\nwalau kau telah lukai aku\n        G           A\nnenek bilang kuat-kuat\n\n        Bm          F#m\naku tak menangisimu hu hu hu\n         G            D\nku masih bisa tertawa ha ha ha\n            Bm          A\nwalau kau pergi jauh dariku\n        G           A\nnenek bilang kuat kuat\n\n[outro] Bm",
+    "updatedAt": 1798155803845
+  },
+  {
+    "id": "ug_rz_169_fm4s",
+    "title": "Janji Padamu",
+    "artist": "Exist",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exist/janji-padamu-chords-2741955",
+    "content": "[Intro]\nAm&nbsp;G&nbsp;F&nbsp;G&nbsp;E&nbsp;Am\n\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;G\ntiada kusangka sejak detik itu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;F\nkau membuka pintu kamar dihatiku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;E\ncinta yang terhampar satu tika dulu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Am\nbersinar kembali\n\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;G\npandainya dikau mencuri hatiku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;C&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;F\ndengan kejujuran dan tingkah lakumu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;E\nmemberikan aku satu keyakinan\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Am\nmendungkan berlalu\n\n*)\n&nbsp; &nbsp; &nbsp; &nbsp;Dm\nakan kupertahankan cinta ini\n&nbsp;&nbsp;C\ndemi kesetiaan kupadamu\n&nbsp; &nbsp; &nbsp; &nbsp;Dm\nakan kutempuhi onak duri\n&nbsp;&nbsp;C\ndemi untukmu bidadari\n&nbsp; &nbsp; &nbsp;E&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Am\npercayalah janjiku ini\n\n[Reff]\n&nbsp;&nbsp;Am\n&nbsp; andainya kau jauh dariku\n&nbsp; &nbsp;&nbsp;Dm\n&nbsp; dekat dihatiku\n&nbsp;&nbsp;G\n&nbsp; andainya kau yang pergi dulu\n&nbsp; &nbsp;&nbsp;C&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;E\n&nbsp; hampalah cintaku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\n&nbsp; jangan tinggalkan ku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Am\n&nbsp; jangan persiakan cinta yang murni\n\n[Musik]\nC&nbsp;G&nbsp;F&nbsp;G\nC&nbsp;G&nbsp;F&nbsp;E\nAm\n\nKembali ke: *), [Reff] 2x\n\n[Outro]\nAm&nbsp;Dm&nbsp;G&nbsp;C&nbsp;F&nbsp;Dm&nbsp;E&nbsp;[2x]\nAm",
+    "updatedAt": 1798155803845
+  },
+  {
+    "id": "ug_rz_173_dpxz",
+    "title": "Aku Suka Dia",
+    "artist": "Ainan Tasneem",
+    "key": "",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ainan-tasneem/aku-suka-dia-chords-1178621",
+    "content": "[Intro]\n\nD A Em G\n\n[Verse]\n\nD A\nAku lihat dia di sana\nEm\nAku ingin mendekatinya\nG\nAku cuba mengampirinya\nD\nLalu aku menyapa dia\n\nD A\nDia pun membuka bicara\nEm\nDan aku mulai mengenalnya\nG\nKita mulai bermain mata\nD\nMula timbul rasa bahagia\n\n[Chorus]\n\nD A Em\nBila dia, mendekati diriku,\nG D\nHatiku rasa sesuatu\nD A Em\nBila dia, senyum pada diriku\nG D\nHatiku rasa tak menentu\n\n[Instrumental]\n\nD A Em G\n\n[Verse]\n\nD A\nKekadang hati ku bertanya\nEm\nAdakah dia dah berpunya\nG\nKerana diriku berasa\nD\nAku jatuh hati padanya\n\nD A\nAku ingin memilikinya\nEm\nAku ingin menjaga dia\nG\nAku ingin mencinta dia\nD\nAku ingin hidup dengannya\n\n[Chorus]\n\nD A Em\nBila dia, mendekati diriku,\nG D\nHatiku rasa sesuatu\nD A Em\nBila dia, senyum pada diriku\nG D\nHatiku rasa tak menentu\n\nD A Em\nMungkinkah aku, kan berjumpa dengannya\nG D\nUntuk meluahkan rasa\nD A Em\nMungkinkah aku, kan berdiam diri saja\nG D\nMenunggu cinta darinya\n\n[Instrumental]\n\nD A Em G\n\n[Bridge]\n\nD A Em\nKu terima satu nota..darimu..\nG D\nYang tertulis 'Aku suka kamu'\n\nBack To Chorus\n\nD A Em\nAkhirnya kini, ku kan mampu ceria\nG D\nDiriku sangat gembira\nD A Em\nAkhirnya kini, aku mulai bahagia,\nG D\nMenerima cinta darinya..\n\nD A Em\nOwh owh...\n\nG D\nAku suka dia...",
+    "updatedAt": 1798155803845
+  },
+  {
+    "id": "ug_rz_178_v1fu",
+    "title": "Cinta Kristal",
+    "artist": "Rahim Maarof",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/rahim-maarof/cinta-kristal-chords-1024023",
+    "content": "Am                  F            Em                Am\nSinar matamu bagai api menyambar Haruskah engkau dan aku sama\nAm                  F              Em               Am\nBara restu cintamu aku terpanggang Oleh pancaran demi cinta kristal\n\nDm             G      E          Am Em F    Dm          G   E           Am\nKini aku terlontar ke dasar cintamu suci Kini aku mengenal akan kepastian\nAm       F                   Dm             E\nAgungnya cintamu Hangat membakar panas membara\n\nAm                    F               Em               Am\nMentari cintaku ini jangan dipadamkan Jika terpadam fanalah harapan\n\nDm               G  E          Am Em F     Dm          G   E          Am\nKasih tunjukkan aku murni cintamu kasih Biar aku ilhamkan akan kesucian\n\nAm        F                  Dm             E\nKasih dan cintamu Terus memancar terus membara\n\nAm              F             Em                 Am\nJangan padamkan mentari cinta Jangan padamkan demi cinta kristal\n\nF               Dm              E\nBawa ku pulang&hellip; Bawa ku pulang&hellip; Bawa ku pulang&hellip;&hellip;  ooohhhh\n\nCinta Kristal - Rahim Maarof (C minor)\n\nCm                  G#           G                Cm\nSinar matamu bagai api menyambar Hanguskah engkau dan aku sama\nCm                  G#            G                Cm\nBara restu cintamu aku terpandang Oleh pancaran jernih cinta kristal\n\n  Fm           Bb     G          Cm G G#   Fm          Bb  G           Cm\nKini aku terlontar ke dasar cintamu suci Kini aku mengenal akan kepastian\nCm       G#                  Fm             G\nAgungnya cintamu Hangat membakar panas membara\n\nCm                    G#              G               Cm\nMentari cintaku ini jangan dipadamkan Jika terpadam fanalah harapan\n\n  Fm             Bb G          Cm G G#    Fm          Bb  G          Cm\nKasih tunjukkan aku murni cintamu kasih Biar aku ilhamkan akan kesucian\n\nCm        G#                 Fm             G\nKasih dan cintamu Terus memancar terus membara\n\nCm              G#            G                 Cm\nJangan padamkan mentari cinta Jangan padamkan demi cinta kristal\n\nG#              Fm              G\nBawa ku pulang&hellip; Bawa ku pulang&hellip; Bawa ku pulang&hellip;&hellip;  ooohhhh\n\ncopy jer. . wakaka",
+    "updatedAt": 1798155805787
+  },
+  {
+    "id": "ug_rz_179_cw0k",
+    "title": "Kita Ditakdirkan Jatuh Cinta",
+    "artist": "Spring (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/spring-malaysia/kita-ditakdirkan-jatuh-cinta-chords-890364",
+    "content": "C         F\nKu tak tahu mengapa\n       C\nTiba-tiba sahaja\n         Dm      G           C\nDi dalam hati ini sering rindu padamu\n        Dm        G          C-G\nIngin kumeluahkan, tak berdaya\n\n        C         F\nKu tahu engkau jua\n         C\nSangat sayang padaku\n         Dm      G\nKaupun sering merindu\n        C                  Dm         G\nBila tidak bertemu ternyata kau dan aku\n         C       C-B-Am\nPendam rasa...\n\nAm                     F\nKau dan aku sudah ditakdirkan bertemu\nG                    C        C-B-Am\nDan tiba-tiba kita jatuh cinta\nAm                 F\nIni semua sudah suratan ilahi\nG                      C\nDan kita harus hadapi kenyataan\n\nF                C\nBiar... apapun terjadi\nF                C\nAku... harap engkau tabah...\nDm       G          C\nMenerimaku sebagai teman barumu\n         Dm           G          C-G\nSemoga kita saling sayang, bahagia...\n\n           C        F\nUsahlah engkau pergi\n        C\nSelagi di hatiku\n          Dm     G            C\nMasih menyayangimu, oh sayangku...\n          Dm          G          C\nBila sehari tak pandang, aku rindu...",
+    "updatedAt": 1798155805803
+  },
+  {
+    "id": "ug_rz_175_b8ir",
+    "title": "Ngopi Maszeh",
+    "artist": "Happy Asmara",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/happy-asmara/ngopi-maszeh-chords-4756091",
+    "content": "[Intro]\n\nD\nEm A D Bm\nEm A D D\n\n[Verse 1]\n\n                Em\nmumet mikir cicilan\n               A\nngopi ngopi masseh\n                D\nmumet mikir tagihan\n               Bm\nngopi ngopi masseh\n                Em\nmumet mikir cicilan\n               A\nngopi ngopi masseh\nD             Bm\n ngopi masseh\n\n[Verse 2]\n\n                 Em\nkabeh a margo gengsi\n           A\ngaya tuku iphone\n                   D\nbingung diteror pinjol\n              Bm\nsantuy wae masseh\n                Em\nmumet mikir cicilan\n               A\nngopi ngopi masseh\nD             Bm\n ngopi masseh\n\n[Chorus]\n\n                 Em\n sirah mumet pikiran ruwet\n A               D\n  golek ubetan soyo bruwet\n Bm                Em\n  akeh sitik yo di syukuri\n A                     D\nsing penting kewajibane ora keri\n\n                 Em\n sirah mumet pikiran ruwet\n A               D\n  golek ubetan soyo bruwet\n Bm                Em\n  akeh sitik yo di syukuri\n A                     D\n  sing penting kewajibane\n          D\nora keri\n\n[Solo]\n\nEm A D Bm\nEm A D Bm\n\n[Verse 2]\n\n                Em\nmumet mikir cicilan\n               A\nngopi ngopi masseh\n                D\nmumet mikir tagihan\n               Bm\nngopi ngopi masseh\n                Em\nmumet mikir cicilan\n               A\nngopi ngopi masseh\nD             Bm\n ngopi masseh\n\n[Chorus]\n\n                 Em\n sirah mumet pikiran sumpak\n A               D\n  golek ubetan soyo ruwet\n Bm                Em\n  akeh sitik yo di syukuri\n A                     D\n  sing penting kewajibane\n    D\nora keri\n\n[final]\n\n                 Em\n sirah mumet pikiran sumpek\n A               D\n  golek ubetan tansoyo ruwet\n Bm                Em\n  akeh sitik yo di syukuri\n A                     D\n  sing penting kewajibane\n   D\nora keri\nBm                Em\n  akeh sitik yo di syukuri\n A                     D\n  sing penting kewajibane\n   D\nora keri",
+    "updatedAt": 1798155805803
+  },
+  {
+    "id": "ug_rz_177_6e6b",
+    "title": "Untukmu Sayang",
+    "artist": "Febians",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/febians/untukmu-sayang-chords-1487715",
+    "content": "##PUT CAPO ON 2ND FRET##\n[INTRO]\nAm Dm G C - C/B Am\nDm G Am Am\nAm        Dm         G\nKeindahan pelangi adalah\n      C     C/B     Am\nkeindahan wajahmu sayang\n               Dm      G          Am\nyang sering bermain dimata hatiku ini\nAm          Dm         G\nkeharuman bunga kasihku\n     C      C/B    Am\nhanyalah untukmu sayang\n            Dm         G\nbagaikan pantai dan lautan\n          Am      Am C/B C\ntakkan terpisah\n[CHORUS]\nC           G        Dm          Am    Am C/B C\nkasih sayangku ini hanyalah untukmu\nC          G\nkutelah berjanji\n   F          E\nkaulah yang satu\n        F              E\ndalam hati ini untuk selamanya\n      Am\noh..sayang\n    G\nooo..ooo..\n  C    C/B    Am\nuntukmu sayang\n[SOLO]\nDm G Am Am\nAm Dm G C - C/B\nAm Dm G Am\nAm\nAm         Dm         G\nkeharuman bunga kasihku\n     C      C/B    Am\nhanyalah untukmu sayang\n            Dm         G\nbagaikan pantai dan lautan\n          Am      Am C/B C\ntakkan terpisah\nC           G        Dm          Am    Am C/B C\nkasih sayangku ini hanyalah untukmu\nC          G\nkutelah berjanji\n   F          E\nkaulah yang satu\n        F              E\ndalam hati ini untuk selamanya\n      Am\noh..sayang\n     G\nooo..ooo..\nC     C/B   Am\nuntukmu sayang\nINTERLUDE : D G Am Am Am\nchord by AZMIEY\nplease rate n comment ty",
+    "updatedAt": 1798155805804
+  },
+  {
+    "id": "ug_rz_176_000u",
+    "title": "Wind Of Change",
+    "artist": "Scorpions",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/scorpions/wind-of-change-chords-102896",
+    "content": "(NOTES)\n\n1) When a chord is followed by a !, it means that you do not strum the chord\nbut instead you play it in one quick downward motion.\n2) When a chord is followed by a *, it means that the chord has to be plucked.\nThe plucking pattern is given below.\n\n(PLUCKING PATTERN)\n\nThe plucking progression for Dm, Am and G goes like this\n\n   Dm        Am        G\ne|---1-----|---0-----|---------|\nB|-----3---|-----1---|---3-0---|\nG|-------2-|-------0-|-------0-|\nD|-0-------|---------|---------|\nA|---------|-0-------|---------|\nE|---------|---------|-3-------|\n\nOr this\n\n   Dm        Am        G\ne|---------|---------|---------|\nB|---6-----|---5-----|---3-----|\nG|-----7---|-----5---|-----4---|\nD|-------7-|-------5-|-------5-|\nA|-5-------|---------|---------|\nE|---------|-5-------|-3-------|\n\nWhistling part arranged for guitar :\n\ne|---------------------------------|\nB|------0-1-----------0--1--3-1----|\nG|---2-------------2---------------| x2\nD|---------------------------------|\nA|---------------------------------|\nE|---------------------------------|\n\n                      Dm, Am, G plucking begins here.\n                      |         &frac12;     &frac12;\ne|---------0--1-0---------------------------|\nB|---1--3-----------1-3---------------------|\nG|--------------------------2--4b----4br----|\nD|------------------------------------------|\nA|------------------------------------------|\nE|------------------------------------------|\n\n[Intro]\n\nF  Dm  F  Dm  Am   Dm*  Am*  G*  C !\n\n[Verse 1]\n\n(C)              Dm\n I follow the Moskva\n               C\n Down to Gorky Park\n                  Dm*      Am*  G*  C !\n Listening to the wind of change\n\n(C)               Dm\n An August summer night\n                  C\n Soldiers passing by\n                  Dm*      Am*  G*\n Listening to the wind of change\n\n[Interlude]\n\nF  Dm  F  Dm  Am   Dm*  Am*  G*  C !\n\n[Verse 2]\n\n(C)                   Dm\n The world is closing in\n              C\n Did you ever think\n                     Dm*          Am*    G*  C !\n That we could be so close, like brothers\n\n(C)                  Dm\n The future's in the air\n                    C\n I can feel it everywhere\n                  Dm*      Am*  G*\n Blowing with the wind of change\n\n[Chorus]\n\nC     G         Dm           G\n Take me to the magic of the moment\n      C     G\nOn a glory night\n          Dm            G             Am\nWhere the children of tomorrow dream away\n F               G         C\nIn the wind of change\n\n[Verse 3]\n\nC                 Dm\n Walking down the street\n             C\n Distant memories\n                   Dm*     Am*  G*  C !\n Are buried in the past forever\n\n(C)              Dm\n I follow the Moskva\n               C\n Down to Gorky Park\n                  Dm*      Am*  G*\n Listening to the wind of change\n\n[Chorus]\n\nC     G         Dm           G\nTake me to the magic of the moment\n      C     G\nOn a glory night\n          Dm            G                  Am\nWhere the children of tomorrow share their dreams\n      F !     G !\nWith you and me\n\nC     G         Dm           G\nTake me to the magic of the moment\n      C     G\nOn a glory night\n          Dm            G             Am\nWhere the children of tomorrow dream away\n       F !     G !\nIn the wind of change\n\n[Bridge]\n\nAm                        G\n The wind of change blows straight\n                  Am\nInto the face of time\n                           G\nLike a stormwind that will ring\n                              C\nThe freedom bell for peace of mind\n                   Dm\nLet your balalaika sing\n                        E\nWhat my guitar wants to say\n\n[Solo]\n\nF  G  E  Am  F  G  Am\n\nF  G  E  Am  Dm  E\n\n[Chorus]\n\nC     G         Dm           G\nTake me to the magic of the moment\n      C     G\nOn a glory night\n          Dm            G                  Am\nWhere the children of tomorrow share their dreams\n      F !     G !\nWith you and me\n\nC     G         Dm           G\nTake me to the magic of the moment\n      C     G\nOn a glory night\n          Dm            G             Am\nWhere the children of tomorrow dream away\n       F !     G !\nIn the wind of change\n\n[Outro]\n\nF  Dm  F  Dm  Am  Dm",
+    "updatedAt": 1798155805804
+  },
+  {
+    "id": "ug_rz_183_ohpr",
+    "title": "Oh Mat Ganja",
+    "artist": "Karirin Ikato",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=qCaX8crnUa4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/karirin-ikato/oh-mat-ganja-chords-4143913",
+    "content": "C\nAm F G\nG\n\n           C\nOh Mat ganja batang betik\n        Am\nbotol coca cola\n              F\nAmbik air separuh saja\n                  G\nKita layan sama-sama\n        C\nAmbik daun lipat lipat\n                     Am\nTarik bohsia duduk rapat rapat\n                   F\nbatang abang dah naik tegak\n                 G\nKena tangkap khalwat\n\n          C\nDapat kahwin free\n                Am\nEsok lusa jumpa tok kadi\n                  F\nAbang janji tak buat lagi\n                      G\nAbang ada anak bini\n\n   C\nHujan rintik rintik\n   Am\nnaga kepala tujuh\n   F\nPantat tersempit\n   G\nangkat kepala butuh\n    C\nKambing biri biri\n  Am\ndatang dari jawa\n  F\nKote ku berdiri\n     G\nhoi jangan ketawa\n\nC\nUlar lah lidi\nAm\nular lah sawa\nF\nKote berdiri\nG\npantat kertawa\nC\nIni lah batang\nAm\nbukan nya terung\nF\nKalau terkena\nG\nterus mengandung\nC\nBiji kelentik\nAm\nsebesar guli\nF\nKalau di jentik\nG\n terasa geli\n\nC C Am Am F F\nG G",
+    "updatedAt": 1798155806441
+  },
+  {
+    "id": "ug_rz_181_ak1o",
+    "title": "Salam Sejahtera",
+    "artist": "Samudera",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=P1pKu9W93w0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/samudera/salam-sejahtera-chords-1077478",
+    "content": "[Intro]\nF#m D F#m C#m\nD Bm Em D C#\n\n[Verse 1]\nF#m              Bm\nTiada secantik bahasa mu\nC#                 F#m\nKu gubah lalu menjadi lagu\n  D               Bm\nTidak setanding paras\n        C#          C#\nWajahmu itu menjadi rindu\n\n[Verse 2]\nF#m                    Bm\nAndainya bulan retak seribu\nC#                F#m\nBayangmu ada dimana-mana\n  D            Bm\nJika kaca berderai\n        C#             F#m   F#m\nLuka tertusuk seluruh jiwa\n\n[Pre-Chorus]\nE            A\n Kita pun diibaratkan\n       C#          F#m\nKasih suci yang bahagia\nE            A\n Aku turut merasakan\n       C#\nMahligai yang\n       D        C#    C#\nJadi nyata bersamamu\n\n[Verse 3]\nF#m                  Bm\nPertama dan kaulah selamanya\nC#                   F#m\nRiwayat yang menghikayat cinta\n  D              Bm\nKasih jangan biarkan\n          C#              F#m G#m A Bm C#\nKata yang nista membakar kita\n\n[Chorus]\n           F#m       Bm\nKata janji bukan ukuran\n          E           A\nHanya sejati dalam diri\n  D               Bm\nKuburkan aku di hatimu\n      C#             F#m    F#m\nDemi cinta sebelum mati\n\nC#       F#m         Bm\nSejauh manapun berpisah\n          E            A\nKau dihatiku dan ku sama\n  D               Bm\nDalam tidur dalam terjaga\n     C#            F#m    F#m\nKu ucapkan salam sejahtera\n\n[Solo]\nBm E A C#\nD E F#m F#m\nD Bm C# C#\n\n[Verse 3]\nF#m                    Bm\nAndainya bulan retak seribu\nC#                F#m\nBayangmu ada dimana-mana\n  D            Bm\nJika kaca berderai\n        C#             F#m   F#m\nLuka tertusuk seluruh jiwa\n\n[Pre-Chorus]\nE            A\n Kita pun diibaratkan\n       C#          F#m\nKasih suci yang bahagia\nE            A\n Aku turut merasakan\n       C#\nMahligai yang\n       D        C#    C#\nJadi nyata bersamamu\n\n[Chorus]\n           F#m       Bm\nKata janji bukan ukuran\n          E           A\nHanya sejati dalam diri\n  D               Bm\nKuburkan aku di hatimu\n      C#             F#m    F#m\nDemi cinta sebelum mati\n\nC#       F#m         Bm\nSejauh manapun berpisah\n          E            A\nKau dihatiku dan ku sama\n  D               Bm\nDalam tidur dalam terjaga\n     C#            F#m    D   F#m   D   F#m\nKu ucapkan salam sejahtera",
+    "updatedAt": 1798155806481
+  },
+  {
+    "id": "ug_rz_180_yqml",
+    "title": "Akulah Kekasihmu",
+    "artist": "AXL's",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=mPmFZXK2BIk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/axls/akulah-kekasihmu-chords-1089298",
+    "content": "Am             Dm\nItukah dia kekasih yang pernah berjanji\nG                  C            E\nMemberi cinta untukmu sepenuh hati\nDm\nIa akan menyesal suatu hari nanti\nAm\nApabila ia mengetahui\nE                       Am\nKekasihmu ini ingin kembali\n\nAm                Dm\nTahukah engkau ia tak sepadan denganmu\nG                   C           E\nWalau beribu bisik janji ia merayu\nDm\nKekasihmu ini terlalu ingin kembali\nAm\nApabila ia mengetahui\nE                                Am\nKekasihmu itu membuat kau bersedih\n\n( korus )\n    Am                   Dm\nOh kekasihmu ini akan merasa gembira\nG                         C\nAndai dapat bersama untuk selama-lama\nF                     Dm\nHanya untuk menyayangimu\nF               E\nHanya untuk bercinta lagi\nDm               G\nAndai engkau berduka\nC                Am\nAku yang pertama di sisi\nDm               E\nAndai engkau bahagia\nAm              A\nAkukan terus berdoa\nDm             G\nSemoga suatu masa\nC            Am\nPintu hatimukan terbuka\nDm\nDan kita akan kembali\nE\nBercinta lagi\n\nAm           Dm\nAku akan kembali\nG              C\nWalau jalan berliku\nAm           Dm\nKernaku kekasihmu\nE           Am\nHingga ke akhir hayat\n\n[Chorus]\n\n    Am                   Dm\nOh kekasihmu ini akan merasa gembira\nG                         C\nAndai dapat bersama untuk selama-lama\nF                     Dm\nHanya untuk menyayangimu\nF               E\nHanya untuk bercinta lagi\nDm               G\nAndai engkau berduka\nC                Am\nAku yang pertama di sisi\nDm               E\nAndai engkau bahagia\nAm              A\nAkukan terus berdoa\nDm             G\nSemoga suatu masa\nC            Am\nPintu hatimukan terbuka\nDm\nDan kita akan kembali\nE\nBercinta lagi\n\nAm           Dm\nAku akan kembali\nG              C\nWalau jalan berliku\nAm           Dm\nKernaku kekasihmu\nE           Am\nHingga ke akhir hayat\n\nAm             Dm\nItukah dia kekasih yang pernah berjanji\nG                  C            E\nMemberi cinta untukmu sepenuh hati\nDm\nIa akan menyesal suatu hari nanti\nAm\nApabila ia mengetahui\nE                       Am\nKekasihmu ini ingin kembali\n\nnnn",
+    "updatedAt": 1798155806498
+  },
+  {
+    "id": "ug_rz_182_1xpu",
+    "title": "Dik",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=oJnBNbk7lIo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/dik-chords-910259",
+    "content": "Dik by Wali\n\n[Intro]\nE\n\n[Verse 1]\nE           C#m     F#m           B\nDik, aku pinta kau akan slalu setia\nE          C#m        F#m      B\nDik, aku mohon kau slalu menemani\n     C#m  A        B\nSaat ku tengah terluka\n     C#m  A        B\nKala ku tengah gundah\n\n[Chorus]\n    C#m         A\nKu akan menjagamu\n       B           E\nDi bangun dan tidurmu\n     A      B           E  G#\nDi semua mimpi dan nyatamu\n    C#m        A\nKu akan menjagamu\n       B          E\nTuk hidup dan matiku\n     A         F#m         B\nTak ingin, tak ingin kau rapuh\n\n[Verse 2]\nE              C#m       F#m         B\nDik, jangan engkau pergi tinggalkan aku\nE           C#m      F#m           B\nDik, ingin aku cinta dan cinta slalu\n     C#m    A      B\nSaat kau tengah terluka\n     C#m    A      B\nKala kau tengah gundah\n\n[Interlude]\n C#m A B B 2x\n\n[Chorus]\n     C#m        A\nKau akan menjagaku\n       B           E\nDi bangun dan tidurku\n      A     B           E  G#\nDi semua mimpi dan nyataku\n     C#m        A\nKau akan menjagaku\n       B          E\nTuk hidup dan matiku\n      A        F#m         B\nTak ingin, tak ingin kau rapuh\n\n[Outro]\nC#m A B E A B E G#\n\nC#m A B E A F#m B",
+    "updatedAt": 1798155806517
+  },
+  {
+    "id": "ug_rz_184_dcvd",
+    "title": "Bukan Ku Tak Sudi",
+    "artist": "Saleem (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=cQLbKBu9vlY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/saleem-malaysia/bukan-ku-tak-sudi-chords-1478872",
+    "content": "Saleem Iklim - Bukan Aku Tak Sudi\n\n[Intro]\nBb C A7sus4 A7/C#\nDm Bb A7sus4 A7\nDm A7sus4 A7\n\nDm             Gm7   C             F\nKu anggapkan semalam satu kenangan suram\n  Bb    A7        Bb       A7\nBila cinta kita putus di jalan\nDm            Gm7  C            F\nKu harapkan impian menjadi kenyataan\n  Bb  A7sus4 A7  Dm\nNamun aku    kecewa\n\n     Bb                   C\nMudahnya waktu melafazkan janji\n       A7               Dm\nEngkau dan aku berdua serupa\n    Bb                   C          Dm\nRupanya mentah didalam mainan percintaan\n     Bb                    C\nTelahpun ku bentangkan segalanya\n     A7                Dm\nMencari entah dimana silapnya\n      Bb  A7             Dm\nJelas asmara kecundang jua\n\n               Dm   Gm7\nBukan ku tak sudi kasih\n             C            F\nUntuk bersamamu bercita lagi\n       A7       Dm         Bb       A7\nKerana antara kita tidak sehaluan lagi\n            Dm   Gm7               C             F\nMaafkan diriku sayang menolak cintamu untu kali ini\n  A7          Dm              Bb             A7sus4      A7\nWalaupun ku tahu bersungguh benar hasrat hatimu\n\n[solo]\nGm7 Asus4 Dm Bb Gm7 A7sus4 Dm",
+    "updatedAt": 1798155806621
+  },
+  {
+    "id": "ug_rz_189_qoes",
+    "title": "Sing",
+    "artist": "Travis",
+    "key": "",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/travis/sing-chords-1334",
+    "content": "[Intro]\n\nThis is just to show you the pattern,\neach chord is played about 8 times.\n           Em      Am               Em\ne|--0----------------------------------------|\nB|---0-------------1-1-1-1--1-1-1-1----------|\nG|----0----0-0-0-0-2-2-2-2--2-2-2-2-0-0-0-0--|\nD|-----2---2-2-2-2-2-2-2-2--2-2-2-2-2-2-2-2--| x2\nA|------2--2-2-2-2-0-0-0-0--0-0-0-0-2-2-2-2--|\nE|-------0-0-0-0-0------------------0-0-0-0--|\n\n[Verse 1]\n\nEm                          Am7\nBaby, you've been going so crazy\nAm7                        Em\nLately nothing seems to be going right\nEm                            Am7\nSo low, why'd you have to get so low?\nAm7                                   Em\nYou're so, you've been waiting in the sun too long\n\n[Chorus]\n\n        G      D    Am     Am                 G\nIf you sing, siinnnggg,    sing, sing, sing, sing\n                   G   D             Am\nFor the love you bring won't mean a thing\n            Am                G\nUnless you sing, sing, sing, sing\n\n[Verse 2]\n\nEm                         Am7\nColder, crying over your shoulder\nAm7                                 Em\nHold her, and tell her everything's gonna be fine\nEm                            Am7\nSurely, you've been going too early\nAm7                              Em\nHurry, 'cause no one's gonna be stopped\n\nNow, now, now, now, now\n\n[Chorus]\n\n        G      D   Am     Am                 G\nIf you siiiiiiinnnggg,    sing, sing, sing, sing\n                 G     D             Am\nFor the love you bring won't mean a thing\n            Am                G\nUnless you sing, sing, sing, sing\n\n[Instrumental]\n\n| G  D  | Am   | Am   | G    |\n\n| G  D  | Am   | Am   | G    |\n\n[Verse 3]\n\nEm                               Am7\nBaby, there's something going on   today\n          Em                                    Am7\nBut I say   nothing, nothing, nothing, nothing\n  Em\nSo, now, now, now, now, now\n\n[Chorus]\n\n        G      D    Am     Am                 G\nIf you siiiiiiiinnnggg,    sing, sing, sing, sing\n                 G     D             Am\nFor the love you bring won't mean a thing\n            Am                G\nUnless you sing, sing, sing, sing\n\n         G      D    Am       Am                 G\nOh baby, sing,  siinnnggg,    sing, sing, sing, sing\n                 G      D             Am\nFor the love you bring won't mean a thing\n            Am              G\nUnless you sing, sing sing sing",
+    "updatedAt": 1798155808806
+  },
+  {
+    "id": "ug_rz_186_qqay",
+    "title": "Suka Sama Kamu",
+    "artist": "D'Bagindas",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dbagindas/suka-sama-kamu-chords-1950725",
+    "content": "[Intro]\nF#m\nF#m Bm 3x F#m\n\n          F#m                  Bm\nHatiku berkata ingin katakan cinta\n            E                 A\nNamun aku malu untuk mengawalinya\n\n             F#m                 Bm\nJantungku berdebar saat kau menatapku\n               E                A\nJadi salah tingkah bicara sama kamu\n\n       D                  Bm\nBibir ku terbungkam melihat senyummu\n      C#\nAku tak kuasa saat di depanmu\n\n      D                      A\nSebenarnya aku ingin mengungkapkan rasa\n      Bm              F#m\nTapi mengapa aku selalu tak bisa\n     D               A\nBagaimana caranya agar dirimu\n     Bm             C#\nbisa tahu Kalau aku suka, suka, suka\n          F#m\nsuka sama kamu\n\n[Instrumental]\nF#m Bm 3x F#m\n\n             F#m                 Bm\nJantungku berdebar saat kau menatapku\n              E                 A\nJadi salah tingkah bicara sama kamu\n\n       D                  Bm\nBibir ku terbungkam melihat senyummu\n      C#\nAku tak kuasa saat di depanmu\n\n      D                      A\nSebenarnya aku ingin mengungkapkan rasa\n      Bm              F#m\nTapi mengapa aku selalu tak bisa\n     D               A\nBagaimana caranya agar dirimu\n     Bm             C#\nbisa tahu Kalau aku suka, suka, suka\n          F#m\nsuka sama kamu\n\n[Solo]\nD A Bm F#m\nD A Bm C#\n\n      D                      A\nSebenarnya aku ingin mengungkapkan rasa\n      Bm              F#m\nTapi mengapa aku selalu tak bisa\n     D               A\nBagaimana caranya agar dirimu\n     Bm             C#\nbisa tahu Kalau aku suka, suka, suka\n\n      D                      A\nSebenarnya aku ingin mengungkapkan rasa\n      Bm              F#m\nTapi mengapa aku selalu tak bisa\n     D               A\nBagaimana caranya agar dirimu\n     Bm             C#\nbisa tahu Kalau aku suka, suka, suka\n          F#m\nsuka sama kamu\n\n[Ending]\nF#m Bm 3x F#m",
+    "updatedAt": 1798155808806
+  },
+  {
+    "id": "ug_rz_188_vhti",
+    "title": "Titian Hasrat",
+    "artist": "Samudera",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/samudera/titian-hasrat-chords-1877396",
+    "content": "[Verse 1]\nEm         D\nKita bagai merpati,\nC              G\nYang sering beriringan,\nAm        Em           B\nMenuju ke syurgawi pelangi\n\n[Verse 2]\nEm         D\nKita mengumpul hasrat,\nC           G\nTiada henti-hentinya,\nAm         Em\nMencari persinggahan,\nB        Em\nBina istana\n\n[Bridge]\nAm           D          G       Em\nNamun ku tak berdaya membina cinta,\nAm            C                  B\nSyurgawi yang dicari dilanda gelita,\nAm         D          G      Em\nGugurlah harapanku bersama hujan,\nAm        D       B\nBagai ada sesuatu cinta terhalang\n\n[Chorus]\nEm              Am\nDimanakah kau sayang di mana,\nD                 G        B\nJika hilang ku nanti kembali,\nEm             Am\nAndai duka dimana khabarmu,\n  B            C\nJika bahgia,apalah ertinya,\n     B                  Em\nKu menunggu...dan menunggu\n\nEm         D          C      G\ntitian hasrat cinta,antara kita,\nAm         Em        B          Em\nLebur dipersinggahan,sebuah harapan.",
+    "updatedAt": 1798155808807
+  },
+  {
+    "id": "ug_rz_185_aik0",
+    "title": "Linting Daun",
+    "artist": "Jovita Aurel",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jovita-aurel/linting-daun-chords-4215229",
+    "content": "[Intro]\nD D D D\nD D G D\nA G A D\n\n         D\nLinting daun labat sangat\n         D\nLambat laun goyang-goyang\n         G                  D\nBikin manyon buat ati makin bimbang\n      A          G        A       D\nTawa canda mati rasa ngomong sendirian\n\n         D                      D\nLinting daun suntik tangan hirup asap obat ditelan\n         G           D\nIngin terbang melihat bintang\n     A          G        A          D\nOver dosis rumah sakit nyawa pun melayang\n\n[Instrumental]\nD D D D\nD D G D\nA G A D\n\n D\nLinting daun labat sangat\n         D\nLambat laun goyang-goyang\n         G                  D\nBikin manyon buat ati makin bimbang\n        A          G        A       D\nTawa canda mati rasa ngomong sendirian\n\n         D                      D\nLinting daun suntik tangan hirup asap obat ditelan\n         G           D\nIngin terbang melihat bintang\n     A          G        A          D\nOver dosis rumah sakit nyawa pun melayang\n\n[Instrumental]\nD D D D\nD D G D\nA G A D\n\n D\nLinting daun labat sangat\n         D\nLambat laun goyang-goyang\n         G                  D\nBikin manyon buat ati makin bimbang\n      A          G        A       D\nTawa canda mati rasa ngomong sendirian\n\n         D                      D\nLinting daun suntik tangan hirup asap obat ditelan\n         G           D\nIngin terbang melihat bintang\n     A          G        A          D\nOver dosis rumah sakit nyawa pun melayang",
+    "updatedAt": 1798155808807
+  },
+  {
+    "id": "ug_rz_187_d51z",
+    "title": "Jomblo Happy",
+    "artist": "Gamma1",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/gamma1/jomblo-happy-chords-1836960",
+    "content": "Gamma1 &ndash; Jomblo Happy\n\n[Intro]\n\nEm  C  G  D\nEm  C  D  D\nEm  C  D  D\n\n[Verse]\n\nEm                           C\n sedikit pun ku tak merasa malu\n                         G\ntanpa ada kekasih di hatiku\n                             D\nbukan berarti ku tak punya rasa\n                  D\nuntuk menjalin cinta, huwoo..\n\nEm                          C\n ku tak pernah merasa kesepian\n                          G\natau mengangap sebuah cobaan\n                             D\nhidup ku ini penuh dengan cinta\n                  D\ndan ku sangat bahagia\n\n[Chorus]\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n                   D\nbukan karna tak mampu\n               D\nuntuk cari kekasih\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n               D\nbiar ku bisa bebas\n                 D\nterbang kesana sini\n\n[Interlude]\n\nEm  C  D  D\nEm  C  D  D\n\n[Verse]\n\nEm                            C\n aku masih ingin terbang ke bulan\n                             G\ndan memeluk semua bintang-bintang\n                           D\naku masih ingin terus berjalan\n             D\ntanpa ada ikatan, huwoo..\n\nEm                          C\n takkan ku biarkan rasa kecewa\n                              G\nmembuat ku diam dan tak bersuara\n                          D\nku yakin di suatu saat nanti\n             D\nada cinta abadi\n\n[Chorus]\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n                   D\nbukan karna tak mampu\n               D\nuntuk cari kekasih\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n               D\nbiar ku bisa bebas\n                 D\nterbang kesana sini\n\n[Interlude]\n\nEm  C  D  D\nEm  C  D  D\nEm  C  D  D\n\nEm   C   D         D\njom..blo happy, happy\n\n[Chorus]\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n                   D\nbukan karna tak mampu\n               D\nuntuk cari kekasih\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n               D\nbiar ku bisa bebas\n                 D\nterbang kesana sini\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n                   D\nbukan karna tak mampu\n               D\nuntuk cari kekasih\n\n          Em\njomblo happy\n                 C\nmemang pilihan hati\n               D\nbiar ku bisa bebas\n                 D\nterbang kesana sini\n\n          Em\njomblo happy..",
+    "updatedAt": 1798155808807
+  },
+  {
+    "id": "ug_rz_193_8386",
+    "title": "Come On Eileen",
+    "artist": "Dexys Midnight Runners",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dexys-midnight-runners/come-on-eileen-chords-67001",
+    "content": "[Intro]\n|F   C   |F7   Bb |Bbm  F  |C       |  x2\n|C       |Em      |F       |C   G   |  x2\n\n[Verse 1]\nC                Em\nPoor old Johnny Ray\n        F                          C                 G\nSounded sad upon the radio moved a million hearts in mono\nC            Em\n Our mothers cried\nF                             C        G\nSang along, who'd blame them\nC                               Em\nYou're grown (you're grown up), so grown (so grown up)\nF                             C        G\nNow I must say more than ever            (come on Eileen)\nC           Em            F\nToora-loora-toora-loo-rye-aye\n           C                  G\nand we can sing just like our fathers\n\n[Fill]\n|G  Gsus2  G  Gsus2  |G Gsus2   G  Gsus2  |\n\n[Chorus]\nD                    A\nCome on Eileen oh, I swear (well he means)\n        Em              G      A\nat this moment you mean everything\n     D                     A\nWith you in that dress, my thoughts (I confess)\n         Em             G     A\nverge on dirty, ah come on Eileen\n\n[Instrumental]\n|A       |A       |\n|C       |Em      |F       |C   G   |\n\n[Verse 2]\nC                  Em\nThese people round here\n            F\nwear beaten-down eyes sunk in smoke-dried faces,\n      C                    G\nso resigned to what their fate is\n    C                    Em\nbut not us (no never) no not us (no never)\nF                                C       G\nwe are far too young and clever            (remember)\nC           Em            F\nToora-loora-toora-loo-rye-aye\n             C                G\nEileen, I'll hum this tune forever\n\n[Fill]\n|G  Gsus2  G  Gsus2  |G Gsus2   G  Gsus2  |\n\n[Chorus]\nD                     A\nCome on, Eileen, oh I swear (well he means)\n        Em                 G     A\nAh come on, let's take off everything\n     D                   A\nThat pretty red dress, Eileen (tell him yes)\n         Em                  G     A\nAh, come on, let's, ah, come on, Eileen\n     D                   A\nThat pretty red dress, Eileen (tell him yes)\n         Em                  G     A\nAh, come on, let's, ah, come on, Eileen\nD\nPlease...\n(half-speed, getting gradually faster)\n\n[Chorus]\nD                              F#m\n (Come on, Eileen, too-loo rye-aye, come on)\n                     G                                      D       A\n(Eileen, too-loo rye-aye, toora, toora-too-loora)\n                     Now you have grown, now you have shown, oh, Eileen\nD                                                  F#m\n        (Come on, Eileen, too-loo rye-aye, come on)\nCome on, Eileen, these things they are real, and I know\n                    G                               D                       A\n(Eileen, too-loo rye-aye, toora, toora-too-loora)\n   how you feel       Now I must say more than ever, things round here have changed\nD                              F#m                                 G                            D     A\n (Come on, Eileen, too-loo rye-aye, come on)  (Eileen, too-loo rye-aye, toora, toora-too-loora)\nToo-ra             loo-ra      too-ra                      loo-rye-aye\n\n[Chorus]\nD                    A\nCome on Eileen oh, I swear (well he means)\n        Em              G      A\nat this moment you mean everything\n     D                     A\nWith you in that dress, my thoughts (I confess)\n         Em             G     A\nverge on dirty, ah come on Eileen\n\n(fading out)",
+    "updatedAt": 1798155810675
+  },
+  {
+    "id": "ug_rz_192_66jj",
+    "title": "Saiful Apek - Aspalela",
+    "artist": "Misc Unsigned Bands",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-unsigned-bands/saiful-apek-aspalela-chords-632032",
+    "content": "Title    : Aspalela\nArtist   : Saiful Apek\nChord by : Shah Ruud Deen / m27d_morning@yahoo.com\nTuning   : Standard\n\nG                                D\nIngat tak lagi janji kita dulu aspalela\nD                                    G\nKau dan aku akan bersama sampai ke akhir jua\nG                                    C\nTapi sayang janji itu dirampas orang ketiga\nAm       G           D         G\nOh aspalela jangan buat ku kecewa\n\nC/o\n\nG        D                  G\nSampai hati kau pergi kepadanya\n        D                   G\nMakan hati ku bila kau berkata\n        D                    G\nPatah hati dengan hubungan kita\n         D          G\nHancur hatiku aspalela\n\nG                                    D\nTerpisah kerna terpaksa akur desakan keluarga\nD                              G\nKu sedar bukan kehendakmu tapi apakan daya\nG                              C\nAdakah lagi harapan kita untuk bersama\nAm       G         D              G\nOh aspalela apa syarat pun ku terima\n\nRepeat C/o\n\n    D               G\nOh..oh..lela lela lela.. (4x)\n\n[Bridge]\n\nG   G   G   G   D   D   D   D   G\n\nG                                 C\nOh adakah lagi peluang kita untuk bersama\nAm       G             D           G\nOh aspalela jangan tinggalkan ku sayang\n\nRepeat C/o\n\n       D               G\nLela lela..lela lela lela.. (3x)\n       D        G\nLela lela aspalela&hellip;.\n\nEnjoy the song and happy playing!!!",
+    "updatedAt": 1798155810676
+  },
+  {
+    "id": "ug_rz_190_mx6p",
+    "title": "Janji Kita",
+    "artist": "Spin (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/spin-malaysia/janji-kita-chords-3077288",
+    "content": "[Verse]\n\nFm       Cm\nManakan sama\nG            Cm\nDikau yang kucinta\nFm               Cm\nAndainya dibandingkan\n  G             Cm\nSegala rasa di jiwa\n\nFm              Cm\nJikalau kau mengerti\n   G             Cm\nApa yang aku fikirkan\n  Fm              Cm\nPastinya kau lontarkan\n        G        Cm\nSegala rasa curiga\n\n[Chorus]\n\n Cm           Fm\nSetelah gerimis kau kutunggu\n  G                     Cm\nSegaris pelangi yang kurindu\n        G#              G\nItulah saat terpaterinya\n       Cm\nJanji kita\n\n Cm                    Fm\nSetelah bulan pulang beradu\n   G                  Cm\nMentari pula menyusul lalu\n          G#          G\nItulah saat terpaterinya\n        Cm\nJanji kita\n\n Fm         Cm\nManakan sama\n   G            Cm\nDikau yang kucinta\n  Fm              Cm\nAndainya dinilaikan\n          G      Cm\nSegala emas permata\n\n Fm               Cm\nJikalau kau mengerti\n       G         Cm\nApa yang aku fikirkan\n    Fm             Cm\nPastinya kau hargai\n         G      Cm\nKenangan kita berdua\n\n  Fm                       Cm\nSesungguhnya ku takkan berdaya\n     G                        Cm\nMenghadapi rintangan tanpa dirimu\n Fm                         Cm\nSesungguhnya ku takkan bermimpi\n   G                        Cm\nMenikmati cintamu tanpa kau disisi\n\nFm       Cm\nManakan sama\nG            Cm\nDikau yang kucinta\nFm             Cm\nDengan segala rasa\nG           Cm\nItulah janji kita",
+    "updatedAt": 1798155810676
+  },
+  {
+    "id": "ug_rz_191_s5k7",
+    "title": "Ayang",
+    "artist": "Nabila Maharani",
+    "key": "B",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nabila-maharani/ayang-chords-4397768",
+    "content": "[Intro]\nB G#m C#m F#\nB G#m E F#\n\n[Verse]\n B                 G#m\nayang kapan kamu pulang\n       C#m               F#\npikiranku selalu terbang melayang\n    D#m              G#\ntak pernah ada kabar darimu\n  C#m             F#\nwalau kutahu kamu online melulu\n\n  B             G#m\nkatamu ini cuma seminggu\n  C#m                F#\ntapi rasanya seperti sewindu\n   D#m              G#\nternyata sulit ku jauh darimu\n   C#m                F#\ntanpa genit dan manja-manja denganmu\n\n[Chorus]\n              E              F#\npeluklah tubuhku kecup keningku\n              D#m               G#m\ntenangkan hatiku yang merindukanmu\n         C#m             F#\naku tak ingin kau tinggalkanku\n        B\nsendiri lagi\n\nB7            E            F#\nlekaslah kembali usirlah sepi\n              D#m              G#m\nyang ada di hati selama kau pergi\n           C#m      F#      B\nyang aku mau cuma kamu saat ini..\n\n[Bridge]\nB G#m C#m F#\nB G#m E F#\n\n  B             G#m\nkatamu ini cuma seminggu\n  C#m                F#\ntapi rasanya seperti sewindu\n   D#m              G#\nternyata sulit ku jauh darimu\n   C#m                F#\ntanpa genit dan manja-manja denganmu\n\n[Chorus]\n              E              F#\npeluklah tubuhku kecup keningku\n              D#m               G#m\ntenangkan hatiku yang merindukanmu\n         C#m             F#\naku tak ingin kau tinggalkanku\n        B\nsendiri lagi\n\nB7            E            F#\nlekaslah kembali usirlah sepi\n              D#m              G#m\nyang ada di hati selama kau pergi\n           C#m      F#      B\nyang aku mau cuma kamu saat ini\n\n[Bridge]\nB G#m C#m F#\nB  G#m C#m F# E F#\n\n[Chorus]\n              E              F#\npeluklah tubuhku kecup keningku\n              D#m               G#m\ntenangkan hatiku yang merindukanmu\n         C#m             F#\naku tak ingin kau tinggalkanku\n        B\nsendiri lagi\n\nB7            E            F#\nlekaslah kembali usirlah sepi\n              D#m              G#m\nyang ada di hati selama kau pergi\n           C#m      F#       B   G#m\nyang aku mau cuma kamu saat ini\n           C#m      F#       B   G#m\nyang aku mau cuma kamu saat ini\n           C#m      F#       B\nyang aku mau cuma kamu saat ini",
+    "updatedAt": 1798155810677
+  },
+  {
+    "id": "ug_rz_194_bkzo",
+    "title": "Takdir Dan Waktu",
+    "artist": "Mega (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/mega-malaysia/takdir-dan-waktu-chords-1506695",
+    "content": "MEGA - Takdir Dan Waktu\n\nCHORD CADANGAN (key chord: Am)\n\n          EADGBE\nAm      : X02210\nDm      : XX0231\nE       : 022100\nG       : 320001\n\n     Am         E\n   Tidak kutahu mengapakah\n   Dm           Am\n   Sepinya melanda hatiku\n   E              Am\n   Dan bukannya kemahuanku\n     E            Am\n   Datangnya sendiri\n\n     Am         E\n   Tidak kutahu mengapakah\n   Dm            Am\n   Pilunya dipinggir hatiku\n   E            Am\n   Dan kucuba untuk mengusir\n     E           Am\n   Tapi tak berdaya\n\n           E              Am\n   Lalu terbuka gerbang hatiku\n             Dm              Am\n   Menyambut rindu datang bertemu\n         E\n   Aku gelisah\n\n     Am               Dm\n   Kini rinduku menjemput cinta\n        G                 Am\n   Yang ditakdirkan denganmu sayang\n      Am              Dm\n   Bukan pintaku atau mahumu\nE\n   Semuanya suratanNya\n\n             Am            Dm\n   Tapi mengapakah kau sekadar waktu\n      G                    Am\n   Cinta yang datang cepat berlalu\n      Am               Dm\n   Pergimu sayang bersama cinta\nE           Am             E\n   Tercalar pedih di dalam dada\n          Am\n   Aku tersiksa\n\n    Am           E\n   Aku terdiam kaku menahan\n   Dm          Am\n   Bisanya menikam kalbuku\n     E              Am\n   Separuh nyawa ku pandang wajah\n   E          Am\n   Di depan kaca\n\n            E              Am\n   Tutup kembali gerbang hatiku\n            Dm             Am\n   Tidak bermaya langkah kakiku\n           E\n   Di saat ini\n\n     Am                Dm\n   Tidak kusangka jadi begini\n      G              Am\n   Terpisah jua kita akhirnya\n    Am               Dm\n   Aku sendiri tidak mengerti\nE\n   Sungguh pilu di hatiku\n\n             Am            Dm\n   Untuk melepaskanmu demi kerana\n      G                    Am\n   Ku masih sayang, sayang padamu\n      Am                 Dm\n   Terbangkit resah di dalam kalbu\nE               Am\n   Terhimpun rindu sayang\n         Dm\n   Tidak kusangka\n      G              Am\n   Terpisah jua kita akhirnya\n    Am               Dm\n   Aku sendiri tidak mengerti\nE\n   Luka cintaku...",
+    "updatedAt": 1798155810677
+  },
+  {
+    "id": "ug_rz_198_sjkq",
+    "title": "Pesanan Buat Kekasih",
+    "artist": "Spring (Malaysia)",
+    "key": "Cm",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=-2UG4l-EwMo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/spring-malaysia/pesanan-buat-kekasih-chords-1085113",
+    "content": "[Intro]\nAm Dm G C\nAm Dm E Am\nE\n\n[Verse 1]\nAm                 Dm\nSewaktu kau melangkah\nG                 C\nMeninggalkan diriku\nF                 Dm\nSebaknya rasa di dalam dadaku\n   E\nMenahan titis air mata\n\nAm              Dm\nIngin aku berpesan\nG             C\nKepadamu kekasih\nF                 Dm\nSekiranya engkau merinduiku\n   E               Am\nHubungilah aku di sini\n\n[Pre-Chorus]\nDm           G\nJika ada kesilapanku\n  C               F\nMaafkanlah diriku oh sayang\n    Bb             E\nDan izinkan aku bertanya\n               Am\nMengapa kau berubah hati\n\n  Dm                G\nKiranya kau ada penggantiku\n  C                F\nTetapi hidupmu tak bahagia\n  Bb            Bb\nRelaku memaafkanmu\n               E\nDan menerimamu sayang\n\n[Chorus]\n  Am                Dm\nWalaupun hatiku kau lukai\n  G             C\nNamunku masih menyayangi\n  F               Dm\nKerna sehingga waktu ini\n  E\nCintaku masih untukmu\n\n    Am                Dm\nOh sayang di mana kau berada\n  G               C\nJanganlah kau lupakan aku\n  F             Dm\nIngat aku walau sesaat\n  E                   Am\nSeorang insan yang terluka\n\nAm\n\n[Verse 2]\nAm              Dm\nIngin aku berpesan\nG             C\nKepadamu kekasih\nF               Dm\nKiranya engkau resah dan tak lena\n E                  Am\nItulah hembusan rinduku\n\nAm\n\n[Solo]\nAm F Am E\nF Dm E Am\nAm\n\n[Pre-Chorus]\nDm           G\nJika ada kesilapanku\n  C               F\nMaafkanlah diriku oh sayang\n    Bb             E\nDan izinkan aku bertanya\n               Am\nMengapa kau berubah hati\n\n  Dm                G\nKiranya kau ada penggantiku\n  C                F\nTetapi hidupmu tak bahagia\n  Bb            Bb\nRelaku memaafkanmu\n               E\nDan menerimamu sayang\n\n[Chorus]\n  Am                Dm\nWalaupun hatiku kau lukai\n  G             C\nNamunku masih menyayangi\n  F               Dm\nKerna sehingga waktu ini\n  E\nCintaku masih untukmu\n\n    Am                Dm\nOh sayang di mana kau berada\n  G               C\nJanganlah kau lupakan aku\n  F             Dm\nIngat aku walau sesaat\n  E                   Am\nSeorang insan yang terluka\n\n[Outro]\nE F Dm Am\nAm",
+    "updatedAt": 1798155811360
+  },
+  {
+    "id": "ug_rz_196_7smn",
+    "title": "Sekelip Mata Kau Berubah",
+    "artist": "Lestari",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=yv4xIBFmKL8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lestari/sekelip-mata-kau-berubah-chords-1904862",
+    "content": "[Intro]\n\nF#m   Bm   C#   Bb\n\n[Verse 1]\n\nBm\nSyahdunya ku rasa di saat ini\n                  Em\nSuasana sepi membisu\nA                                   D\nTersentuh hatiku dibuai kenangan lalu\nF#                       Bm\nIngin kuluahkan hasrat di hatiku\nG         F#\nSudikah mendengarnya\n\n[Verse 2]\n\nBm\nSebenarnya engkau masih ku sayang\n                       Em\nBiarpun tak dapat bersama\nA                                   D\nKau masih kurindu seperti waktu dahulu\n  F#                            Bm\nAku mengharap agar engkau mengerti\n G        F#  Bm\nCurahan rasa ini\n\n[Pre chorus]\n\nB  A      Em                 A\n Jika engkau sedang hidup bahagia\n    D                G\nJangan kau lupakan diriku\n      Em             F#\nYang terdampar kesepian\n         G\nKu dilambung ombak rindu\n     Em                  F#\nYang hanyut dalam kelemasan\n\nB Bm F#  Em                A\n  Mengapakah aku masih menunggu\n     D               G\nDan masih menagih kasihmu\n    F#                  G\nDirimu di mana... cuma aku yang terus\n   F#                   B\nSabar menantimu tanpa jemu\n\n[Solo]\n\nG   Am   F#\n\n[Chorus]\n\nB                      Em\n Dulu kau menumpang kasih\n       A           D\nLalu kuberimu harapan\nD                   F#\nSekelip mata kau berubah\nG                Em                F#\nOoo... begitulah lumrahnya percintaan\n\n[Solo 2]\n\nBm  Em  Bm\nF#m   G  A  Bm  A  Bm\nG  A   Bm\n\n[Pre chorus]\n\nB  A      Em                 A\n Jika engkau sedang hidup bahagia\n    D                G\nJangan kau lupakan diriku\n      Em             F#\nYang terdampar kesepian\n         G\nKu dilambung ombak rindu\n     Em                  F#\nYang hanyut dalam kelemasan\n\nB Bm F#  Em                A\n  Mengapakah aku masih menunggu\n     D               G\nDan masih menagih kasihmu\n    F#                  G\nDirimu di mana... cuma aku yang terus\n   F#                   B\nSabar menantimu tanpa jemu\n\n[Chorus]\n\nB                      Em\n Dulu kau menumpang kasih\n       A           D\nLalu kuberimu harapan\nD                   F#\nSekelip mata kau berubah\nG                Em                F#\nOoo... begitulah lumrahnya percintaan\n\n[Last Verse]\n\nBm                    Em\nUhuhuhuhuhu uhuhuhuhu\nA                                  D   F#  Bm\nTersentuh hatiku dibuai kenangan lalu\n G        F#                        Bm\nOh mudahnya... Kau berubah",
+    "updatedAt": 1798155811370
+  },
+  {
+    "id": "ug_rz_195_7p4u",
+    "title": "Memburu Rindu",
+    "artist": "Hattan",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=gQrxVsX9Kwk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/hattan/memburu-rindu-chords-948818",
+    "content": "[Intro]\n* Tak sure sangat about intro chords nih. Maybe salah, maybe betul.\nAm / Dm - G / C - F / Dm / Dm /\nAm - G / C - F /\n\n[Verse 1]\n      Am               Dm\nKemanakah hatimu kala aku\n     E          Am       F        Dm\nMenanti kata cinta mengalir air mata\n     E      Am\nKala sepi tiba\n\n[Verse 2]\n      Am                    Dm\nTerasakah langkahku makin laju\n      E             Am     F           Dm\nMelangkah batas rindu dan aku pun memburu\n     E          Am\nMentari yang jauh\n\n[Pre-Chorus]\n    Dm       G     Am\nBerikanlah masa untukku\n      Dm          G     Am\nMendendang kasih dalam syahdu\n      Dm    G     C     F  Dm\nTidak terhenti pilu di dadaku\n         E\nTerlepas bayangmu\n\n* Ulang Verse 2\n\n[Chorus]\n           F         Dm        F              Am\nKu genggam angin semalam ku simpan jadi nyanyian\n     F            Am               E        Am - B / (terus sambung interlude)\nKu peluk bayang hitamku menjadi kamus mimpiku\n\n[Interlude]\nC - Dm / E /\n\nGuitar Solo\nDm - G / C - F / Dm - E / Am /\nAm / Am / Dm / E / Am /\nF / G / Am / Am //\n\n* Ulang Pre-Chorus, Verse 2 dan Chorus 3x\n* Abaikan chord B apabila chorus diulang.",
+    "updatedAt": 1798155811373
+  },
+  {
+    "id": "ug_rz_199_vl4i",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "key": "F",
+    "capo": "5 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=VV1XWJN3nJo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/natalie-imbruglia/torn-chords-989199",
+    "content": "[Intro]\nC Csus4 C Csus2\n\n[Verse 1]\nC                                      Em\nI thought I saw a man brought to life\n                                         F\nHe was warm, he came around like he was dignified\n                 F\nHe showed me what it was to cry\nC                                       Em\nWell you couldn't be that man I adored\n                  Em\nYou don't seem to know\n                             F\nDon't seem to care what your heart is for\n            F\nBut I don't know him anymore\n\n[Pre-Chorus 1]\n        Am\nThere's nothing where he used to lie\nG\n  My conversation has run dry\nEm\n  That's what's going on\nG\n  Nothing's fine\n     C\nI'm torn\n\n[Chorus 1]\n(C)                  G                Am\nI'm all out of faith, this is how I feel\n                  F                           C\nI'm cold and I am shamed, lying naked on the floor\n               G                        Am\nIllusion never changed, into something real\n                   F                              C\nI'm wide awake and I can see, the perfect sky is torn\n                 G                  Am  (G)  F\nYou're a little late, I'm already torn\n\n[Verse 2]\nC                                    Em\nSo I guess the fortune teller's right\n                                                    F\nI should have seen just what was there and not some holy light\n             F\nBut you crawl beneath my veins and now\n\n[Pre-Chorus 2]\nAm\nI don't care, I have no luck\nG\n  I don't miss it all that much\nEm\n  There's just so many things\nG\n  That I can't touch\n     C\nI'm torn\n\n[Chorus 2]\n(C)                 G                 Am\nI'm all out of faith, this is how I feel\n                  F                           C\nI'm cold and I am shamed, lying naked on the floor\n               G                        Am\nIllusion never changed, into something real\n                  F                              C\nI'm wide awake and I can see, the perfect sky is torn\n                 G                  Am  (G)  F\nYou're a little late, I'm already torn\n\n[Bridge]\n  Am  (G)  F        Am            C         G\nTorn...             Ooooh...  Hoo ooooh...  Ooooh\n\n[Pre-Chorus 3]\nAm\nThere's nothing where he used to lie\nG\n  My inspiration has run dry\nEm\n  That's what's going on\nG\n  Nothing's right\n     C\nI'm torn\n\n[Chorus 3]\n(C)                 G                Am\nI'm all out of faith, this is how I feel\n                  F                          C\nI'm cold and I am shamed, lying naked on the floor\n                  G                     Am\nIllusion never changed, into something real\n                   F                              C\nI'm wide awake and I can see, the perfect sky is torn\n                    G                Am\nI'm all out of faith, this is how I feel\n                  F                              C\nI'm cold and I am shamed, bound and broken on the floor\n                 G                  Am  (G)  F\nYou're a little late, I'm already torn\n\n[Outro]\nAm   G\nTorn...\nAm\nOoh...\n\n[Solo]\nC  G  Am  F\n(fade out)",
+    "updatedAt": 1798155811420
+  },
+  {
+    "id": "ug_rz_197_fjsb",
+    "title": "Seperti Dulu",
+    "artist": "Exists",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=mW2quYK8oL8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/exists/seperti-dulu-chords-3234266",
+    "content": "Am\n\nAm Dm\nSelalu ku mengharapkan\nG&nbsp;C\nKau akan segera pulang\nF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B\nKau baik seperti dulu\nE\nMenghapuskan rindu yang\nAm\nYang Sering menghantuiku\n\nDm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G\nSemenjak kau datang\nC &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F\nDi hatiku sayang\nDm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E &nbsp;&nbsp;&nbsp;&nbsp;A\nSemua resahku hilang\nDm &nbsp;&nbsp;&nbsp;&nbsp;G\nDiriku bukanlah\nC &nbsp;&nbsp;&nbsp;&nbsp;F\nSeorang yang mudah\nDm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E\nMenyerahkan cinta semudah kata\n\nAm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm\nKu dambakan cinta\nG &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C\nIndah seperti dulu\nF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B\nKerna cintaku tak pernah\nE\nRasa jemu\n\nAm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dm\nBiar hati bimbang\nG &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C\nAku terus menunggu\nF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B\nBenar ku tahu\nE\nKau tak pernah jauh\n\nKau di hatiku\n\nAm B Dm Am x3\nDm Am\n\nDm G\nDi hari yang datang\nC &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F\nJanganlah kau ulang\nDm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A\nLukai hatiku sayang\nDm &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G\nAku pun bukanlah\nC &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F\nSeorang yang bisa\nDm &nbsp;&nbsp;\nMenggantikan cinta\nE\nSekelip mata\nAm &nbsp;&nbsp;&nbsp;Dm\nAku inginkan cinta\nG &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C\nKita seperti dulu\nF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B\nKerna cintaku tak mudah\nE\nRasa jemu\n\nAm &nbsp;&nbsp;&nbsp;&nbsp;Dm\nBiar hati bimbang\nG &nbsp;&nbsp;&nbsp;&nbsp;C\nAku terus menunggu\nF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B\nDan aku tahu kau tak\nE Am\nPergi jauh, intuisiku",
+    "updatedAt": 1798155811650
+  },
+  {
+    "id": "ug_rz_204_vvt0",
+    "title": "No Rain",
+    "artist": "Blind Melon",
+    "key": "E",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/blind-melon/no-rain-chords-57624",
+    "content": "E (chorus)  x-7-9-9-9-x\nD (chorus)  x-5-7-7-7-x\n\n[Intro]\nE\nE  D  E  D    (x2)\n\n[Verse 1]\nE                         D\nAll I can say is that my life is pretty plain\n  A                         G      E      E7\nI like watchin&rsquo; the puddles gather rain\n    E                    D\nAnd all I can do is just pour some tea for two\n    A                         G         E     E7\nand speak my point of view but it&rsquo;s not sane, It&rsquo;s not sane\n\n[Chorus]\nE              D             E           D\n   I just want    someone to say to me  oh,\nE              D                  E      D\n   I&rsquo;ll always be there when you wake       yeah,\nE                      D              E          D\n   Ya know I&rsquo;d like to keep my cheeks dry today\nE               D                   E      D\n   so stay with me and I&rsquo;ll have it made\n\n[Verse 2]\n      E                      D\nAnd I don&rsquo;t understand why I sleep all day\n      A                       G         E     E7\nAnd I start to complain that there&rsquo;s no rain\n    E                      D\nAnd all I can do is read a book to stay awake\n   A                           G           E\nIt rips my life away, but it&rsquo;s a great escape\n\nescape, escape, escape\n\n[Solo]\nE  D  E  D  (x2)\n\n[Bridge]\nE                        D\nAll I can say is that my life is pretty plain\n        A\nya don&rsquo;t like my point of view\n         G        E\nya think that I&rsquo;m insane\nE\nIts not sane, it&rsquo;s not sane\n\n[Chorus]\nE              D             E           D\n   I just want    someone to say to me  oh,\nE              D                  E      D\n   I&rsquo;ll always be there when you wake       yeah,\nE                      D              E          D\n   Ya know I&rsquo;d like to keep my cheeks dry today\nE               D                   E      D\n   so stay with me and I&rsquo;ll have it made\n\n[Outro/Guitar Solo]\nE D E D\n              E\nI'll have it made\n              E\nI'll have it made\n         E\nOh oh oh oh\n         E\nOh oh oh oh",
+    "updatedAt": 1798155812992
+  },
+  {
+    "id": "ug_rz_201_z9bv",
+    "title": "Perjalanan Hidup",
+    "artist": "Ramli Sarip",
+    "key": "A",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ramli-sarip/perjalanan-hidup-chords-3738083",
+    "content": "Original key A major\nCapo on 2nd fret\n\n[Verse]\nG           C\n Aku yang masih di\n       G          D\nperjalanan hidup ini\nG               C\n Begitu lama berlegar\n           G      malykord   D\ndi persimpangan dunia\nC                  G\n Menempuh jarak dan titian\nC             G\n Rimba dan lautan\nAm           D           G\n Mencari sesuatu yang abadi\n\nG           C\n Aku yang masih\n          G          D\ndiperhentian hidup ini\nG               C\n Begitu jauh menggembara\n        G         D\nke serata dunia\nC                    G\n Mengejar siang dan malam\nC             G\n Surut dan pasang\nAm            D        G\n Mencari sesuatu kebebasan\nAm            D       G\n Mencari sesuatu kedamaian\n\n[Chorus]\nF             C\n Di mana berakhirnya\n         G\n Perjalananku ini\nF         C           D\n Esok dan lusa bukan miliku\n      G\n Oh Tuhanku\n\nF              C               G\n Lindungilah hambaMu yang hina ini\nF      C           D\n Aku setia hanya padaMu\n       G\n Oh Tuhanku\n\nRepeat Chorus\n\nF             C\n Di mana berakhirnya\n         G\n Perjalananku ini\nF         C           D\n Esok dan lusa bukan miliku\n      G\n Oh Tuhanku\n\nF              C               G\n Lindungilah hambaMu yang hina ini\nF      C           D\n Aku setia hanya padaMu\n       G\n\n[Solo]\n\nF      C           G\n Aku setia hanya padaMu\nF      C           G\n Aku setia hanya padaMu",
+    "updatedAt": 1798155813003
+  },
+  {
+    "id": "ug_rz_203_tva3",
+    "title": "Ya Tal3Een",
+    "artist": "Dana Salah",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dana-salah/ya-tal3een-ukulele-5323491",
+    "content": "B5          Bm\n          ya taliein euyin lill aljabala,\n      E5\nya mulli almuaqidin alnaar\nBm                Bm\nbayn lill yaman yaman, euyin lill huna ya ruh\n           A                 Bm                    A\nma budi minki lillakum khaleat wala la-la-la bidi zunaar\nBm                  A      G          A      A5\nbayn lillll yaman yaman, euyin lill huna ya ruh\n\n  Bm          A        Bm              A\n'ilaa ghazal lilladhi juayn lillakim mahbus\nBm                A      G          A      Bm\nbayn lill yaman yaman, euyin lill huna ya ruh\n           A           F#m     Bm                    A\nma budi minki lillakum khaleat wala la-la-la bidi malbus\nBm                A      G          A     B - Bm\nbayn lill yaman yaman, euyin lill huna ya ruh\n\n                  A                  Bm\nalhulm allly kan rah yaftah bab aldukaan\n                      G                     Bm\nbakurat binarjae zi zaman watasiruu tijuu eindana\n                    F#m\nshaebuna jabar, ma nasiau miftah aldaar\n  Bm                G\nkabiruu 'atfal alhijarat wamaeahum rihat alhara\n\nBm       A\nmushtaqa\n\n       Bm           A      Bm\n'arjie eind turabik ya 'aqsana\n         Em           A\nwa'awsal babak wanatalaqaa\n                         Bm      A    Am    Bm\nnahdin 'ahlana, nutmin 'atfalana fi bilad alsalam\n\nBm                                                    G\nshamaliun lali ya hawali lidirati, shamalii lali ya ruyllw\nBm                                                   G\ne lali lilbawaab hululam taftahi, shamalia lali ya ruyllw\nBm                                                  Em\nwa'ana lililbaeth mielilirih, alshamaliu liali ya ruillu\nBm                                                  Em\nya salilan ruyiruh nurli layli lihibab allah waya ruillw\n\nBm\nLast night, I had a dream\n        A\nIn the land of Olive trees\n          G\nFrom the river to the sea\n                  E - B\nMy people tasted freedom\n                     Bm\nSoon those hellish skies\n           A\nTurned to blue and starry nights\n           G\nAs their voices start to rise\n\nWe're ending an apartheid\nBm      A\nHold on\n                       G\nJust a little longer, we're going home\n                 A     Bm    A\nJust a little longer, hold on\n\nGlory's 'round the corner\nG\nWe're going home with our waving flag\nBm          A                     Bm                  A\nya talein euyin lill aljabala, ya mulli almuagidin alnaar\n      Bm          A           G        A - Bm\nbayn lill yaman yaman, euyin lill huna ya ruh\n\n         A              Bm                  A\n'iilaa ghazal lilladhi juayn lillakimi ma yadum\n      Bm          A           G            Bm\nbayn lill yaman yaman, euyin lill huna ya ruh\n\nG",
+    "updatedAt": 1798155813004
+  },
+  {
+    "id": "ug_rz_202_68oj",
+    "title": "Tiada Lagi",
+    "artist": "Search (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/search-malaysia/tiada-lagi-chords-963450",
+    "content": "[Verse]\n\nG        D\nSia sia sudah\nF           C\nKita jalin cinta\n     G              D\nBila hati selalu berbeda\n\nG            D\nSampai kapan lagi\nF             C\nAku harus menahan\n        G             D\nRasa kecewa di dalam dada\n\n   C                 G\nSeandainya kita masih bersatu\nAm7         D7        G\nTak mungkinkan menyatu\n     C           G\nWalau masih ada sisa cinta\n Am                       C\nBiarkan saja berakhir sampai\n    D\nDi sini\n\n[Chorus]\n\nDsus4  G               D\nTiada lagi yang ku harapkan\n       Em             Bm\nTiada lagi yang ku impikan\nC             G             D\nBiar aku sendiri tanpa diri mu\n\nC       G            D\nTiada lagi kata cintamu\n        Em            Bm\nTakkan lagi ku bersama mu\nC                  G\nBiar ku simpan semua\n        Am D      C\nKenangan ku bersamamu\n\n[Solo]\n\nviolin-acoustic-electric\n\nE|--------------------------------------------10s12------------------------------------------|\nA|---12-13-13s15-10-10----------8--8-10-12-12-------12-8s10-10-8--8-10-12-12--8-10-12-12s15--|\nD|----------------------12p10----------------------------------------------------------------|\nG|-------------------------------------------------------------------------------------------|\nB|-------------------------------------------------------------------------------------------|\nE|-------------------------------------------------------------------------------------------|\n\nE|--------------------------------------------------15-17-15p13h15-10-10~--10-10-22?---------|\nA|----------------------10h13-b13~-13-10-b13-*b13~-------------------------------------------|\nD|---------------10h12-----------------------------------------------------------------------|\nG|---10h12-12p10-----------------------------------------------------------------------------|\nB|-------------------------------------------------------------------------------------------|\nE|-------------------------------------------------------------------------------------------|\n\n*bend half\n\n[Chorus]\n\nDsus4  G               D\nTiada lagi yang ku harapkan\n       Em             Bm\nTiada lagi yang ku impikan\nC             G             D\nBiar aku sendiri tanpa diri mu\n\nC       G            D\nTiada lagi kata cintamu\n        Em            Bm\nTakkan lagi ku bersama mu\nC                  G\nBiar ku simpan semua\n        Am D      C\nKenangan ku bersamamu\n\n      -end-",
+    "updatedAt": 1798155813004
+  },
+  {
+    "id": "ug_rz_200_xi4l",
+    "title": "Musafir Rindu",
+    "artist": "Ramli Sarip",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ramli-sarip/musafir-rindu-chords-2618841",
+    "content": "[Intro]\nBm D A\nA E F#m A\nD A E A E\n\n[Verse]\n        A  D          A\nHujan malam menambah resah\n       A D            E\nHati sepi sejak kau tiada\n   D                 A\nSemakin hari semakin rindu\n         E             A\nBiarpun badan terpisah jauh\n\n[Verse]\n        A  D            A\nBagai patah tak tumbuh lagi\n         A  D         E\nBagai hilang tidak berganti\n       D     E         A\nBagai terbawa separuh diri\n           E                A\nBersama pergimu yang tak kembali\n\nD     G       D\nBukanlah gurauan\nG      D     D           A\nBukan sekadar mainan perasaan\n\nD  G        D\nApa yang tersurat\nG           D     D         A\nItu yang tersirat namun ku rela\n\n      Bm  E  A       F#m\nDalam doaku kusebut namamu\n      Bm   E           A   E\nTenanglah dikau sayangku\n\n[Verse]\n      A  D         A    E\nAku bagai musafir lalu\n      A    D        E\nMenyusulmu sudahlah tentu\n    D       E       A\nDisana kasih kekal abadi\n           E            A\nSuci dan kudus janji Ilahi\n\nD D A A\nE E A A\nD D A A\nE E A E\n\n[Verse]\n        A  D            A\nBagai patah tak tumbuh lagi\n         A  D         E\nBagai hilang tidak berganti\n       D     E         A\nBagai terbawa separuh diri\n           E                A\nBersama pergimu yang tak kembali\n\nD     G       D\nBukanlah gurauan\nG      D     D           A\nBukan sekadar mainan perasaan\n\nD  G        D\nApa yang tersurat\nG           D     D         A\nItu yang tersirat namun ku rela\n\n      Bm  E  A       F#m\nDalam doaku kusebut namamu\n      Bm   E           A   E\nTenanglah dikau sayangku\n\n[Dayang Nurfaizah]\n      Bm  E  A       F#m\nDalam doaku kusebut namamu\n      Bm   E           A   E\nTenanglah dikau sayangku\n\n[Outro]\nD D A A\nE D C A# A",
+    "updatedAt": 1798155813004
+  },
+  {
+    "id": "ug_rz_207_hcpt",
+    "title": "Kekasih Halalku",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=WrsWhsIdYs4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/kekasih-halalku-chords-930729",
+    "content": "Wali Band - Kekasih Halal  :\n\nintro : C#m B F#m\n\nC#m        B\naku telah lelah\nF#m                     C#m\nmemilih memilah mencari wanita\n\t   B\nsiapakah dirinya\nF#m                      C#m\nyang kan menjadi kekasih halalku\n\n    G#m             C#m\ntiba-tiba aku terpana\n    B               G#m\nada kejutan tak terduga\n\n    C#m\ndia gadis berkerudung merah\n\t   B\nhatiku tergoda tergugah\n\t F#m\ntak cuma parasnya yang indah\n    C#m         G#m\ndia baik dia soleha\n\n    C#m\nDia gadis berkerudung merah\n\tB\nbawalah diriku padanya\n\tF#m\ntakkan habis ku berdoa\n    C#m         G#m\njadi kekasih halalnya\n\nC#m      B     F#m\njadikan diriku halal\n\t\tC#m\nmemeluk halal menciummu\n\t\tB\nlekaslah jangan tunda\nF#m             C#m\nuntuk menjadi kekasih halalku\n\nC#m\nitu itu dia gadis berkerudung merah\n\tB\nhatiku tergoda tergugah\n\tF#m\ntak cuma parasnya yang indah\nC#m          G#m\ndia baik dia soleha",
+    "updatedAt": 1798155813601
+  },
+  {
+    "id": "ug_rz_206_2m7u",
+    "title": "Soldier Of Fortune",
+    "artist": "Deep Purple",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=wZuW3YvHHLU",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/deep-purple/soldier-of-fortune-chords-15197",
+    "content": "(Blackmore/Coverdale)\n\"Stormbringer\" (1974)\n\n[Intro]\nGm   Dm   C  Gm\n\n[Verse]\n        Gm\nI have often told you stories\nF\nAbout the way\n   Gm\nI lived the life of a drifter\nDm\n  waiting for the day\n          Gm\nWhen I'd take your hand and sing you songs\n      F\nThen maybe you would say\nGm\nCome lay with me and love me\nDm\n  And I would surely stay\n\n[Chorus]\nBb       C                Gm\n  But I feel I'm growing older\nEb          F                Bb\nAnd the songs that I have sung\n D            Gm\nEcho in the distance\n           F\nLike the sound\n      Bb              Eb\nOf a windmill going round\nCm                Dm\nGuess I'll always be\n              Gm\nA soldier of fortune.\n\n[Solo]\nGm   C   Gm   C\nGm   Bb   C   Gm\n\n[Verse]\n      Gm\nMany times I've been a traveller\n    F\nI looked for something new\n            Gm\nIn days of old when nights were cold\nDm\n   I wandered without you\nGm\nBut those days I thought my eyes\nF\nHad seen you standing near\nGm\nThough blindness is confusing\nDm\nIt shows that you're not here.\n\n[Chorus]\nBb       C                Gm\n  But I feel I'm growing older\nEb          F                Bb\nAnd the songs that I have sung\n D            Gm\nEcho in the distance\n           F\nLike the sound\n      Bb              Eb\nOf a windmill going round\nCm                Dm\nGuess I'll always be\n              Gm\nA soldier of fortune.\n\n     Gm             F\nYes, I can hear the sound\n       Bb           Eb\nof a windmill going round\n   Cm               Dm\nI guess I'll always be\n              Gm\na soldier of fortune.\n   Eb               Dm7\nI guess I'll always be\n              G\na soldier of fortune.",
+    "updatedAt": 1798155813673
+  },
+  {
+    "id": "ug_rz_208_3ev0",
+    "title": "The Actor",
+    "artist": "Michael Learns to Rock",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=r9X2vn4nGaA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/michael-learns-to-rock/the-actor-chords-370219",
+    "content": "From : Mohammed Uvais... india\n\n[Verse]\nD            E          A\nHe takes you out and he takes you up\nD            E           A\ncause he can show you so much\nF       G         C       F\nI go to bed and tomorrow again\nDm               Esus4      E\nthere's a lot of work to be done\nD            E              A\nHe gives you gold and he'll promise you\nD         E             A\nthe whole world will be yours\nF          G          C        F\nI just can tell you I love you so\nDm             Esus4    E\neven though my odds are low\n\n[Chorus]\nD          E         A     D\nI'm not an actor I'm not a star\nBm               Bm/A    E\nand I don't even have my own car\nF       G         C           F\nbut I'm hoping so much you'll stay\nEsus4         E7      A\nThat you will love me anyway\n\n[Verse]\nD         E             A\nThe dirty games and the neon shows\nD           E             A\nthis is the world that he knows\nF            G          C       F\nWatching the stars satisfies my soul\nDm                       Esus4   E\nThinking of him makes me feel so cold\nD         E            A\nThe fancy cars and the restaurants\nD              E           A\nyou're just so fond of the man\nF           G         C             F\nSometimes I wonder if you are blind\nDm                     Esus4       E\ncan't you see he's got dirt on his mind\n\n[Chorus]\nD          E         A     D\nI'm not an actor I'm not a star\nBm               Bm/A    E\nand I don't even have my own car\nF       G         C           F\nbut I'm hoping so much you'll stay\nEsus4         E7      A\nThat you will love me anyway",
+    "updatedAt": 1798155813686
+  },
+  {
+    "id": "ug_rz_205_x59o",
+    "title": "Hang Pi Mana",
+    "artist": "Khalifah",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IVwq7h9K3V0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/khalifah/hang-pi-mana-chords-3052225",
+    "content": "[Intro]\nEm Em Am Am\nEm Em Am Am\nB D#m F#m Am B\n\n[Chorus]\nEm\nHang pi mana pi mana pi mana pi mana\nBm\nHang pi mana pi mana pi mana pi mana\nAm\nHang pi mana pi mana pi mana pi mana\nE\nHang pi mana\n\n[Verse]\nEm\nPagi pagi buta Mak dan ayah dah tanya\nBm\nAku nak kemana\nAm\nBerseluar yankee Baju bunga bunga\nEm\nDuduk atas tangga\n\nEm\nAi malu nak kata Takkan ku nak auta\nD\nMak ayah tercinta\nC\nCek nak p kerja\nD\nInsyaallah\nE\nBukan nak p mana\n\n[Chorus]\nEm\nHang pi mana pi mana pi mana pi mana\nBm\nHang pi mana pi mana pi mana pi mana\nAm\nHang pi mana pi mana pi mana pi mana\nE\nHang pi mana\n\n[Verse]\nD            B\nPergi sekolah\nEm                 D\nBukan cikgu di sana\nD\nBaju bunga bunga\nB                    Em\nBukan tukang kebun juga\n\nD\nMak ayah tanya\nBm                 Em\nCek pi buat kerja apa\nD\nMalu nak kata\nB                Em\nNanti apa tau juga\n\n[Rap]\nEm/E\nAnak anak mak ayah bukan tanya tanya saja\nEm/E\nDepa tanya p mana bukan mintak duit kita\nEm/E\nMalu apa janji kerja janji tidak buat dosa\nEm/E\nMemang cek nak habaq\nC       D            Em\ntunggu lepas solo gitar\n\n[Solo]\nEm D D Em Am\n\n[Verse]\nD\nCek p sekolah\nBm Em\nMemang kerja di sana\nD\nKerja duduk saja\nBm Em\nSambil tengok sini sana\n\nD\nKerja mulia\nB Em\nBukan cek buat dosa\nD\nGaji sederhana\nB Em\nKerja jadi jaga saja\n\n[Chorus]\nEm\nHang p mana Dah tau dah Hang p mana Dah tau dah\nBm\nHang p mana Dah tau dah Hang p mana Dah tau dah\nAm\nHang p mana Dah tau dah Hang p mana Dah tau dah\nE\nHang p mana\n\n[Outro]\nE",
+    "updatedAt": 1798155813712
+  },
+  {
+    "id": "ug_rz_209_r1j2",
+    "title": "Gemilang",
+    "artist": "Ella",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=KvWPwv30kUw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ella/gemilang-chords-2368011",
+    "content": "Am               G         Am\nTerjagaku dari tidur yang lena\nAm                  G        C\nMelangkah malas menuju jendela\n  Dm                 G\nKabus menyelubungi subuh\nF                   G      E     Am\nMengimbas segala kenangan yang lalu\n\nAm                G        Am\nLautan luas telah ku renangi\nAm                G         C\nSegala onak ranjau yang berduri\n   Dm                  G\nTak kenal dan tak ku peduli\nF\nKu terus mencuba\n      G          C        G\nKecapi hingga kini\n\nC          Am     F       G\nBersama-sama tempuhi segala\nC                     Am\nWalau jalanan masih jauh\nF              C    G    C\nHanya kau dan aku yang tahu\n\nAm                  G        Am\nSaat gemilang yang aku nantikan\nAm                   G        C\nHampir menjelma di depan mataku\nDm                 G\nKu percaya saatkan tiba\nF                         G        C\nHanya menunggu tika dan masa.. oh ohh\n\nC          Am     F       G\nBersama-sama tempuhi segala\nC                     Am\nSaat gemilang akan tiba\nF              C    G    C\nKan kita kecapi bersama\n\nE                 F\nSungguh aku berjanji\nG                 C\nDengan diriku sendiri\nE                 F\nUntukku menggenggami\nG       G       G\nIkhlas, sabar, benar",
+    "updatedAt": 1798155813728
+  },
+  {
+    "id": "ug_rz_210_rfsv",
+    "title": "Linger",
+    "artist": "The Cranberries",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=PSIIAHzliJ8",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-cranberries/linger-chords-612578",
+    "content": "MTV Unplugged, live at Brooklyn Academy of Music, 1994\nwith complete intro and extended last chorus: https://www.youtube.com/watch?v=PSIIAHzliJ8\n\nMTV's Most Wanted, live at The London Astoria II, 1994\nto hear the outro clearly: https://www.youtube.com/watch?v=jkJbcN8n9kQ\n\nWhen playing the D switch between D and Dsus2 (xx0230).\nYou can hear this really well in the 2nd part of the intro.\n\n(Last chorus repeat is not in the second link.)\n\n[Intro]\n\ne|-----2-------2---|-----2-------2---|-----2-------2---|-----2-------2---|\nB|---3-------3-----|---3-------3-----|---3-------3-----|---3-------3-----|\nG|-2-------2-------|-2-------2-------|-0-------0-------|-0-------0-------| x4\nD|-----------------|-----------------|-----------------|-----------------|\nA|-----------------|-----------------|-----------------|-----------------|\nE|-----------------|-----------------|-----------------|-----------------|\n\ne|-----2-------2---|-----2-------2---|\nB|---3-------3-----|---3-------3-----|\nG|-2-------2-------|-2-------2-------|\nD|-----------------|-----------------|\nA|-----------------|-----------------|\nE|-----------------|-----------------|\n\nD    A    C    G\n\n[Verse 1]\n\n   D\nIf you, if you could return\n             A6\nDon't let it burn, don't let it fade\n                    Cadd9\nI'm sure I might be rude\n\nBut it's just your attitude\n                 G\nIt's tearing me apart\n\nIt's ruining everything\n      D\nAnd I swore, I swore I would be true\n                  A6\nAnd honey, so did you\n                            Cadd9\nSo why were you holding her hand\n\nIs that the way we stand\n                       G\nWere you lying all the time\n\nWas it just a game to you\n\n[Chorus]\n\n              D\nBut I'm in so deep\n                    A6\nYou know I'm such a fool for you\n                               Cadd9\nYou got me wrapped around your finger\n                      G\nDo you have to let it linger\n\nDo you have to, do you have to\n                      D\nDo you have to let it linger\n\n[Verse 2]\n\n      A6\nOh, I thought the world of you\n          Cadd9\nI thought nothing could go wrong\n          G\nBut I was wrong, I was wrong\n   D\nIf you, if you could get by\n              A6\nTrying not to lie\n                         Cadd9\nThings wouldn't be so confused\n\nAnd I wouldn't feel so used\n                      G\nBut you always really knew\n\nI just wanna be with you\n\n[Chorus]\n\n              D\nAnd I'm in so deep\n                    A6\nYou know I'm such a fool for you\n                               Cadd9\nYou got me wrapped around your finger\n                      G\nDo you have to let it linger\n\nDo you have to, do you have to\n                      D\nDo you have to let it linger\n\n(Instrumental)\n\n[Chorus]\n              D\nAnd I'm in so deep\n                    A6\nYou know I'm such a fool for you\n                               Cadd9\nYou got me wrapped around your finger\n                      G\nDo you have to let it linger\n\nDo you have to, do you have to\n                      D\nDo you have to let it linger\n\n(                   A6\nYou know I'm such a fool for you\n                               Cadd9\nYou got me wrapped around your finger\n                      G\nDo you have to let it linger\n\nDo you have to, do you have to\n                      D     )\nDo you have to let it linger\n\n[Outro]\n\ne|-------2--------2--------2--------2--------2--|-------2--------2--------2--------2--------2--|\nB|----3--------3--------3--------3--------3-----|----3--------3--------3--------3--------3-----|\nG|-2--------2--------2--------2--------2--------|-0--------0--------0--------0--------0--------|\nD|----------------------------------------------|----------------------------------------------|\nA|----------------------------------------------|----------------------------------------------|\nE|----------------------------------------------|----------------------------------------------|\n\ne|-------2--------2--------2--------2--|-------2--------2---------2--------------|\nB|----3--------3--------3--------3-----|----3--------3---------3-----3-----------|\nG|-2--------2--------2--------2--------|-0--------0--------0h2----------0--2-----|\nD|-------------------------------------|-----------------------------------------|\nA|-------------------------------------|-----------------------------------------|\nE|-------------------------------------|-----------------------------------------|",
+    "updatedAt": 1798155813893
+  },
+  {
+    "id": "ug_rz_212_71xb",
+    "title": "Until I Found You",
+    "artist": "Stephen Sanchez",
+    "key": "Bb",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/stephen-sanchez/until-i-found-you-chords-3860363",
+    "content": "[Intro]\n\nG Bm C Cm Cm\n\n[Verse 1]\n\nG        Bm        C     Cm\n  Georgia, wrap me up in all your...\nG          Bm      C\n  I want ya, in my arms\n     Cm   G\nOh, let me hold ya\nBm            C       Cm  G\n   I'll never let you go again,\n\nlike I did\n      D       D7\nOh, I used to say\n\n[Chorus]\n\n         C             D\n\"I would never fall in love again until\nG       Bm\nI found her\"\n         C             D\nI said, \"I would never fall unless it's\nG            G7\nyou I fall into\"\n      C               D\nI was lost within the darkness, but\n     G       Bm\nthen I found her\n     C    Cm\nI found you\n\n[Verse 2]\n\nG        Bm          C     Cm\n  Georgia, pulled me in, I asked to...\nG         Bm      C\n  Love her, once again\n    Cm     G\nYou fell, I caught ya\nBm            C       Cm  G\n   I'll never let you go again,\n\nlike I did\n      D       D7\nOh, I used to say\n\n[Chorus]\n\n         C             D\n\"I would never fall in love again until\nG       Bm\nI found her\"\n         C             D\nI said, \"I would never fall unless it's\nG            G7\nyou I fall into\"\n      C               D\nI was lost within the darkness, but\n     G       Bm\nthen I found her\n     C    Cm\nI found you\n\n[Instrumental]\n\nG G Bm Bm\nC C Cm Cm\n\n[Chorus]\n\n         C             D\n\"I would never fall in love again until\nG       Bm\nI found her\"\n         C             D\nI said, \"I would never fall unless it's\nG            G7\nyou I fall into\"\n      C               D\nI was lost within the darkness, but\n     G       Bm\nthen I found her\n     C    Cm      G\nI found you",
+    "updatedAt": 1798155815718
+  },
+  {
+    "id": "ug_rz_215_kd7r",
+    "title": "Cari Jodoh",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/cari-jodoh-chords-993366",
+    "content": "Hey guys this is my first Tab, Learnt the song from some Indonesian friends on Christmas Island.\nEnjoy!\nStandard Tuning\n\n[intro] Bm A G A Bm\n\nBm\nApa salahku apa salah ibuku\n     A              Bm\nHidupku dirundung pilu\nBm\nTak ada yang mau dan menginginkan aku\n       A            Bm\nTuk jadi pengobat pilu\n       A            Bm\nTuk jadi penawar rindu\n       G       A     F#\nTuk jadi kekasih hatiku\n\nBm A G A Bm\n\nBm\nTimur ke barat selatan ke utara\n       A           Bm\nTak juga aku berjumpa\nBm\nDari musim duren hingga musim rambutan\n          A           Bm\nTak kunjung aku dapatkan\n      A          Bm\nTak jua aku temukan\n       G      A     F#\nOh Tuhan inikah cobaan\n\nBm\nIbu-ibu bapak-bapak\nSiapa yang punya anak\n         A\nBilang aku aku yang tengah malu\n                 G\nSama teman-temanku\n               A                  Bm\nKarna cuma diriku yang tak laku-laku\n\nBm\nPengumuman-pengumuman\nSiapa yang mau bantu\n         A\nTolong aku kasihani aku\n                    G\nTolong carikan diriku kekasih hatiku\n             A          Bm\nSiapa yang mau\n\nA G A Bm\n\nBm\nIbu bapak punya anak\n                    A\nBilang-bilang aku aku yang tengah malu\n                 G\nSama teman-temanku\n                A                 Bm\nKarna cuma diriku yang tak laku-laku\n\nPlay with the song to get the strumming pattern it really helps!",
+    "updatedAt": 1798155815718
+  },
+  {
+    "id": "ug_rz_213_8uce",
+    "title": "Gadis Bertudung Putih",
+    "artist": "MAY (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/may-malaysia/gadis-bertudung-putih-chords-1954213",
+    "content": "[Intro]\nEm G Em G\nEm G Em G\n\n[Verse 1]\nEm     G       Em    G\n wajah sering yang memukau\n\nEm    G  Em      G Em G\npesona   dipandang\n\n Am           Em G Em G\nterpegun dan terkhayal sejenak\n\nAm                    G\nmatamu kemilau bagaikan ada\n      D        Em G Em G\nsyurga didalamnya\n\n[Verse 2]\nEm  G     Em    G   Em\naku ingin bersama memiliki\nG   Em    G  Em G\nsebuah kota\n\n    Am               Em  Gm Em Gm\nbersamamu aku diyakinkan\n Am                      G\nberada dinun tengah tengah\n         D            Em  Em\npersimpangan tak kemana\n\n[Chorus]\nG           D    Am       Em\nbawalah ku pergi kemana saja\nG           D            Em\nbawalah ku lari dari sengsara\n\nG           D\nmanalah berhenti\n  Am         Em\ndisitu terhenti\nG           D            Em\nmanalah kembara terselit kita\n\nBm       C\ncapai tanganku kita\n    D          Em\nberganding berdua\nBm         C\ngenggam tanganku\n         D\nkita nyanyikan\n               Em G Em G Em G\nlagu yang seirama\n\n[Solo]\nEm G Em G Em G\nEm G Em G Em G\nEm G Em G Em G Em G\n\n[Bridge]\nBm       C\ncapai tanganku kita\n    D          Em\nberganding berdua\nBm         C\ngenggam tanganku\n         D\nkita nyanyikan\n               Em  D C D\nlagu yang seirama\n\n[Outro]\nEm D C D Em\n\nEm G Em G Em G\nEm G Em G Em G\nEm G\nEm G Em G Em G\nEm G Em G Em G",
+    "updatedAt": 1798155815719
+  },
+  {
+    "id": "ug_rz_211_v3bw",
+    "title": "Ode To My Family",
+    "artist": "The Cranberries",
+    "key": "D",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/the-cranberries/ode-to-my-family-chords-630420",
+    "content": "[Intro]\n   C            Am           Em           F           x2\nDo do do do, do do do do, do do do do, do do do do\n\n[Instrumental]\nC    Am    Em    F\n\n[Verse 1]\nC      Am                 Em         F                C\n  Understand the things I say, don't turn away from me\n              Am               Em         F                C\nCause I spent half my life out there, you wouldn't disagree\n            Am                   Em             F                     C\nD'you see me, d'you see, do you like me, do you like me standing there\n            Am                   Em             F                       C\nD'you notice, d'you know, do you see me, do you see me, does anyone care\n\n[Chorus 1]\n       Am                 Em                  F                 C\nUnhappiness, where's when I was young, and we didn't give a damn\n               Am             Em              F                C\n'Cause we were raised, to see life as fun and take it if we can\n         Am                Em             F                            C\nMy mother, my mother she'd hold me, she'd hold me, when I was out there\n         Am              Em              F                         C\nMy father, my father, he liked me, oh he liked me, does anyone care\n\n[Instrumental]\n(C)    Am    Em    F\n\n[Verse 2]\nC      Am                Em          F            C\n  Understand what I've become, it wasn't my design\n           Am               Em         F               C\nAnd people everywhere think some-thing better than I am\n              Am                Em                 F                             C\nBut I miss you, I miss 'cause I liked it, 'cause I liked it, when I was out there\n               Am                    Em                   F                         C\nD'you know this, d'you know, you did not find me, you did not find, does anyone care\n\n[Chorus 2]\n       Am                 Em                  F                 C\nUnhappiness, where's when I was young, and we didn't give a damn\n               Am             Em              F                C\n'Cause we were raised, to see life as fun and take it if we can\n         Am                Em             F                            C\nMy mother, my mother she'd hold me, she'd hold me, when I was out there\n         Am              Em              F                         C\nMy father, my father, he liked me, oh he liked me, does anyone care\n\n[Outro]\n              Am\nDoes anyone care\n              Em\nDoes anyone care\n              F\nDoes anyone care\n              C\nDoes anyone care\n              Am\nDoes anyone care\n              Em\nDoes anyone care\n              F\nDoes anyone care\n   C            Am           Em           F           x3\nDo do do do, do do do do, do do do do, do do do do\n\n[Instrumental]\nC    Am    Em    F    C",
+    "updatedAt": 1798155815719
+  },
+  {
+    "id": "ug_rz_214_8rwj",
+    "title": "Aku Bukan Bang Toyib",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/aku-bukan-bang-toyib-chords-1035740",
+    "content": "chord by:iz ziee\nIntro: Bm\nBm A G F#\n\nBm                 A          Bm\nkau bilang padaku, kau ingin bertemu\nBm               A          Bm\nku bilang padamu oh ya nanti dulu\nA                      G\naku lagi sibuk sayang, aku lagi kerja sayang\nA                      F#\nuntuk membeli beras dan sebongkah berlian\n\n[Chorus]\nBm                A\nsayang, aku bukanlah bang toyib\nG\nyang tak pulang-pulang\nF#\nyang tak pasti kapan dia datang\nBm                 A\nsabar sayang, sabarlah sebentar\nG                A\naku pasti pulang karna aku bukan\nF#           Bm\naku bukan bang toyib\n\nBm                A         Bm\nsudah tunggu saja diriku di rumah\nBm                  A              Bm\njangan marah-marah, duduk yang manis ya\nA                      G\naku lagi sibuk sayang, aku lagi kerja sayang\nA                       F#\nuntuk membeli beras dan sebongkah berlian\n\n[Chorus]\nBm                A\nsayang, aku bukanlah bang toyib\nG\nyang tak pulang-pulang\nF#\nyang tak pasti kapan dia datang\nBm                 A\nsabar sayang, sabarlah sebentar\nG                A\naku pasti pulang karna aku bukan\nF#\naku bukan bang toyib\n\nBm G A Bm\nBm G A F#\n\n[Chorus]\nBm                A\nsayang, aku bukanlah bang toyib\nG\nyang tak pulang-pulang\nF#\nyang tak pasti kapan dia datang\nBm                 A\nsabar sayang, sabarlah sebentar\nG                A\naku pasti pulang karna aku bukan\nA\naku bukan aku bukan\nF#            Bm\naku bukan bang toyib",
+    "updatedAt": 1798155815719
+  },
+  {
+    "id": "ug_rz_216_ztvb",
+    "title": "Jatuh Cinta Lagi",
+    "artist": "Matta Band",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=QgwNBdm2n6Y",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/matta-band/jatuh-cinta-lagi-chords-741370",
+    "content": "D\npertama ku melihatmu\n         Bm\nbergetar rasa hatiku\n   G\nberdebar-debar jantungku\n           A\nmungkin ku suka padamu\n\n  D\nketika ku melihatnya\n         Bm\nberdetak-detak di dada\n    G\nmungkin itu suatu pertanda\n         A\nbahwa ku suka padanya\n\n(*)\n    G      A\ndia atau dia\n   D            Bm\nku pilih yang mana\n    G                   A\naku pusing untuk memilihnya\n\nreff\n         D\njatuh cinta lagi\n                   Bm\nlagi lagi ku jatuh cinta\n      G\naku jatuh cinta\n                  A\nkepada setiap wanita\n\n         D\njatuh cinta lagi\n                   Bm\nlagi lagi ku jatuh cinta\n        G\nharus bagaimana\n                    A\nku bingung memikirkannya\n\n  D\nlayaknya seorang pria\n       Bm\nkucoba untuk setia\n   G\nmencintai satu wanita\n       A\ntetapi aku tak bisa\n\nback to (*), reff\n\nInterlude: Bm G D A 2x\n\nback to (*), reff\n\nEnding  A G A D A D\n\nFz",
+    "updatedAt": 1798155816444
+  },
+  {
+    "id": "ug_rz_218_rigu",
+    "title": "Mengusung Rindu",
+    "artist": "Spin (Malaysia)",
+    "key": "A#m",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=QAu1Ur64pas",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/spin-malaysia/mengusung-rindu-chords-1907137",
+    "content": "Chords by Amad.\n\nCapo fret 1.\n\n[Intro]\nAm G F G Am G Am\n\n[Verse]\n           Am           Dm\nDalam hati ini ada nama mu\n            G                 C\nNama sorang insan yang aku rindu\nE           Am             Dm\n Dalam diri ini ada sayang mu\n             G                C\nSayangnya diri mu tidak mengerti\n\nE             Am           Dm\n Dalam senyum ini ada tangisan\n           G                C\nTangisan seorang insan terluka\nE           Am          Dm\n Dalam jiwa ini ada pilunya\n              G             E\nPilu yang membuat aku menangis\n       Am  G Am\nOh hibanya\n\n[Pre-Chorus]\n        C          F\nSayu hati, sayu sekali\n     G\nMelihat engkau berpimpin tangan\n       C   G\nDengan sidia\n         C           F\nSakit hati, sakit sekali\n     G                            C\nPabila cinta yang aku beri tak dihargai\n\n[Chorus]\nF   G        C Am\nSungguh terhina\nDm    G          C\nLetih tidak bermaya\nF G        C Am\nRasa terkilan\n           G\nBunga yang ku puja\n                          C\nKini mekar harum di jambangan orang\nF G            C Am\nKau yang ku sayang\n  G            C\nAku yang kecundang\n\n[Bridge]\nF       Em       Dm\nKalau tahu sakit begini\nG         F   Em\nTidak ku bermain cinta\nF       Em       Dm\nKalau tahu siksa begini\nG      F       Em\nTidak aku menyayangi mu\nF      Em       Dm\nPilu resah di hati ini\nG     F      Em\nMengusung rindu\nF           Am\nKu tak berdaya\n\n[Instrumental]\n\n[Pre-Chorus]\n        C          F\nSayu hati, sayu sekali\n     G\nMelihat engkau berpimpin tangan\n       C   G\nDengan sidia\n         C           F\nSakit hati, sakit sekali\n     G                            C\nPabila cinta yang aku beri tak dihargai\n\n[Chorus]\nF   G        C Am\nSungguh terhina\nDm    G          C\nLetih tidak bermaya\nF G        C Am\nRasa terkilan\n           G\nBunga yang ku puja\n                          C\nKini mekar harum di jambangan orang\nF G            C Am\nKau yang ku sayang\n  G            C\nAku yang kecundang\n\n[Bridge]\nF       Em       Dm\nKalau tahu sakit begini\nG         F   Em\nTidak ku bermain cinta\nF       Em       Dm\nKalau tahu siksa begini\nG      F       Em\nTidak aku menyayangi mu\nF      Em       Dm\nPilu resah di hati ini\nG     F      Em\nMengusung rindu\nF           Am\nKu tak berdaya\n\n[Outro]\nE             Am           Dm\n Dalam senyum ini ada tangisan\n           G                C\nTangisan seorang insan terluka\nE           Am          Dm\n Dalam jiwa ini ada pilunya\n              G             E\nPilu yang membuat aku menangis\n       Am  G Am\nOh hibanya\n\n[Intrumental]\nAm G F G Am G Am",
+    "updatedAt": 1798155816455
+  },
+  {
+    "id": "ug_rz_219_kcaw",
+    "title": "Terukir Di Bintang",
+    "artist": "Yuna",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=V0BW4l2ibCA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/yuna/terukir-di-bintang-chords-1161268",
+    "content": "[Intro]\nAm   E  Em  B  E\n\n[Verse]\n  E                                               F#m\nJika engkau minta intan permata tak mungkin ku mampu\nF#m                  B               F#m       B     E\nTapi sayangkan ku capai bintang dari langit untukmu\nE                                       F#m\nJika engkau minta satu dunia akan aku coba\nF#m                 B            F#m       B     E\nKu hanya mampu jadi milikmu pastikan kau bahagia\n\n[Chorus]\n  Am                      E\nHati ini bukan milik ku lagi\n   Am                       B\nSeribu tahun pun akan ku nanti\nKan... kamu...\n  E                                       F#m\nSayangku Jangan kau persoalkan siapa dihatiku\n  B\nTerukir di bintang tak mungkin hilang\nF#m     B    E\ncintaku padamu\n\n[Music Bridge]\nE  E  E  F#m  B  B  F#m  B  E\n\n[Chorus]\n  Am                      E\nHati ini bukan milik ku lagi\n   Am                       B\nSeribu tahun pun akan ku nanti\nKan... kamu...\n  E                                       F#m\nSayangku Jangan kau persoalkan siapa dihatiku\n  B\nTerukir di bintang tak mungkin hilang\nF#m     B    E\ncintaku padamu\n\n[Verse]\n  E                                       F#m\nSayangku Jangan kau persoalkan siapa dihatiku\n  B\nTerukir di bintang tak mungkin hilang\nF#m     B    E\ncintaku padamu\n  B\nTerukir di bintang tak mungkin hilang\nF#m     B    E\ncintaku padamu\n\n[Outro]\nAm   E  Em  B  E",
+    "updatedAt": 1798155816474
+  },
+  {
+    "id": "ug_rz_220_6kk6",
+    "title": "Trouble Is A Friend",
+    "artist": "Lenka",
+    "key": "Am",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=MVwOcS8L2Eo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lenka/trouble-is-a-friend-chords-868245",
+    "content": "[Intro]\n\nAm\n\n[Verse 1]\n\nAm\nTrouble he will find you, no matter where you go. Oh, oh\nAm\nNo matter if you're fast, no matter if you're slow. Oh, oh\nG                                             Am\nThe eye of the storm wanna cry in the morn. Oh, oh\nG                                                F\nYou're fine for a while but you start to lose control\n\n[Chorus 1]\n\nC\nHe's there in the dark\nG\nHe's there in my heart\nAm\nHe waits in the wings\nEm\nHe's gotta play a part\nF                          C                      G\nTrouble is a friend. Yeah, trouble is a friend of mine, oh ohh..\n\n[Verse 2]\n\nAm\nTrouble is a friend but trouble is a foe. Oh, oh\nAm\nAnd no matter what I feed him, he always seems to grow. Oh, oh\nG                                              Am\nHe sees what I see and he knows what I know. Oh, oh\nG                                      F\nSo don't forget as you ease on down my road\n\n[Chorus 2]\n\nC\nHe's there in the dark\nG\nHe's there in my heart\nAm\nHe waits in the wings\nEm\nHe's gotta play a part\nF                          C                      G\nTrouble is a friend. Yeah, trouble is a friend of mine, oh ohh..\n\n[Verse 3]\n\nC\nSo don't be alarmed\nG\nIf he takes you by the arm\nAm\nI won't let him win\nEm\nI'm a sucker for his charm\nF                          C                      G\nTrouble is a friend. Yeah, trouble is a friend of mine, oh ohh..\n\n[Outro]\n\nF              Dm              Am\nHow I hate the way he makes me feel\n    F            Dm\nAnd how I try to make him leave\n  G              E\nI try. Oh, oh, I try",
+    "updatedAt": 1798155816588
+  },
+  {
+    "id": "ug_rz_217_rfw0",
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "key": "Eb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=NUTGr5t3MoY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/green-day/basket-case-chords-955966",
+    "content": "D*    10 12 12 11 10 10\nA*    5  7  7  6  5  5\nBm*   7  9  9  7  7  7\n\nChords relative to capo\n\n[Verse 1]\n\nD               A\nDo you have the time\n   Bm           F#m\nTo listen to me whine\n G                D\nAbout nothing and everything\n    A\nAll at once\n\nD           A\nI am one of those\n  Bm         F#m\nMelodramatic fools\n   G            D\nNeurotic to the bone\n               A\nNo doubt about it\n\n[Chorus]\n\nG             A             D\n  Sometimes I give myself the creeps\nG              A                  D\n  Sometimes my mind plays tricks on me\n   G                A\nIt all keeps adding up\n  D         C        Bm\nI think I'm cracking up\n   G          A\nAm I just paranoid?\n          (D*)\nAm I just stoned?\n\n[Riff]\n\nD*  A*  Bm*  A*\nD*  A*  Bm*  A*\n\n[Verse 2]\n\n  D         A\nI went to a shrink\n   Bm         F#m\nTo analyze my dreams\n    G                 D\nShe says it's lack of sex\n                A\nThat's bringing me down\n  D         A\nI went to a whore\n   Bm               F#m\nHe said my life's a bore\n   G               D\nSo quit my whining cause\n              A\nIt's bringing her down\n\n[Chorus]\n\nG             A            D\n  Sometimes I give myself the creeps\nG              A                  D\n  Sometimes my mind plays tricks on me\n   G                A\nIt all keeps adding up\n  D         C        Bm\nI think I'm cracking up\n   G          A\nAm I just paranoid?\n              (D*)\nUh, yuh, yuh, ya\n\n[Riff]\n\nD*  A*  Bm*  A*\nD*  A*  Bm*  A*\n              (Ooh, ooh!)\nD*  A*  Bm*  A*\nD*  A*  Bm*  A*\n\n[Bridge]\n\nG              A\nGrasping to control\nN.C.         D\nSo I better hold on\n\n[Instrumental]\n\nD  A  Bm  F#m  G  D  A\nD  A  Bm  F#m  G  D  A\n\n[Chorus]\n\nG             A            D\n  Sometimes I give myself the creeps\nG              A                  D\n  Sometimes my mind plays tricks on me\n   G                A\nIt all keeps adding up\n  D         C        Bm\nI think I'm cracking up\n   G          A\nAm I just paranoid?\n          (D)\nAm I just stoned?\n\n[Outro]\n\nD   Bm   G D A\nD   Bm   G D A\nD   Bm   G D A\nD   Bm   G D A\nG D A",
+    "updatedAt": 1798155816598
+  },
+  {
+    "id": "ug_rz_224_cpwg",
+    "title": "Sejati",
+    "artist": "Wings (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wings-malaysia/sejati-chords-279183",
+    "content": "dari syazwan\nwan_4686346@yahoo.com\n\nWings - Sejati\n\nWings - Sejati\n\nCHORD CADANGAN (key chord: Dm)\n\n            EADGBE\nA         : X02220\nA#(Bb)    : XX3331\nC         : X32010\nDm        : XX0231\nGm        : 355333\n\n   Dm\n   Sejati\nA                   Dm\n   Itu yang kau ucapkan\nA                    A#\n   Bila janji ku genggam\n        Gm    C\n   Bawa pohon kemboja\n                  Dm\n   Yang sekecil kita...   Menanti\nA                 Dm\n   Di mahligai mainan\nA                 A#\n   Kita bina bersama\n        Gm    C\n   Dari dahan yang rapuh\n\n    A#        C\n   Usia perangkap kita\nA#                 C\n   Remaja kita tinggalkan\n     A#        C\n   Namun aku masih\n               Dm\n   Menggenggam janji\n\n   A#           C\n   Tinggal kenangan\nA                 Dm\n   Gagal segala impian\n   A#           C          Dm\n   Tinggal bertanya erti sejati\n\n   A#       C\n   Kenangan itu\nA                   Dm\n   Hanya mainan bagimu\n   A#           C          Dm\n   Tinggal bertanya erti sejati yang telah engkau janjikan dulu",
+    "updatedAt": 1798155818863
+  },
+  {
+    "id": "ug_rz_222_83e4",
+    "title": "Kantoi",
+    "artist": "Zee Avi",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/zee-avi/kantoi-chords-858037",
+    "content": "Artist : Zee Avi\nTitle  : Kantoi\nTabs   : Sub\nany comment jz emel at megaluqmaniack@yahoo.com\n\nC : 332010\nC#: 443020\nG?: 320013\n\nIntro: C C# G\n\n      C                     G\nSemalam I call you, you tak answer.\n                          C\nYou kata you keluar pergi dinner.\n                           F\nYou kata you keluar dengan kawan you.\n           C               G              C\nBut when I called Tommy he said it wasn't true.\n\n     C                    G\nSo I drove my car pergi Damansara.\n                        C\nTommy kata maybe you tengok bola.\n                       F\nTapi bila I sampai you, you tak ada.\n  C     G        C\nLagilah I jadi gila.\n\n     C                            G\nSo I called and called sampai you answer.\n                               C\nYou kata sorry sayang tadi tak dengar.\n                              F\nMy phone was on silent, I was at the gym.\n       C               G              C\nTapi latar belakang suara perempuan lain.\n\n     F     G      C\nSudahlah sayang, I don't believe you.\n            F               G                C\nI've always known that your words were never true.\n       F      G          C\nWhy am I with you, I pun tak tahu.\n   Am           C                    G\nNo wonderlah my friends pun tak suka you.\n\n     C                           G\nSo I guess that's the end of our story.\n                                  C\nAkhir kata, she accepted his apology.\n                               F\nTapi last last kita dapat tahu she was cheating too.\n         C              G          G? G\nWith her ex-boyfriend's best friend,\n   C\nTommy.",
+    "updatedAt": 1798155818863
+  },
+  {
+    "id": "ug_rz_225_qyk0",
+    "title": "Getaran Jiwa",
+    "artist": "P. Ramlee",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/p-ramlee/getaran-jiwa-chords-950555",
+    "content": "[Verse 1]\n        D\nGetaran jiwa\n            Em\nmelanda hatiku\n         A\ntersusun nada\n            D\nirama dan lagu\n\n[Chorus 1]\n                                        Em\nwalau hanya sederhana, tetapi tak mengapa\n                  Bm\nmoga dapat membangkitkan\n     A          Em     A\nsedarlah kamu wahai insan\n\n[Verse 2]\n            D\ntak mungkin hilang\n            Em\nirama dan lagu\n         A                     B\nbagaikan kumbang sentiasa bermadu\n\n[Chorus 2]\n  G        Em\nandai di pisah\n  A         B\nlagu dan irama\n               Em   A\nlemah tiada berjiwa...\nD\nhampa",
+    "updatedAt": 1798155818863
+  },
+  {
+    "id": "ug_rz_221_00cu",
+    "title": "The Show",
+    "artist": "Lenka",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lenka/the-show-chords-809905",
+    "content": "[Verse]\nC\nI'm just a little bit caught in the middle\nG\nLife is a maze and love is a riddle\nAm\nI don't know where to go, can't do it alone\nF                            C\nI've tried, and I don't know why...\nC       G              Am\nSlow it down, make it stop\n            F                C\nOr else my heart is going to pop\n                G                  Am\n'Cause it's too much, yeah it's a lot\n    F               C\nTo be something I'm not\n       G          Am\nI'm a fool out of love\n         F              G\n'Cause I just can't get enough...\n\n[Chorus]\nC\nI'm just a little bit caught in the middle\nG\nLife is a maze and love is a riddle\nAm\nI don't know where to go, can't do it alone\nF\nI've tried, and I don't know why.\nC\nI'm just a little girl lost in the moment\nG\nI'm so scared but I don't show it\nAm\nI can't figure it out, it's bringing me down\nF                        G\nI know I've got to let it go...\n                    C\nAnd just enjoy the show\n\n[Verse]\nC           G         Am\nThe sun is hot in the sky\n             F          C\nJust like a giant spotlight\n          G          Am\nThe people follow the signs\n     F              C\nAnd synchronise in time\n       G           Am\nIt's a joke, nobody knows\n              F            G\nThey've got a ticket to the show....\n\n[Chorus]\nC\nI'm just a little bit caught in the middle\nG\nLife is a maze and love is a riddle\nAm\nI don't know where to go, can't do it alone\nF                            C\nI've tried, and I don't know why.\nC\nI'm just a little girl lost in the moment\nG\nI'm so scared but I don't show it\nAm\nI can't figure it out, it's bringing me down\nF                        G\nI know I've got to let it go...\n                   F\nAnd just enjoy the show\n\n[Break]\nC\nOh~\n                   F            G\nAnd just enjoy the show         oh~\n\n[Chorus]\nC\nI'm just a little bit caught in the middle\nG\nLife is a maze and love is a riddle\nAm\nI don't know where to go, can't do it alone\nF\nI've tried, and I don't know why.\nC\nI'm just a little girl lost in the moment\nG\nI'm so scared but I don't show it\nAm\nI can't figure it out, it's bringing me down\nF                        G\nI know I've got to let it go...\n                    C\nAnd just enjoy the show\n\n[Outro]\nC           G             Am\nDa dum dee dum da dum dee dum\nF              C\njust enjoy the show\n           G             Am\nDa dum dee dum da dum dee dum\nF              C\njust enjoy the show\n\nC\nI want my money back\nG\nI want my money back\nAm\nI want my money back\nF              C\njust enjoy the show\n\nI want my money back\nG\nI want my money back\nAm\nI want my money back\nF              C\njust enjoy the show",
+    "updatedAt": 1798155818863
+  },
+  {
+    "id": "ug_rz_223_rvbx",
+    "title": "Tentang Bulan - Tentang Bulan",
+    "artist": "Misc Soundtrack",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/tentang-bulan-tentang-bulan-chords-1238105",
+    "content": "[Verse 1]\nC\nBulan dan bintang\n  G\nBersinar berkelipan\nG\nDan menerangi\n     C\nKeindahan malam\nC\nTanpamu bulan\n   G\nMalam kegelapan\nG\nTanpamu bintang\n     F       G  C\nHilanglah keindahan\n\n[Chorus]\nAm    Em\nIni kisah tentang bulan\nF        C\nBulan bintang jadi kawan\nAm     Em\nBergitulah persahabatan\nF         C        G\nYang cuba kami eratkan\nF         G             C\nMoga berkekalan selamanya\n\n[Verse 2]\nC                      G\nBergitulah kami hidup lima sekawan\n                       C\nSesama berjanji susah senang dirasa\nC                    G\nDibawah sinaran cahaya bulan bintang\nG                 F    G     C\nMenjadi saksi janji kami semua\n\n[Chorus]\nAm    Em\nIni kisah tentang bulan\nF        C\nBulan bintang jadi kawan\nAm     Em\nBergitulah persahabatan\nF         C        G\nYang cuba kami eratkan\nF         G             C\nMoga berkekalan selamanya",
+    "updatedAt": 1798155818863
+  },
+  {
+    "id": "ug_rz_226_z8kg",
+    "title": "Kekasih Gelapku",
+    "artist": "UNGU",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=nVa66u8Hoks",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ungu/kekasih-gelapku-chords-604804",
+    "content": "[Intro]\nA                D\nkumencintaimu lebih dari apapun\nE                           A\nmeskipun tiada satu orang pun yang tau\nF#m                     Bm\nkumencintaimu sedalam-dalam hatiku\nE                        Dm      A\nmeskipun engkau hanya kekasih gelapku\n\nD       F#m        E\n   haa..haa..haa..haa&hellip;\n\n[Verse 1]\n      A                       D\nyakinlah bahwa engkau adalah cintaku\n      E                  A\nyang kucari s&rsquo;lama ini dalam hidupku\n    F#m                    Bm        E\ndan hanya padamu kuberikan sisa cintaku\n                     D\nyang panjang dalam hidupku\n        D   E\nhaa&hellip;hidupku&hellip;haa&hellip;\n\n[Chorus]\nA                         D\nkumencintaimu lebih dari apapun\n      E                         A\nmeskipun tiada satu orang pun yang tau\nF#m                     Bm\nkumencintaimu sedalam-dalam hatiku\n      E                  D        F\nmeskipun engkau hanya kekasih gelapku\nG      A\nhoo&hellip; ooo&hellip;\n\n[Interlude]\nA D E A\nF#m Bm E F#\n\n[Chorus]\nG#m             C#m\nkumencintaimu sedalam-dalam hatiku\nF#                       B    F#\nmeskipun engkau hanya kekasih gelapku\nB                E\nmencintaimu lebih dari apapun\nF#                          B\nmeskipun tiada satu orang pun yang tau\nG#m             C#m\nkumencintaimu sedalam-dalam hatiku\nF#                       E    F#\nmeskipun engkau hanya kekasih gelapku\nE    F#\nkekasih gelapku&hellip;\nB\nhuuu&hellip;huu&hellip;",
+    "updatedAt": 1798155819493
+  },
+  {
+    "id": "ug_rz_229_6pnd",
+    "title": "Afterglow",
+    "artist": "Ed Sheeran",
+    "key": "B",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=_xG9CviE5Fs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ed-sheeran/afterglow-chords-3477983",
+    "content": "Artist: Ed Sheeran\nSong: \"Afterglow\"\nCapo: 4th Fret\nTempo: 110 BPM\nTime 4/4\n\nChord Voicings:\n\nG     - 320003\nCadd9 - X32033\nDsus4 - XX0233\nEm7   - 022033\n\n[Intro]\nN.C.\nOne, two\n\n[Verse 1]\nG\n Stop the clocks, it's amazing\nCadd9\n You should see the way the light dances off your hair\nDsus4                  Em7              Cadd9\n A million colours of hazel, golden and red\nG\n Saturday morning is fading\nCadd9\n The sun's reflected by the coffee in your hand\nDsus4                         Em7          Cadd9\n  My eyes are caught in your gaze all over again\n\n[Pre-Chorus]\n        Cadd9\nWe were love drunk, waiting on a miracle\n           G                    Dsus4\nTrying to find ourselves in the winter snow\n   Cadd9                                   G    Dsus4\nSo alone in love like the world had disappeared\n      Cadd9\nOh, I won't be silent and I won't let go\n        G                        Dsus4\nI will hold on tighter 'til the afterglow\n          Cadd9                                     G    Dsus4\nAnd we'll burn so bright 'til the darkness softly clears\n\n[Chorus]\n           Cadd9                  G     Dsus4\nOh, I will hold on to the afterglow\n           Cadd9                  G\nOh, I will hold on to the afterglow\n\n[Verse 2]\nG\n The weather outside's changing\nCadd9\n The leaves are buried under six inches of white\nDsus4           Em7           Cadd9\n The radio is playing, Iron & Wine\nG\n This is a new dimension\nCadd9\n This is a level where we're losing track of time\nDsus4                  Em7                      Cadd9\n I'm holding nothing against it, except you and I\n\n[Pre-Chorus]\n        Cadd9\nWe were love drunk, waiting on a miracle\n           G                     Dsus4\nTrying to find ourselves in the winter snow\n   Cadd9                                   G    Dsus4\nSo alone in love like the world had disappeared\n      Cadd9\nOh, I won't be silent and I won't let go\n       G                         Dsus4\nI will hold on tighter 'til the afterglow\n          Cadd9                                     G     Dsus4\nAnd we'll burn so bright 'til the darkness softly clears\n\n[Chorus]\n           Cadd9                   G   Dsus4\nOh, I will hold on to the afterglow\n           Cadd9                   G   Dsus4\nOh, I will hold on to the afterglow\n           Cmaj7 N.C.\nOh, I will hold on to the afterglow",
+    "updatedAt": 1798155819523
+  },
+  {
+    "id": "ug_rz_227_7dwf",
+    "title": "Demi Waktu",
+    "artist": "UNGU",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=EbpJO4XA91E",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ungu/demi-waktu-chords-356330",
+    "content": "[Intro]\nC Am F G\n\nC                        Am\naku yang tak pernah bisa lupakan dirinya\n     F                    G\nYang kini hadir diantara kita\n      C                        Am\nnamun ku juga takkan bisa menepis banyanganmu\n          F                  G\nyang s'lama ini temani hidupku\n\n[ReFF]\n          C       C/B     Am\nMaafkan aku menduakan cintamu\n             F                    G\nBerat rasa hatiku tinggalkan dirinya\n             C\ndan demi waktu\n               C/B     Am\nyang bergulir disampingmu\n        G   F                 G\nMaafkanlah diriku sepenuh hatimu\n     F               Fm\nSeandainya bila... kubisa memilih.\n\n       C\nKalau saja waktu itu\n   Am\nku tak jumpa dirinya\n        F                     G\nmungkin semua takkan seperti ini\n    C                   Am\nDirimu dan dirinya kini ada di hatiku\n     F                      G\nmembawa aku ke dalam kehancuran\n\n[ReFF]\nInt: C Am F Fm (2x)\n\n[reFF]\nint: C Am F Fm.",
+    "updatedAt": 1798155819553
+  },
+  {
+    "id": "ug_rz_228_npoo",
+    "title": "Betapa Ku Cinta Padamu",
+    "artist": "Siti Nurhaliza",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=xMMRqCa2k0o",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/siti-nurhaliza/betapa-ku-cinta-padamu-chords-429716",
+    "content": "[Intro]\nG Em C D\n\nG                               Em\nandainya engkau kumiliki\n             C               D\nsejak dulu sebelumnya\nG                               Em\nandaiku curah rasa hati\n                C                          D\nmungkin kini kukan tenang disampingmu\n\nG                   Em\nkau membuatku menikmati\n     C\nkesan kasih sayang\n               D\nkau terpaksa pergi\nG                  Em\ningin kuterus dicintai\n      C                              D\nwalau bisikanmu azimat berduri\n\n*)\n            G              Em\ncintaku yang berbunga\n   C           D          G\njadi air mata dijariku\n\n**)\nG                             Em\nbetapa kucinta padamu\n            C                        D\nkatakanlah kau cinta padaku\nG                             Em\nsematkan aku dihatimu\n            C\nwalau dimana berada\n             D\ningatku dalam doamu\n\nG               Em                     C\nhiasilah hati dengan cinta suci\n             D\nselamanya...\n\nback to *)\n\nsecond chord\nA   F#m   D   E",
+    "updatedAt": 1798155819634
+  },
+  {
+    "id": "ug_rz_230_f78w",
+    "title": "Before You Go",
+    "artist": "Lewis Capaldi",
+    "key": "Eb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Jtauh8GcxBY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lewis-capaldi/before-you-go-chords-2898572",
+    "content": "[Intro]\nD\n\n[Verse 1]\nD\n  I fell by the wayside, like everyone else\nBm\n  I hate you, I hate you, I hate you, but I was just kidding myself\nG\n  Our every moment, I start to replace\nAsus4                                A\n  &lsquo;cause now that they&rsquo;re gone all I hear are the words that I needed to say\n\n[Pre-Chorus]\nD\n  When you hurt under the surface\nBm                            G\n  Like troubled water running cold\n                            Asus4      A\nWell time can heal but this won't\n\n[Chorus 1]\nD\nSo\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make your heart beat better?\n   G\nIf only I'd have known you had a storm to weather\nD\nSo\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make it all stop hurting?\n    G\nIt kills me how your mind can make you feel so worthless\nA\nSo\n           D\nBefore you go\n\n[Verse 2]\nD\n  Was never the right time, whenever you called\nBm\n  Went little by little by little, until there was nothing at all\nG\n  Our every moment, I start to replay\nAsus4                           A\n  When all I can think about is seeing that look on your face\n\n[Pre-Chorus]\nD\n When you hurt under the surface\nBm                            G\n Like troubled water running cold\n                            Asus4    A\nWell time can heal but this won't\n\n[Chorus 2]\nD\nSo\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make your heart beat better?\n    G\nIf only I'd have known you had a storm to weather\nD\nSo\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make it all stop hurting?\n   G\nIt kills me how your mind can make you feel so worthless\nA\nSo\n           Bm\nBefore you go\n\n[Bridge]\nBm          G             D\nWould we be better off by now?\n       A                 Bm\nIf I'd let my walls come down?\n        G                  A\nMaybe I guess we&rsquo;ll never know\nA              D\nYou know, you know\n\n[Chorus 3]\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make your heart beat better?\n   G\nIf only I'd have known you had a storm to weather\nD\nSo\n           A\nBefore you go\n              Bm\nWas there something I coulda said to make it all stop hurting?\n   G\nIt kills me how your mind can make you feel so worthless\nA\nSo\n           D\nBefore you go",
+    "updatedAt": 1798155819678
+  },
+  {
+    "id": "ug_rz_231_prmr",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "key": "D",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ed-sheeran/thinking-out-loud-chords-1486860",
+    "content": "Transpose +2 to play without a capo\n\n[Verse 1]\nC        C/E                                   F             G\n         When your legs don't work like they used to before\nC       C/E                                F    G\n       And I can't sweep you off of your feet\nC      C/E                                 F           G\n      Will your mouth still remember the taste of my love\nC     C/E                         F      G\n    Will your eyes still smile from your cheeks\n\n            C   C/E           F   G          C  C/E    F G\nAnd darling I will be loving you till we're 70\n            C  C/E                  F  G        C    C/E\nAnd baby my heart could still fall as hard at 23\nF                          G\nAnd I'm thinking 'bout how\n\n[Pre-Chorus 1]\nDm                         G      C\nPeople fall in love in mysterious ways\nDm                         G\nMaybe just the touch of a hand\n     Dm                           G          Am\nWell me, I fall in love with you every single day\n    Dm                      G\nAnd I just wanna tell you I am\n            C       C/E\nSo honey now\n\n[Chorus]\nF           G                C    C/E\n   Take me into your loving arms\nF           G                    C        C/E\n  Kiss me under the light of a thousand stars\nF            G                  C     C/E\n  Place your head on my beating heart\n             F    G\nI'm thinking out loud\n\n          Am  G    F    C/E     Dm   G   C\nAnd maybe we found love right where we are\n\n[Verse 2]\n C            C/E                               F           G\n       And when my hair's all but gone and my memory fades\nC      C/E                           F     G\n   And the crowds don't remember my name\n         C      C/E               F          G\n            When my hands don't play the strings the same way\nC         C/E                              F     G\n        I know you will still love me the same\n\n           C      C/E               F     G             C  C/E      F   G\nCause honey your soul could never grow old, it's evergreen\n           C     C/E            F  G            C     C/E\nAnd baby your smile's forever in my mind and memory\nF               G\n  I'm thinking 'bout how\n\n[Pre-Chorus 2]\nDm                        G       C\nPeople fall in love in mysterious ways\nDm                           G\nAnd maybe it's all part of a plan\n      Dm                      G     Am\nWell I'll just keep on making the same mistakes\nDm                    G\nHoping that you'll understand\nC              C/E\nThat baby now\n\n[Chorus]\nF        G                 C  C/E\nTake me into your loving arms\nF         G                    C        C/E\nKiss me under the light of a thousand stars\nF           G                   C   C/E\nPlace your head on my beating heart\n             F    G\nI'm thinking out loud\n\n           Am  G    F    C/E     Dm   G   C\nThat maybe we found love right where we are\n\n[Instrumental]\nC    C/E   F  G\nC    C/E   F  G\nC    C/E   F  G\nC    C/E   F  G\n\n[Chorus]\n         C   C/E\nSo baby now\nF        G                C  C/E\nTake me into your loving arms\nF        G                     C        C/E\nKiss me under the light of a thousand stars\n            F           G                   C   C/E\nOh darling, place your head on my beating heart\n             F    G\nI'm thinking out loud\n\n[Outro]\n           Am  G    F      C/E  Dm   G   C\nThat maybe we found love right where we are\n      Am  G    F     C/E   Dm   G   C\nBaby, we found love right where we are\n    Am  G    F    C/E    Dm   G   C\nAnd we found love right where we are",
+    "updatedAt": 1798155821689
+  },
+  {
+    "id": "ug_rz_233_94i8",
+    "title": "Hey There Delilah",
+    "artist": "Plain White T's",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/plain-white-ts/hey-there-delilah-chords-337676",
+    "content": "[Intro]\nD  F#m  D  F#m\n\n[Verse 1]\nD                            F#m\nHey there Delilah, what&rsquo;s it like in New York City?\n      D                               F#m\nI&rsquo;m a thousand miles away, but girl tonight you look so pretty,\n         Bm  G                  A                  Bm\nYes, you do, Times Square can&rsquo;t shine as bright as you,\n             A\nI swear it&rsquo;s true.\nD                            F#m\nHey there Delilah, don&rsquo;t you worry about the distance,\n          D                                  F#m\nI&rsquo;m right there if you get lonely, give this song another listen,\n           Bm    G            A                 Bm\nClose your eyes, listen to my voice, it&rsquo;s my disguise,\n            A\nI&rsquo;m by your side.\n\n[Chorus]\nD                       Bm  D                       Bm     A\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\nD                       Bm  D                       Bm\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\n               D\nWhat you do to me.\n\n[Verse 2]\nD                         F#m\nHey there Delilah, I know times are getting hard,\n           D                                    F#m\nBut just believe me girl, some day I'll pay the bills with this guitar,\n              Bm    G              A               Bm\nWe'll have it good, we'll have the life we knew we would,\n           A\nMy word is good.\nD                           F#m\nHey there Delilah, I&rsquo;ve got so much left to say,\n         D                                 F#m\nIf every simple song I wrote to you, would take your breath away,\n             Bm   G            A                  Bm\nI&rsquo;d write it all, even more in love with me you&rsquo;d fall,\n             A\nWe&rsquo;d have it all.\n\n[Chorus]\nD                       Bm  D                       Bm    A\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\nD                       Bm  D                       Bm    A\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\n\n[Bridge]\n  G                                    A\nA thousand miles seems pretty far, but they&rsquo;ve got planes and trains and cars,\n    D                             Bm\nI&rsquo;d walk to you if I had no other way\n    G                                     A\nOur friends would all make fun of us, and we'll just laugh along because,\n   D                                     Bm\nWe know that none of them have felt this way,\n  G                              A\nDelilah, I can promise you, that by the time that we get through,\n    Bm                                               A\nThe world will never ever be the same, and you&rsquo;re to blame.\n\n[Verse 3]\nD                         F#m\nHey there Delilah, you be good, and don&rsquo;t you miss me,\n         D                                         F#m\nTwo more years and you&rsquo;ll be done with school, and I'll be making history,\n       Bm  G                A              Bm\nLike I do, you&rsquo;ll know it's all because of you,\nG             A            Bm\nWe can do whatever we want to,\nG           A                Bm                  A\nHey there Delilah, here's to you, this one&rsquo;s for you.\n\n[Final Chorus]\nD                       Bm  D                       Bm    A\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\nD                       Bm  D                       Bm\nOh, it&rsquo;s what you do to me, Oh, it&rsquo;s what you do to me,\n               D\nWhat you do to me.\n   Bm   D    Bm    D    Bm   D    Bm   D D (full strum)\nOhhh",
+    "updatedAt": 1798155821689
+  },
+  {
+    "id": "ug_rz_235_7pgg",
+    "title": "Ku Ukir Namamu",
+    "artist": "Lovehunters",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lovehunters/ku-ukir-namamu-chords-1210394",
+    "content": "Intro : Dm  Bb  C  F\n        Bb  C  F  F\n        Bb  A  Dm\n\n                Gm\nKu terpaut sejak pertemuan itu\nC               F\nHatiku berkata ingin mengenali mu\nD                Gm\nSetiap malam wajahmu terbayang\nE              A        Dm\nDisaksikan sinaran bulan\n\n                  Gm\nTitisan hujan bagaikan harapanku\nC                     F\nBintang dilangit tak mungkinkan tercapai\nD                 Gm\nTinggi gunung jadi penghalang\n   A          Dm\nHasratku oh sayang\n\n       Gm\nLautan api\nC           F\nSudah pun kurenangi\nDm       Gm\nKu ukirkan namamu\n     Bbm              A  Dm\nDi hati yang jadi pujaanku\n\n                  Gm\nGerbang kebahagiaan terpancar indah\nC                 F\nTapi hanya dengan sekelip mata\nD                    Gm\nSekeping hati yang sudah berpunya\n   A                  D   Dm\nPergi dan takkan kembali\n\nSolo : Gm  C  F  Dm\n       Gm  C  F  F\n       Bb  C  F  F\n       Bb  Bb  A  Dm\n\n       Gm\nLautan api\nC           F\nSudah pun kurenangi\nDm       Gm\nKu ukirkan namamu\n     Bbm              A  Dm\nDi hati yang jadi pujaanku\n\n                  Gm\nGerbang kebahagiaan terpancar indah\nC                 F\nTapi hanya dengan sekelip mata\nD                    Gm\nSekeping hati yang sudah berpunya\n   A\nPergi dan takkan kembali\n\nOutro : Bb  C  F  F\n        Bb  A  Dm\n\nGuitar Chords by rizalwahap",
+    "updatedAt": 1798155821689
+  },
+  {
+    "id": "ug_rz_234_esf8",
+    "title": "Jerat",
+    "artist": "Harvey Malaiholo",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/harvey-malaiholo/jerat-chords-2951000",
+    "content": "Harvey Malaiholo : Cm\nkey play : Cm /BOSAS/112\n\n[INTRO]\n\nCm  Gm  Cm  Gm\n\nCm\nKala pertama kupandang\n  Fm\nPesona di wajahmu\n A#                    D#\nSaat itu hatiku kan terpana\nFm           G\nTiada ragu lagi\n   Cm    A#     G#\nTiada bimbang lagi\n     Dmb5            G\nSemuanya ingin kumiliki\n\nCm\nGelisah jiwaku ini\n  Fm\nDilanda bayanganmu\nA#                          D#\nKan mengoyak dinding keangkuhanmu\nFm              G\nKau ciptakan rindu\n    Cm   A#  G#      Dmb5        G\nKau buat hatiku terjerat tali cinta\n\n  Cm     G       D#       C\nResah..resah pun tiada menentu\n     Fm          A#         D# Dmb5 G\nBila semalam pun tiada bertemu\n   Cm    G       D#         C\nMimpi..mimpi kan terasa oh sepi\n     Fm          A#            G\nBila kau tiada tampakkan senyummu\n\nCm  G  D# G\n\nCm  G  Cm  G\n\nCm  G  Fm  A# D# G\n\nCm  Fm  A# D#\n\nFm           G\nTiada ragu lagi\n   Cm    A#     G#\nTiada bimbang lagi\n     Fm        G#    G\nSemuanya ingin kumiliki\n\nCm\nGelisah jiwaku ini\n  Fm\nDilanda bayanganmu\nA#                          D#\nKan mengoyak dinding keangkuhanmu\nFm              G\nKau ciptakan rindu\n    Cm   A#  G#      Dmb5        G\nKau buat hatiku terjerat tali cinta\n\n    Cm     G       D#       C\nResah..resah pun tiada menentu\n     Fm          A#         D# Dmb5 G\nBila semalam pun tiada bertemu\n   Cm    G       D#         C\nMimpi..mimpi kan terasa oh sepi\n     Fm          A#            G\nBila kau tiada tampakkan senyummu\n\n  Cm     G       D#       C\nResah..resah pun tiada menentu\n     Fm          A#         D# Dmb5 G\nBila semalam pun tiada bertemu\n   Cm    G       D#         C\nMimpi..mimpi kan terasa oh sepi\n     Fm          A#            G\nBila kau tiada tampakkan senyummu\n\n  Cm     G       D#       C\nResah..resah pun tiada menentu\n     Fm          A#         D# Dmb5 G\nBila semalam pun tiada bertemu\n   Cm    G       D#         C\nMimpi..mimpi kan terasa oh sepi\n     Fm          A#            G\nBila kau tiada tampakkan senyummu",
+    "updatedAt": 1798155821689
+  },
+  {
+    "id": "ug_rz_232_a60w",
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "key": "A",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/tracy-chapman/fast-car-chords-1044807",
+    "content": "Fast Car chords\nTracy Chapman 1988 (Tracy Chapman album)***\n\nhttps://en.wikipedia.org/wiki/Fast_Car\n\nCapo II **\n\n[Intro]\n\nCmaj7 G  Em D x4\n\n[Verse 1]\n\nCmaj7          G\nYou got a fast car.\nEm                 D\nI want a ticket to anywhere.\nCmaj7           G\nMaybe we make a deal,\nEm                    D\nMaybe together we can get somewhere.\nCmaj7        G\nAny place is better.\nEm                      D\nStarting from zero, got nothing to lose.\nCmaj7            G\nMaybe we'll make something,\nEm               D\nMe myself, I got nothing to prove.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 2]\n\nCmaj7          G\nYou got a fast car.\nEm              D\nI got a plan to get us out of here:\nCmaj7                 G\nI been working at the convenience store,\nEm                     D\nManaged to save just a little bit of money.\nCmaj7                   G\nWon't have to drive too far\nEm                         D\nJust 'cross the border and into the city,\nCmaj7         G\nYou and I can both get jobs\n    Em                  D\nAnd finally see what it means to be living.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 3]\n\n         Cmaj7              G\nYou see, my old man's got a problem:\n   Em                               D\nHe live with the bottle, that&rsquo;s the way it is.\n   Cmaj7                       G\nHe says his body's too old for working,\n    Em                  D\nHis body's too young to look like his.\n   Cmaj7             G             Em                         D\nMy mama went off and left him, she wanted more from life than he could give,\n         Cmaj7                  G\nI said, \"Somebody's got to take care of him.\"\n   Em                       D\nSo I quit school and that's what I did.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 4]\n\nCmaj7          G\nYou got a fast car.\n          Em                    D\nBut is it fast enough so we can fly away?\nCmaj7             G\nWe gotta make a decision:\nEm                        D\nLeave tonight or live and die this way.\n\n[Instrumental]\n\nCmaj7 G  Em D\nCmaj7 G  Em\n\n[Chorus]\n\nEm      C                    Em*              C\n So I remember when: we were driving, driving in your car,\n    Em*                       C\nThe speed so fast I felt like I was drunk,\nEm              C\nCity lights lay out before us\n         Em                     C\nAnd your arm felt nice wrapped 'round my shoulder.\n    C Em      D\nAnd I   had a feeling that I belonged\n    C Em      D                  Em          C           Em\nAnd I   had a feeling I could -- be someone, be someone, be someone.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 5]\n\nCmaj7          G\nYou got a fast car.\n    Em                     D\nAnd we go cruising to entertain ourselves;\nCmaj7                 G\nyou still ain't got a job\n      Em                    D\nAnd I work in a market as a checkout girl.\nCmaj7                  G\nI know things will get better:\nEm                   D\nYou'll find work and I'll get promoted,\nCmaj7                 G\nWe'll move out of the shelter\nEm                     D\nBuy a bigger house and live in the suburbs.\n\n[Instrumental]\n\nCmaj7 G  Em D\nCmaj7 G  Em\n\n[Chorus]\n\nEm      C                    Em               C\n So I remember when: we were driving, driving in your car,\n    Em                        C\nThe speed so fast I felt like I was drunk,\nEm              C\nCity lights lay out before us\n         Em                     C\nAnd your arm felt nice wrapped 'round my shoulder.\n    C Em      D\nAnd I   had a feeling that I belonged\n    C Em      D                  Em          C           Em\nAnd I   had a feeling I could -- be someone, be someone, be someone.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 6]\n\nCmaj7          G\nYou got a fast car.\n    Em               D\nAnd I got a job that pays all our bills.\nCmaj7                 G\nYou stay out drinking late at the bar,\n        Em                         D\nYou see more your friends than you do your kids.\nCmaj7                G\nI'd always hoped for better,\nEm                     D\nThought maybe together you and me would find it,\nCmaj7                  G\nI got no plans I ain't going nowhere,\n   Em                     D\nso take your fast car and keep on driving.\n\n[Instrumental]\n\nCmaj7 G  Em D\nCmaj7 G  Em\n\n[Chorus]\n\nEm      C                    Em               C\n So I remember when: we were driving, driving in your car,\n    Em                        C\nThe speed so fast I felt like I was drunk,\nEm              C\nCity lights lay out before us\n         Em                     C\nAnd your arm felt nice wrapped 'round my shoulder.\n    C Em      D\nAnd I   had a feeling that I belonged\n    C Em      D                  Em          C           Em\nAnd I   had a feeling I could -- be someone, be someone, be someone.\n\n[Instrumental]\n\nCmaj7 G  Em D x2\n\n[Verse 7]\n\nCmaj7          G\nYou got a fast car.\n          Em                     D\nBut is it fast enough so you can fly away?\nCmaj7              G\nYou gotta make a decision:\nEm                        D\nLeave tonight or live and die this way.\n\n[Outro]\n\nCmaj7 G  Em D x3\nCmaj7 G\n\n*    Some folks prefer G rather than Em, and Em7 instead of Em\n**   Song is in key of F#m ? / Dmaj7 ? / A ?\n\nAlternate chords:\n\nOpen\n\nCmaj7 = F#m  / Dmaj7 / A\nG     = A\nEm    = F#m\nD     = E\nC     = D\n\nCapo IV\n\nCmaj7 = Bbmaj7\nG     = F\nEm    = Dm\nD     = C\nC     = Bb\n\n***  Individual tab notes\n\nFrom Capo II\n\ne|-----------------|\nB|-----0-----8-7-7-|\nG|-4-5---7-7-------|\nD|-----------------|\nA|-----------------|\nE|-----------------|\n\nor\n\ne|----------3-3-2-2|\nB|0-1-0-3-3--------|\nG|-----------------|\nD|-----------------|\nA|-----------------|\nE|-----------------|\n\nSet8",
+    "updatedAt": 1798155821689
+  },
+  {
+    "id": "ug_rz_237_d6ud",
+    "title": "Angel In The Night",
+    "artist": "Lovehunters",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=mYHNhCePsiE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lovehunters/angel-in-the-night-chords-1210873",
+    "content": "G  Cadd9\n      Oh...Oh...\nG  Cadd9\n      Hmmm...Hmmm...\n\nG\nI wasn't dreaming\n     Cadd9\nnever felt like this before\nG\nYou're my lover,\n     Cadd9\nwanna love you more\nAm         D\nHere I am baby,\n                     G    Cadd9\nhoping you're by my side\n                       G     Cadd9\nYou're my angel in the night\n\nG\nIt's been so long\n         Cadd9\nI've been trying to say\nG                       Cadd9\nAnd it seems you keep on walking away\n  Am              G\nOh girl can't you see\n         Em7        D\nYou mean so much to me\n      Cadd9                D\nAnd I just cant hide this feeling\n   G              Cadd9\nanymore...oh oh oh oh...this feeling\n   G              Cadd9\nanymore...oh oh oh oh...\n\nG                        Cadd9\nBut can I tell you that I love you\nG                     Cadd9\nCan I tell you that I need you\n    Am            G\nFor awhile you're here\n        Em7           D\nAnd the moment you're gone\nCadd9             D             G    Cadd9\nLeaving just the teardrops in my eyes\n                       G\nYou're my angel in the night\n  Cadd9\n...Angel...\n\nSolo : G  Cadd9  G  Cadd9  Am  D\n       G  Cadd9  G  Cadd9\n\nEm7                      Bm\nI need to hold you never wanna let you go\nEm7                      Bm\nCos if you love me baby, please don't go\n Am       D                        Bm    E\nHere I am baby, hoping you're by my side\n Am       D                         G   Cadd9\nHere I am baby, hoping you're by my side\n                       G    Cadd9\nYou're my angel in the night\n\nG\nI wasn't dreaming\n     Cadd9\nnever felt like this before\nG\nYou're my lover,\n     Cadd9\nwanna love you more\nAm         D\nHere I am baby,\n                    G    Cadd9\nhoping you're by my side\n                       G     Cadd9\nYou're my angel in the night\n\nOutro : G  Cadd9  G  Cadd9\n        G  Cadd9  G  Cadd9  G\n\nGuitar Chords by rizalwahap",
+    "updatedAt": 1798155822304
+  },
+  {
+    "id": "ug_rz_236_4zsk",
+    "title": "Teman",
+    "artist": "Lovehunters",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Tzxy7MyZdWE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lovehunters/teman-chords-4703069",
+    "content": "[Verse]\nAm              Dm\nSejak mula pertemuan itu\nG              C\nHati melonjak terkenangkanmu\nF            Dm\nTiap detik ku mengharapkan\nF            E\nPanggilan rindumu sayang\n\n[Verse 2]\nAm              Dm\nApa kau rasa yang ku rasakan\nG              C\nMungkin ini satu permulaan\nF            Dm\nBiarlah mawar terus bersemi\nE         Am\nMekar harum mewangi\n\n[Chorus 1]\nDm\nTakku menduga\nG            C\nCinta yang ku cari selama ini\nF             Dm\nDikaburi wajah-wajah yang tiada\nE        Am\nErtinya sayang\n\n[Chorus 2]\nDm\nHadir di sisi\nG            C\nTanpa harap belas dan perhatian\nF             Dm\nNamun kau pasti hadir di situ\nE        Am\nSaat ku perlukan\n\n[Solo]\n\n[Outro]\n\nAm           Dm\nJangan hirau cerca dan hinaan\nG              C\nKita teman yang tak sehaluan\nF            Dm\nbukti kasih dan keikhlasan\nF          E\nMengikat hatimu hatiku\n\n(REPEAT)",
+    "updatedAt": 1798155822306
+  },
+  {
+    "id": "ug_rz_240_rbqv",
+    "title": "Hanya Kau Yang Mampu",
+    "artist": "Aizat AF5",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=i-6JuoXSrDc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/aizat-af5/hanya-kau-yang-mampu-chords-678192",
+    "content": "[Verse 1]\n\nE            B\nKu cuba redakan relung hati,\n       D           C#m\nBayangmu yang berlalu pergi,\n      A           B\nTerlukis di dalam kenangan,\nG#m           C#m\nBebas bermain di hatiku..\n\n      E           B\nCerita tentang masa lalu,\nD           C#m\nCerita tentang kau dan aku,\n      A           B\nKini tinggal hanya kenangan,\nG#           C#m\nKau abadi di dalam hatiku..\n\n[Chorus]\n\n      A                       B\nHarusnya takkan ku biarkan engkau pergi,\n      G#              C#m\nMembuat ku terpuruk rasa ingin mati,\n      A                       B\nDerita yang mendera kapan akan berakhir,\n      G#m              C#m\nHanya engkau yang mampu taklukkan hatiku\n\n[Verse 2]\n\n      E           B\nCerita tentang masa lalu,\nD            C#m\nCerita tentang kau dan aku,\n      A           B\nKini tinggal hanya kenangan,\nG#           C#m\nKau abadi di dalam hatiku..\n\n[Chorus]\n\n      A                       B\nHarusnya takkan ku biarkan engkau pergi,\n      G#              C#m\nMembuat ku terpuruk rasa ingin mati,\n      A                       B\nDerita yang mendera kapan akan berakhir,\n      G#m              C#m\nHanya engkau yang mampu taklukkan hatiku\n\n[Post-Chorus]\n\n      A    B\nAku cinta ohhhhhhh...\n      G#    C#m\nAku cinta ohhhhhhh...\n      A    B\nAku cinta ohhhhhhh...\n      G#    C#m\nAku cinta ohhhhhhh...\n\n[Interlude]\n\nE  B   G#m C#m\nA  E   G#m C#m\n\n[Chorus]\n\n      A                       B\nHarusnya takkan ku biarkan engkau pergi,\n      G#              C#m\nMembuat ku terpuruk rasa ingin mati,\n      A                       B\nDerita yang mendera kapan akan berakhir,\n      G#m              C#m\nHanya engkau yang mampu taklukkan hatiku\n\n[Post-Chorus]\n\n      A    B\nAku cinta ohhhhhhh...\n      G#    C#m\nAku cinta ohhhhhhh...\n      A    B\nAku cinta ohhhhhhh...\n      G#    C#m\nAku cinta ohhhhhhh...\n\n[Outro]\n\nA            B          G#m          C#m\nHanya engkau yang mampu taklukkan hatiku",
+    "updatedAt": 1798155822361
+  },
+  {
+    "id": "ug_rz_239_q7vi",
+    "title": "Cryin",
+    "artist": "Aerosmith",
+    "key": "A",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=qfNmyxV2Ncw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/aerosmith/cryin-chords-18841",
+    "content": "[Chord fingerings]\nAb   466544\nA    x02220\nBb   688766\nBb5  x133xx\nC    x32010\nC5   x355xx\nC#   x46664\nC#m  x46654\nD    xx0232\nEb   x68886\nE    022100\nF5   133xxx\nF#m  244222\nG    320003\nG5   355xxx\n\n[Intro]\nBb5 C5 F5 G5\nBb5 C5 F5 G5\nBb5 C5 F5 G5\nBb5 C5 F5 G5   Bb5\n\n[Verse]\nA              E\n   there was a time\nF#m              C#m\n   when I was so broken-hearted\nD              A         E\n   love wasn't much of a friend of mine\nA                  E\n   the tables have turned, yeah\nF#m                   C#\n   'cause me and them ways have parted\nD               A            E\n   that kind of love was the killin' kind -- listen\n\n[Prechorus]\nG        D           G             D\n   all I want is someone I can't resist\nC              G                    E\n   I know all I need to know by the way that I got kissed\n\n[Chorus]\n         A             E\n   I was cryin' when I met you\n           F#m          D\n   now I'm tryin' to forget you\nA          E          D\n   love is sweet misery\n         A              E\n   I was cryin' just to get you\n           C#m            D\n   now I'm dyin' 'cause I let you\nA              E           D\n   do what you do, down on me\n\n[Bridge]\nBb5 C5 F5 G5\n             now there's not even breathin' room\nBb5 C5 F5 G5\n             between pleasure and pain\nBb5 C5 F5 G5\n             yeah, you cry when we're makin' love\nBb5 C5 F5 G5                     Bb5\n             must be one and the same\n\n[Verse]\nA               E\n   it's down on me\n   F#m           C#m\n   yeah I got to tell you one thing\nD                    A            E\n   that's been on my mind, girl I gotta say\nA                    E\n   we're partners in crime\nF#m          C#\nyou got that certain something\nD                   A           E\n   what you give to me takes my breath away\n\n[Prechorus]\n           G               D             G               D\n   now the word out on the street is the devil's in your kiss\nC                   G                   E\n   if our love goes up in flames it's a fire I can't resist\n\n[Chorus]\n         A             E\n   I was cryin' when I met you\n           F#m          D\n   now I'm tryin' to forget you\nA               E          D\n   your love is sweet misery\n         A              E\n   I was cryin' just to get you\n           C#m            D\n   now I'm dyin' 'cause I let you\nA              E     D\n   do what you do to me\n\n[Solo]\nBb5 C5 F5 G5\nBb5 C5 F5 G5\nBb5 C5 F5 G5\nBb5 C5 F5 G5   Bb5\n\n[Alt. Prechorus]\n          Eb             Bb\n   'cause what you got inside\n         Eb                     Bb\n   ain't where your love should stay\n       Ab                    Eb\n   yeah, our love, sweet love, ain't love\n           E\n   till ya give your heart away\n\n[Chorus]\n         A             E\n   I was cryin' when I met you\n           C#m          D\n   now I'm tryin' to forget you\nA               E          D\n   your love is sweet misery\n         A              E\n   I was cryin' just to get you\n           F#m      D\n   now I'm dyin' to let you\nA              E                       D\n   do what you do what you do down to...\n\n[Solo]\nA  E  C#m  D  A  E  D\nA  E  C#m  D  A  E  D\n\n[Chorus to fade]\nA  E  C#m  D  A  E  D",
+    "updatedAt": 1798155822381
+  },
+  {
+    "id": "ug_rz_238_6s92",
+    "title": "Layar Impian",
+    "artist": "Ella",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=Fu7A8a9Ibk0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ella/layar-impian-chords-1429025",
+    "content": "[Intro]\nD Bm G C / D Bm G C\n\n[Verse 1]\n       D           A\nJika mimpi masa silam\n        Bm\nBisa ku simpan dalam kaca jadi perhiasan\n        G                  D\nPasti aku abadikan zaman riang kanak-kanak\n       Bm\nPabila hujan mengundang suasana bahagia\n       G\nDalam hidup yang seindah\n            A\nMimpi yang tidak pernah melukakan perasaan\n\n[Chorus]\nBm            F#m\n  Tapi kini bila dewasa\n     Em                  D\nKu mula sedar betapa mimpi\nBm               F#m\n  Hanyalah suatu permainan\n     Em    F#m    G    A\nJiwa insan dalam kesepian\n\n[Verse 2]\n  D          A\nJika mimpi cinta kita\n        Bm\nBisa ku zahirkan jadi lukisan yang menarik\n        G                      D\nPasti aku sentosakan malam pesta\n                      Bm\nBila engkau lafazkan janji dan memelukku\n                           G\nSepanjang tarian hingga pipiku terasa\n         A\nBasah dalam tangisan yang penuh kesyukuran\n\n[Chorus]\nBm            F#m\n  Tapi kini bila dewasa\n     Em                  D\nKu mula sedar betapa mimpi\nBm               F#m\n  Hanyalah suatu permainan\n     Em    F#m    G    A\nJiwa insan dalam kesepian\n\n[Solo]\nC D C D Bm A  C G A   C G A\n\n[Chorus]\nBm            F#m\n  Tapi kini bila dewasa\n     Em                  D\nKu mula sedar betapa mimpi\nBm               F#m\n  Hanyalah suatu permainan\n     Em    F#m    G    A\nJiwa insan dalam kesepian\n\nLast Verse\nB  G  D x 4\nNa Na Na Na Na Na Na Ho ho...",
+    "updatedAt": 1798155822388
+  },
+  {
+    "id": "ug_rz_244_fa4d",
+    "title": "Gadis Dan Bunga",
+    "artist": "Rahimah Rahim",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/rahimah-rahim/gadis-dan-bunga-chords-2948396",
+    "content": "[Intro]\n\nFm  G  Cm\nFm  G  Cm\n\n[Verse 1]\nCm\nBerlenggang dia berjalan\nG#\nSi gadis desa yang manja\nBb             Cm\nJelingan yang manja\n\n[Verse 2]\nCm\nMenuju dia ke kota\nG#\nDi tangannya penuh bunga\nBb             Cm\nDi hati penuh cinta\nFm               G     Cm\nBerbagai macam bunga di bawa\nFm              G      Cm\nUntuk dijual di gerai mama\n\n[Chorus]\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\n[Interlude]\n\nFm  Bb  D#  G#\nFm   G   Cm\n\n[Verse3]\n\nCm\nRamai orang membelinya\nG#\nBunga-bunga jualannya\nBb         Cm\nSi ayu, gadis ayu\n\nCm\nDatang seorang pemuda\nG#\nDapat melebur hatinya\nBb            D#\nMemetik oh cintanya\nFm               G      Cm\nKini berjalan dengan pasangan\nFm               G      Cm\nTak hirau lagi dengan jualan\n\n[Chorus]\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\n[Interlude]\n\nFm  Bb  D#  G#\nFm   G   Cm\n\n[Verse 1]\nCm\nBerlenggang dia berjalan\nG#\nSi gadis desa yang manja\nBb             Cm\nJelingan yang manja\n\n[Verse 2]\nCm\nMenuju dia ke kota\nG#\nDi tangannya penuh bunga\nBb             Cm\nDi hati penuh cinta\nFm               G     Cm\nBerbagai macam bunga di bawa\nFm              G      Cm\nUntuk dijual di gerai mama\n\n[Chorus]\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\n[Interlude]\n\nFm  Bb  D#  G#\nFm   G   Cm\n\n[Verse3]\n\nCm\nRamai orang membelinya\nG#\nBunga-bunga jualannya\nBb         Cm\nSi ayu, gadis ayu\n\nCm\nDatang seorang pemuda\nG#\nDapat melebur hatinya\nBb            D#\nMemetik oh cintanya\nFm               G      Cm\nKini berjalan dengan pasangan\nFm               G      Cm\nTak hirau lagi dengan jualan\n\n[Chorus]\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\n[Interlude]\n\nFm  Bb  D#  G#\nFm   G   Cm\n\n[Chorus]\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm                   Bb\nMatanya lirik-lirik selalu\nBb                  Cm\nRupanya manis-manis ayu\n\nCm  Bb  G  Cm\n\nSong:Johari Salleh\nLyrics:Johari Salleh",
+    "updatedAt": 1798155823804
+  },
+  {
+    "id": "ug_rz_243_7o5s",
+    "title": "Bila Diri Disayangi",
+    "artist": "Ukays",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ukays/bila-diri-disayangi-chords-1683162",
+    "content": "-Bila Diri Disayangi\n\n Em\nTerdengar bisikan mesra\n            Am\nKalimah keramat bermentara\n             D                    G\nBermulanya siang berakhir malam ku\n             B                 Em\nTak akan ku jemu menyebut namamu\n\n  Em\nTiada batasan waktu\n            Am\nTiada tempat mu tertentu\n                 D                 G\nDi gunung di lembah, di darat, di air\n            B                   C                D\nSiapa pun hamba, keikhlasan doa, keagungan kasih\n              Em\nMerubah takdir\n\n( chorus )\n        C                 D\nBila ku sedari diri disayangi\n             G              Em\nLangkah kaki ini semakin berani\n             C             D                 G\nBila terkeliru ku ucap namamu, terasa diriku\n          B\nKembali dipandu\n\n   Em                      Am\nEngkau pertama, tiada akhirnya\n              D                    G\nAku dalam kegelapan engkaulah cahaya\n B            Em                Am\nIzinkahlah aku menumpang di sini\n                C                  D\nDi bawah naungan kasih dan sayang mu\n                Em\nKu berserah diri\n\nsubmitted by syukur_007 (MalayOLGA)\nhttp://malayolga.name.my/song/show/468/",
+    "updatedAt": 1798155823804
+  },
+  {
+    "id": "ug_rz_242_xbjj",
+    "title": "Aca Aca Nehi Nehi",
+    "artist": "Dadido",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/dadido/aca-aca-nehi-nehi-chords-4054234",
+    "content": "[Intro]\nC#m F#m B E\nA F#m G#\n         mamamamama\n\n[Verse]\nC#m                 F#m\nmau makan mau minum bikin sendiri..\n  B                    E\ncuci baju celana nyetrika pun sendiri..\n A                     F#m\napalagi bila tanggal tua mendekati..\n    G#\naku bagai bujangan yang tak punya istri..\n\n  C#m              F#m\nnasib memang nasib jadi begini..\n  B                  E\nsemuanya apa-apa kulakukan sendiri..\n  A                     F#m\nlama-lama mumet juga eh kalo begini..\n     G#\nbisa talak tilu talak tilu..\n\n[Chorus]\n       C#m\n alala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n   A                F#m\n bila sifatmu terus begitu..\n        G#\n pulang saja kau pulang\n\n ke rumah orang tuamu..\n\n       C#m\n alala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n   A               F#m\n bila dirimu terus begitu..\n     G#\n aku pulangkan kamu..\n\n[Interlude]\nC#m F#m B E\nA F#m G#\n        hooo..\n\n[Verse]\n           C#m            F#m\nmaunya aku ma..rah eh aku bingung sendiri..\n  B\nbaru mau ngomong\n         E\neh malah ditinggal pergi.. (oh ya)\n   A                          F#m\nmondar mandir sendiri bingung mau ngapain..\n      G#\nampun Gusti ampuni hamba-Mu ini..\n\n  C#m         F#m\nbila ada uang abang disayang..\n  B                E\nbila tak ada jatah kopi pun hilang..\n  A                    F#m\nlama-lama kalau begini rontok hatiku..\n     G#\nbisa talak tilu talak tilu..\n\n[Chorus]\n       C#m\n alala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n   A                F#m\n bila sifatmu terus begitu..\n        G#\n pulang saja kau pulang\n\n ke rumah orang tuamu..\n\n       C#m\n alala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n   A               F#m\n bila dirimu terus begitu..\n     G#\n aku pulangkan kamu mumumumu..\n\n[Instrumental]\nC#m F#m B E\nA F#m G#\n\n C#m\n(tum jahe jahe alala tum jahe jahe..)\n  C#m\n(aca nehi nehi aca aca nehi nehi..)\n C#m\n(tum jahe jahe alala tum jahe jahe..)\n  G#\n(aca aca aca nehi nehi nehi..)\n\n[Chorus]\n       C#m\n alala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n      A                F#m\n bi bila sifatmu terus begitu..\n     G#\n aku pulangkan kamu..\n\n          C#m\n alaalala tum jahe jahe..\n      F#m\n aca aca nehi nehi..\n      B                   E\n aduh biyung inyong ora sudi..\n   A              F#m\n bila sifatmu selalu begitu..\n     G#\n aku pulangkan kamu..\n\n[Outro]\nC#m F#m B E\nA F#m G# .. C#m",
+    "updatedAt": 1798155823804
+  },
+  {
+    "id": "ug_rz_245_hyhr",
+    "title": "Rungkad",
+    "artist": "Happy Asmara",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/happy-asmara/rungkad-chords-4687307",
+    "content": "Intro : Piano\nE\n\nChorus : Piano\n     A             B\n rungkad.. entek-entekan..\n   E                 D#m          C#m\n kelangan kowe sing paling tak sayang..\n           F#m           B\n bondoku melayang tego tenan..\n          E\n tangis tangisan..\n\n     A             B\n rungkad.. entek entekan..\n     E               D#m         C#\n tresno tulusku mung dinggo dolanan..\n F#m           B          E\n stop mencintaimu gawe aku ngelu.. (Break)\n\nIntro :  All In\nA B E C#m\nF#m B E\nA B E C#m\nF#m B E\n\n[Verse] Slow Rock\nE                     F#m\nmungkin.. aku terlalu cinta..\n            A          B\naku terlalu sayang nganti ..\n             E    B\nra kroso dilarani..\n\nE                  F#m\npancen.. ku akui kusalah..\n        A          B\nterlalu percoyo mergo..\n             E\nmung nyawang rupo..\n\n  C#m           F#m\nsaiki aku wis sadar..\n   A                   B\nterlalu goblok mencintaimu..\n\nReff : Dangdut\n     A             B\n rungkad.. entek-entekan..\n   E               D#m            C#m\n kelangan kowe sing paling tak sayang..\n           F#m           B\n bondoku melayang tego tenan..\n          E\n tangis tangisan..\n\n  A                B\n rungkad.. entek entekan..\n     E         -D#m           C#\n tresno tulusku mung dinggo dolanan..\n F#m           B           E\n stop mencintaimu gawe aku ngelu..\n\nMusik : Rock Dut\nA B E C#m\nF#m B E\nA B E C#m\nF#m B E\n\n[Bridge]\n  C#m           F#m\nsaiki aku wis sadar..\n   A                   B\nterlalu goblok mencintaimu..\n\nReff : Gending\n     A             B\n rungkad.. entek-entekan..\n   E                           C#m\n kelangan kowe sing paling tak sayang..\n           F#m           B\n bondoku melayang tego tenan..\n          E\n tangis tangisan..\n\n  A                B\n rungkad.. entek entekan..\n     E          D#m           C#\n tresno tulusku mung dinggo dolanan..\n F#m           B           E\n stop mencintaimu gawe aku ngelu..\n\n     A             B\n rungkad.. entek-entekan..\n   E                           C#m\n kelangan kowe sing paling tak sayang..\n           F#m           B\n bondoku melayang tego tenan..\n          E\n tangis tangisan..\n\n  A                B\n rungkad.. entek entekan..\n     E          D#m           C#\n tresno tulusku mung dinggo dolanan..\n F#m           B           E     C#\n stop mencintaimu gawe aku ngelu..\n F#m           B           E     C#\n stop mencintaimu gawe aku ngelu..\n F#m                         B\n stop mencintaimu.. gawe Aku\n A                  E\n ngelu ......",
+    "updatedAt": 1798155823804
+  },
+  {
+    "id": "ug_rz_241_fshg",
+    "title": "Cinta Sabun Mandi",
+    "artist": "Jaja Miharja",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jaja-miharja/cinta-sabun-mandi-chords-5489841",
+    "content": "[Intro]\nBb\n\n[Verse 1]\n        Bb\naduh nyai.. dengarkanlah..\n     Eb               F\ncintaku tulus.. dan suci...\n        Bb\nsama nyai..\n\n[Interlude]\nBb Eb F Bb\n\n[Verse 2]\n        Bb\nkalau kaca bisa pecah\n                 F\nkayu juga bisa patah..\n        Eb          F\ntapi cinta ku ka nyai..\n         Eb        F\ntak akan bisa berubah\n       Eb\nsampai tua cintaku\nF             Bb\n tak akan musnah..\n\n[Interlude]\n Eb Bb\n\n[Verse 3]\n        Bb\ncintaku kepada nyai..\n                     F\ntak seperti sabun mandi..\n          Eb        F\npabila sering dipakai\n        Eb           F\nmakin habis kurang wangi\n       Eb\npercayalah cintaku..\nF           Bb\n suci ka nyai..\n\n[Interlude]\nBb Eb F Bb\n\n[Chorus]\n         Bb\n  kujual baju celana\n          Bb\n  itu semua demi nyai\n         Eb        F\n  aku kerja jadi kuli\n          Bb\n  demi nyai..\n\nBb\n\n           Bb\n  walaupun madonna cantik\n             Bb\n  marilyn monroe juga cantik\n         Eb       F\n  tetapi bagiku lebih\n            Bb\n  cantik nyai..\n\n      Eb\naku rela..\n          F         Bb\nkorban harta demi nyai..\n      Eb\naku rela..\n          F         Bb\nkorban nyawa demi nyai..\n\n[Verse 4]\n        Bb\ncintaku kepada nyai..\n                     F\ntak seperti sabun mandi..\n          Eb        F\npabila sering dipakai\n        Eb           F\nmakin habis kurang wangi\n       Eb\npercayalah cintaku..\nF           Bb\n suci ka nyai..\n\nBb\n aduh, bagaimana nyai,\n\nurusan kakang teh\n                      Eb\nakang sudah habis-habisan\n                   F\nasal tau saja nyai, sebelum isinya\n\nlemarinya dulu akang sudah jual, demi nyai\n      Bb\njawab dong nyai..?\n\n[Chorus]\n         Bb\n  kujual baju celana\n          Bb\n  itu semua demi nyai\n         Eb        F\n  aku kerja jadi kuli\n          Bb\n  demi nyai..\n\n[Interlude]\nBb\n\n[Verse 5]\n           Bb\n  walaupun madonna cantik\n             Bb\n  marilyn monroe juga cantik\n         Eb       F\n  tetapi bagiku lebih\n            Bb\n  cantik nyai..\n\n      Eb\naku rela..\n          F         Bb\nkorban harta demi nyai..\n      Eb\naku rela..\n          F         Bb\nkorban nyawa demi nyai..\n\n[Outro]\n        Bb\nkalau kaca bisa pecah..\n                 F\nkayu juga bisa patah..\n        Eb         F\ntapi cintaku ka nyai..\n         Eb        F\ntak akan bisa berubah\n       Eb\nsampai tua cintaku\nF             Bb\n tak akan musnah..",
+    "updatedAt": 1798155823804
+  },
+  {
+    "id": "ug_rz_247_bhmt",
+    "title": "Karna Su Sayang",
+    "artist": "Aviwkila",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=ekqKCZYJg2g",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/aviwkila/karna-su-sayang-chords-2511255",
+    "content": "Credit to Aviwkila atas covernya\n\n[Intro]\nC G Am Em F C Dm7 G\n\n[Chorus]\n         C             G\nBiasa sa cinta satu sa pinta\n        Am        Em\nJang terlalu mengekang rasa\n      F              C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang\n\n              C                 G\nJangan kau berulah sa trakan mendua\n      Am                Em\nCukup jaga hati biar tambah cinta\n      F             C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang..\n\n     C           G\nDan ini semua tentang hati\n  Am            Em\nJadi coba pikir kembali\n   F                 C\nJanji tra mungkin sa ingkari\n   Dm7               G\nKarna alasan tra kabari\n   C             G\nKasih kau begitu curiga\n    Am          Em\nBerubah kini ko berbeda\n F                 C\nIkat sa kuat atas nama cinta\n       Dm7              G\nSa tra suka paksa itu masalahnya\n\n[Chorus]\n         C             G\nBiasa sa cinta satu sa pinta\n        Am        Em\nJang terlalu mengekang rasa\n      F              C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang\n\n              C                 G\nJangan kau berulah sa trakan mendua\n      Am                Em\nCukup jaga hati biar tambah cinta\n      F             C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang..\n\n  C                    G\nBiarkan cinta tumbuh sebisanya\n   Am                 Em\nCinta dan resah itu pelengkapnya\n     F                       C\nJang hanya datang dan tinggalkan lara\n     Dm7                   G\nSa tetap cinta walo tra bersuara\n\n[Instrumental]\nAm Em F C Am Em F G\n\n[Chorus]\n         C             G\nBiasa sa cinta satu sa pinta\n        Am        Em\nJang terlalu mengekang rasa\n      F              C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang\n\n              C                 G\nJangan kau berulah sa trakan mendua\n      Am                Em\nCukup jaga hati biar tambah cinta\n      F             C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang..\n\n[Instrumental]\nF Am\n\n      F             C\nKarna kalau sa su bilang\n             Dm7               G\nSa trakan berpindah karna su sayang..",
+    "updatedAt": 1798155824141
+  },
+  {
+    "id": "ug_rz_250_5z19",
+    "title": "Bunga Larangan",
+    "artist": "UG14",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=5vmess9vvWs",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ug14/bunga-larangan-chords-4029508",
+    "content": "[Verse 1]\nGm                             Cm\nSekuntum bunga larangan\nF               Gm\nTidak tercapai tangan\nGm                          Cm\nHaruman bunga semalam\nF                 D\nTerlerai sudah\n\n[Pre-Chorus]\nBb                    F\nInginku memilikimu\n                  Cm                   Gm\nDuri yang bisa menghalangnya\n\nBb                        F\nInginku menyayangimu\n                  Cm                    D\nSayangku insan tak punya apa\n\n[Chorus]\n  Cm              F\nAku musafir hina\n              Bb                  Gm   (F - Gm - F - Cm)\nKini terluka di taman cinta\nCm                           F\nEngkau yang aku sayang\n                   Bb\nBunga larangan\n               Eb                Cm\nSudah suratan takdir Tuhan\n                     D                              Gm\nMekarmu sayang di jambangan orang\n\n[Solo]\nCm F Gm Eb Cm A D Eb F Gm Eb F Gm\n\nGm                          Cm\nTerpaksa kau kutinggalkan\nF              Gm\nDalam sejarah cinta\nGm                              Cm\nTinggallah bunga tersayang\nF                   D\nDalam kenangan\nEb       Cm      D         Gm\nEngkaulah bunga larangan\n\n[Outro]\nGm Cm F Bb Eb D",
+    "updatedAt": 1798155824459
+  },
+  {
+    "id": "ug_rz_249_n45m",
+    "title": "Wajah Rahsia Hati",
+    "artist": "Fauziah Ahmad Daud",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=KGEJDjivdRM",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/fauziah-ahmad-daud/wajah-rahsia-hati-chords-3899651",
+    "content": "[Intro]\nAm G F Am\nAm G F Am\n\n[Verse 1]\nAm       G\nDalam kehidupan ini\n       F\nYang terindah\n  Am\nMelalui usia remaja\n  G\nSenda gurau suka duka\nF\nSering berganti\n    Am\nMeninggalkan kesan abadi\n\n[Chorus]\nDm       G      C       Am\nOh berdebar-debar hati nya\nDm    G     C\nKali pertama bmlaykrdertentang mata\nDm G C     Am\nInilah pengalaman\n Dm    F E\nHarus ditempuhi tiap insan\n\n[Verse 2]\nAm G\nKenakalan atau kesungguhan\n      F   Am\nSukar mencari perbezaan\nAm G\nBetapa kau cuba melindungi\nF   Am\nJelas di wajah rahsia hati\n\n[Solo]\nAm G F E\nBbm D# G# Cm Eb  A#\nDm G C F E",
+    "updatedAt": 1798155824490
+  },
+  {
+    "id": "ug_rz_246_xt6r",
+    "title": "Hanya Suatu Persinggahan",
+    "artist": "Iklim",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=41DPr4QcVEE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iklim/hanya-suatu-persinggahan-chords-4241425",
+    "content": "F Am G F\n\nE E Am G\nF E E\n\n           Am           G\nDi sini kasih pernah berbunga\n         F            E\nTiada harum tiada warna\n         Am              G\nDi sini cinta pernah membara\n         F            E\nTanpa bahang dan tanpa apinya\nAm                G\nBegini yang ku rasa\n    F         E\nHidup kita berdua\n\n           Am             G\nDi sini langit mendung selalu\n         F            E\nTiada cahaya menyinariku\n         Am            G\nDi sini aku tiada berdaya\n         F            E\nMengikut kata tanpa bicara\nAm                G\nKerana engkau tahu\n    F         E        Am\nAku tidak sepadan denganmu\n\nAm G Am G\n\n  E\nHubungan kita suatu\nAm\npersinggahan\n            Dm           Am\nBukan pengabadian yang rela\n  E               Am\nPemergianku oh kerana terpaksa\n       Dm               Am\nDemi hidup yang lebih sempurna\n\n    E\nAnggaplah kehadiranku\n          Am\nHanya satu persinggahan\n         F\nAku tidamalykordk menjanjikan\n              E\nMahligai impian\n       F   G     Am\nSebagaimana kau harapkan\n\nF Dm F Am F E\nF Dm E E\n\nAm                      G\nBiarlah jauh dari pandangan\n         F            E\nDaripada dekat penuh seksa\nAm                    G\nBiar berduka biar melara\n         F            E\nDari sengketa sepanjang masa\nAm                 G\nJanganlah engkau harapkan\n    Am         E\nKu menghambakan diri\n\nAm                      G\nNanti kau tahu ertinya sepi\n          F            E\nBagaikan pisau menghiris api\nAm                      G\nNanti kau tahu ertinya rindu\n         F            E\nBagai tertusuk duri sembilu\nAm                G\nBatin akan tersiksa\n    Am         E       Am\nJasad pasti merana olehnya\n\nAm G Am G\n\n  E\nHubungan kita suatu\nAm\npersinggahan\n            Dm           Am\nBukan pengabadian yang rela\n  E               Am\nPemergianku oh kerana terpaksa\n       Dm               Am\n\nDemi hidup yang lebih sempurna",
+    "updatedAt": 1798155824503
+  },
+  {
+    "id": "ug_rz_252_n375",
+    "title": "Culik Aku Dong",
+    "artist": "Nisa Fauzia",
+    "key": "",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=nI6oQuRiK4s",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nisa-fauzia/culik-aku-dong-chords-3173204",
+    "content": "[Intro]\nAm F C G\n\nAm F C G\n\n[Verse 1]\nAm        F            C\n sayang kamu.. ada dimana..\n            G\ntlah lama nggak.. jumpa\nAm        F               C\n dan ku coba.. untuk bertahan..\n       G\nsaat kita.. berjauhan\n\nAm\n haruskah ku berlari kepadamu kasih\nF\n hatiku tak bisa terus menerus begini\nC                             G\n disini sendiri terpenjara sepi..\n\n[Chorus]\n                 Am\nayo sayang culik aku dong\n                    F\naku bosan dirumah cuma bengong\n                   C\nsendirian hatiku jadi kosong\n                       G\nsungguh bosan ini kian merongrong\n\n                   Am\ncepet sayang culik aku dong\n                       F\nrasa rinduku sudah tak tertolong\n                         C\nkasih sayangku kini tlah kau borong\n                      G\ncepat datang kemari jangan bohong..\n\n[Intro]\nAm F C G x4\n\n[Verse 2]\nAm        F            C\n sayang kamu.. ada dimana..\n            G\ntlah lama nggak.. jumpa\nAm        F               C\n dan ku coba.. untuk bertahan..\n       G\nsaat kita.. berjauhan\n\nAm\n haruskah ku berlari kepadamu kasih\nF\n hatiku tak bisa terus menerus begini\nC                             G\n disini sendiri terpenjara sepi..\n\n[Chorus]\n                 Am\nayo sayang culik aku dong\n                    F\naku bosan dirumah cuma bengong\n                   C\nsendirian hatiku jadi kosong\n                       G\nsungguh bosan ini kian merongrong\n\n                   Am\ncepet sayang culik aku dong\n                       F\nrasa rinduku sudah tak tertolong\n                         C\nkasih sayangku kini tlah kau borong\n                      G\ncepat datang kemari jangan bohong..\n\n                 Am\nayo sayang culik aku dong\n                    F\naku bosan dirumah cuma bengong\n                   C\nsendirian hatiku jadi kosong\n                       G\nsungguh bosan ini kian merongrong\n\n                   Am\ncepet sayang culik aku dong\n                       F\nrasa rinduku sudah tak tertolong\n                         C\nkasih sayangku kini tlah kau borong\n                      G\ncepat datang kemari jangan bohong..\n\n[Outro]\nAm F C G\n\nhttps://www.youtube.com/watch?v=nI6oQuRiK4s",
+    "updatedAt": 1798155824732
+  },
+  {
+    "id": "ug_rz_251_8v62",
+    "title": "Mengusung Rindu",
+    "artist": "Achik Spin",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=H5mBRsAolIQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/achik-spin/mengusung-rindu-chords-1212460",
+    "content": "Intro Am F Am C Am\n\nAm Dm\nDalam hati ini ada nama mu\nG C\nNama seorang insan yang aku rindu\nAm Dm\nDalam diri ini ada sayang mu\nG C\nSayangnya diri mu tidak mengerti\n\nAm Dm\nDalam senyuman ini ada tangisan\nG C\nTangisan seorang insan terluka\nAm Dm\nDalam jiwa ini ada pilunya\nG C\nPilu yang membuat aku menangis\nAm\nOh hibanya... ( oh... )\n\nC F\nSayu hati... sayu sekali\nG\nMelihat engkau berpimpin tangan\nC\nDengan sidia\nC F\nSakit hati... sakit sekali\nG C\nPabila cinta yang aku beri tak dihargai\n\nF C Dm C\nSungguh terhina letih tidak bermaya\nF Am G\nRasa terkilan bunga yang ku puja\nG C\nKini mekar harum di jambangan orang\nF C\nKau yang ku sayang\nDm C\nAku yang gundah\n\nF\nKalau tahu sakit begini\nG\nTidak aku bermain cinta\nDm\nKalau tahu siksa begini\nG\nTidak aku menyanyangi mu\nDm\nPilu resah di hati ini\nF\nMengusung rindu...\nAm\nKu tak berdaya\n\n~~~~~~~~~~~~~ THANK YOU ~~~~~~~~~~~~~~~",
+    "updatedAt": 1798155824856
+  },
+  {
+    "id": "ug_rz_254_8q0q",
+    "title": "Tiada Lagi Kidungmu",
+    "artist": "Lefthanded",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=-9iaeEPLIMo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/lefthanded/tiada-lagi-kidungmu-chords-557505",
+    "content": "[Verse]\nBm                 D\nAir mata yang berderai\nEm\nSiapa yang menghapuskan\nG                  D\nHati kering dan gersang\n      A\nSiapa yang meneduhkan\nBm                      D\nSedangkan kau yang ku sayang\nEm\nTelah pergi dari ku\nG           D          A\n  Dengan cinta dan harapan hidupku\n      Bm\nOh sayang\n\n[Chorus]\nEm                   A\nTiada lagi ku dengar kidungmu\nF#                   Bm\nTiada lagi derai tawamu\n      Em              G\nHanya kesepian yang kian\n           D\nMencengkam jiwaku\nEm                 A\nMalam malam dingin membeku\n     F#            Bm\nHari hari kian kelabu\n      Em             G\nDalam doa kudus ku sebut nama mu\n     A          D\nCintaku... Oh sayang\n     Bm\nOh sayang\n     G            D\nDamailah kau di sana\n     G    Em        D\nDi sisi Tuhan yang Esa",
+    "updatedAt": 1798155825134
+  },
+  {
+    "id": "ug_rz_257_k3fb",
+    "title": "Sudah Cukup Sudah",
+    "artist": "Nirwana Band",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nirwana-band/sudah-cukup-sudah-chords-1159840",
+    "content": "Intro: F#m D E C# 2x\n\n[Verse]\nF#m D E A\ninikah caramu membalas cintaku\nBm C#\nkau nodai cinta yang ku beri\nF#m D E A\ninikah caramu membalas sayangku\nBm C#\nkau lukai sayangku untukmu..\n\n[Bridge]\nE A\nteganya kau menari diatas tangisanku\nBm C#\nkau permainkanku sesuka hatimu..\n\nChorus (1)\nF#m Bm\nsudah cukup cukup sudah..\nE A\ncukup sampai disini saja..\nF#m Bm\ndaripada hati gelisah\nC#\ncintaku kau balas dengan dusta..\n\nChorus (2)\nF#m Bm\nsudah cukup cukup sudah\nE A\ncukup sampai disini saja..\nF#m Bm\ndaripada batin tersiksa..\nC#\nlebih baik ku pergi saja..\n\nV\nerse\nF#m D E A\ntelah berulangkali kucoba mengalah\nBm C#\nternyata sabarku tak berarti untukmu..\n\nBridge &ndash; Chorus (1) & (2)\n\nF#m D E C#\nF#m D E C#\n\nBridge &ndash; Chorus (2)\n\nA#m C#\nsudah cukup cukup sudah..\nF#m B\ncukup sampai disini saja..\nA#m C#\ndaripada hati gelisah\nEb\ncintaku kau balas dengan dusta..\n\nA#m C#\nsudah cukup cukup sudah\nF#m B\ncukup sampai disini saja..\nA#m C#\ndaripada batin tersiksa..\nEb\nlebih baik ku pergi saja..",
+    "updatedAt": 1798155826851
+  },
+  {
+    "id": "ug_rz_255_yjeu",
+    "title": "Mendung Tak Bererti Hujan",
+    "artist": "Ella",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ella/mendung-tak-bererti-hujan-chords-3144014",
+    "content": "[Intro]\nDm  E  Am\n\n[Verse]\n    Am\nMasa lalu hitam di dalam hidupku\n     Dm\nDapatkah ku jadikan putih\n    G\nKegagalan cintaku juga keyakinan\n     C\nTergoyah oleh keadaan\n   F                Dm\nMiskin jiwa dan ragaku\n        G                     Am  G\nBagai hidup di padang yang tandus\n    F\nBegitu beratnya...\n      Dm          Bm         E\nBeban yang ada di jalan hidupku ho..\n\n     Am\nBila kau percaya\n                  Dm\nBahwa hari-hari selalu berganti\n       G\nTakkan selamanya awan-awan hitam\n       C\nMenghantui hidupmu\n\n[Pra-Chorus:]\n   F                  Dm\nMendung tak berarti hujan\n         G             Am  G\nYakinlah itu suatu cobaan\n      F                 E\nMasih ada waktu dan kesempatan\n        Am\nTuk meraih cita\n\n[Chorus]\n      Dm  G                C\nAku ingin... mencari ketenangan diri\n       Dm       E                Am    A\nAgar hidup ini..bukanlah sekedar mimpi Oh.\n      Dm  G                 C       F\nAku ingin..oo..kau tahu isi hatiku..uu..\n            Dm          Bm\nCintaku padamu, kasihku padamu\n          E\nPutih tak ternoda...\n        Am  G  F  G\nUntuk dirimu...\n        Am   G  F  G\nHanya untukmu....\n        Am\nHanya untukmu....\n\n[Instrumental]\nDm  G  C\n\n[Pra-Chorus:]\n   F                  Dm\nMendung tak berarti hujan\n         G             Am  G\nYakinlah itu suatu cobaan\n      F                 E\nMasih ada waktu dan kesempatan\n        Am\nTuk meraih cita\n\n[Chorus]\n      Dm  G                C\nAku ingin... mencari ketenangan diri\n       Dm       E                Am    A\nAgar hidup ini..bukanlah sekedar mimpi Oh.\n      Dm  G                 C       F\nAku ingin..oo..kau tahu isi hatiku..uu..\n            Dm          Bm\nCintaku padamu, kasihku padamu\n          E\nPutih tak ternoda...\n        Am  G  F  G\nUntuk dirimu...\n        Am   G  F  G\nHanya untukmu...\n\n[Outro]\n        Am  G  F  G\nUntuk dirimu...\n        Am   G  F  G  A\nHanya untukmu...",
+    "updatedAt": 1798155826851
+  },
+  {
+    "id": "ug_rz_248_rsd1",
+    "title": "Aku Yang Dulu Bukanlah Yang Sekarang",
+    "artist": "Tegar",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/user/tab/view?h=gNS503g0Yc9kAUOICO1107a_&tab_id=24739785",
+    "content": "Intro: Bm Em A D G Em F#m Bm\n\n         Bm                     Em\nAku yang dulu bukanlah yang sekarang\n         A                    D\nDulu ditendang sekaRang ku disayang\n          G              Em\nDulu dulu dulu ku menderita\n   F#m           Bm\nsekaRang aku bahagia\n\n         Bm               Em\nCita &ndash; citaku menjadi orang kaya\n       A               D\nDulu ku susah sekarang Alhamdullilah\n      G                    Em\nBersyukurlah pada yang maha kuasa\n       F#M              Bm\nmemberi jalan untukmu semua\n\n[Chorus]\n      Bm                Em\nhidupku dulunya seorang pengamen\n       A                 D\npulang malam selalu bawa uang recehan\n     G                 Em\nmengeJar cita &ndash; cita paLing mulia\n      F#M            Bm\nmembantu keluarga di rumah\n     Bm                 Em\nsekolah dulu ku tak punya biaya\n      A                 D\nterpaksa ku harus mencari nafkah\n       G               Em\ntetaPi aku tak berputus asa\n         F#M                  Bm\npasti yang kuasa memberi jalannya\n\nSolo: Bm Em A D G Em F#M Bm\n\n     Bm                 Em\nhidupku dulunya seorang pengamen\n       A                    D\npulang malam selalu bawa uang recehan\n     G                 Em\nmengeJar cita &ndash; cita paLing mulia\n     F#M              Bm\nBersyukur masuk dapur rekaman\n\n     Bm                  Em\nhidupku dulunya seorang pengamen\n       A                   D\npulang malam selalu bawa uang recehan\n     G                 Em\nmengeJar cita &ndash; cita paLing mulia\n     F#M               Bm\nBersyukur masuk dapur rekaman\n\n     Bm                 Em\nsekolah dulu ku tak punya biaya\n      A                  D\nterpaksa ku harus mencari nafkah\n       G                    Em\npaling bisa bantu dengan penuh cinta\n   F#M          Bm\nCinta yang penuh warna\n\n         Bm                 Em\nAku yang dulu bukanlah yang sekarang\n      A                    D\nDulu ditendang sekaRang ku disayang\n        G             Em\nDulu dulu dulu ku menderita\n    F#M         Bm\nsekaRang aku bahagia\n\n        Bm                  Em\nCita &ndash; citaku menjadi orang kaya\n     A                 D\nDulu ku susah sekarang Alhamdullilah\n     G                     Em\nBersyukurlah pada yang maha kuasa\nF#M\nmemberi&hellip; ooo&hellip;\nF#M                  Bm\nmemberi jalan untukmu semua",
+    "updatedAt": 1798155826851
+  },
+  {
+    "id": "ug_rz_256_ido6",
+    "title": "Cintamu Mekar Di Hati",
+    "artist": "MAY (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/may-malaysia/cintamu-mekar-di-hati-chords-627666",
+    "content": "[Verse]\nEm         D                Em\nKau umpama bunga yang mekar di hatiku\n    C           D              Em\nKu harap kau mekarlah selama-lamanya\nEm         D                Em\nKau umpama bintang menyinari hidupku\nC           D             Em\nKu harap kau terus bersinar\n\n[Bridge]\n   Bm            Em\nKetika kau perlukan aku\nAm                   Em\nSentiasa aku ada di sisi mu\nBm               C                G\nKetika ku rindu padamu terasa cinta\n          D\nSemakin dalam...\n\n[Chorus]\n    G\nSayang...\n           Bm             C           D\nKasihku abadi cinta mu mekar di hati ini\n       C                 D\nKau dalam ingatan di sepanjang hayatku\n      C              D          G\nDemi teguhnya cinta selama-lamanya\n\n[Bridge]\n   Bm            Em\nKetika kau perlukan aku\nAm                   Em\nSentiasa aku ada di sisi mu\nBm               C                G\nKetika ku rindu padamu terasa cinta\n          D\nSemakin dalam...\n\n[Chorus]\n    G\nSayang...\n           Bm             C           D\nKasihku abadi cinta mu mekar di hati ini\n       C                 D\nKau dalam ingatan di sepanjang hayatku\n      C              D          G\nDemi teguhnya cinta selama-lamanya\n\nEm         D                Em\nKau umpama bunga yang mekar di hatiku\n    C           D              Em\nKu harap kau mekarlah selama-lamanya\nEm         D                Em\nKau umpama bintang menyinari hidupku\nC           D             Em    Em Bm C\nKu harap kau terus bersinar",
+    "updatedAt": 1798155826852
+  },
+  {
+    "id": "ug_rz_253_rvik",
+    "title": "Satu Rasa Cinta",
+    "artist": "Arief",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/arief/satu-rasa-cinta-chords-4827608",
+    "content": "C D Em\nC D Em\n\n             Em\njangan tanya bagaimana esok\n             D\nku tak ingin menerka perasaan ini\n          C\nyang ku tahu\n      D           Em\nhari ini ku mencintaimu\n          D\nyang ku tahu\n                    Em  B\nku sangat menyayangimu\n\n          Em\nbiarlah semua berlalu\n         D\njalani seperti apa adanya\n            C\nbunga kan mekar\n        D          Em\nmeski kemarau melanda\n            D\nbunga kan mekar\n                   B\nmeski kemarau melanda\n\n          Em\nbukan ku ingin memastikan\n             D\nakulah cinta sejatimu\n           Am\nyakinkan hatimu\nakulahmlykord takdir yang engkau\nEm    B\nnantikan\n\n             Em\nku ingin kau merasa tentram\n            D\nbiarlah berada di sampingku\n          Am\nkarna diriku sangat\n           Em\nmenyayangimu\n\n    C           D\nku akan membuktikan\n           Em\ncinta dihatimu\n       C        D         Em\nsatu rasa menggapai bahagia\n     C\nku pinang   dirimu\n  D           Em\nsebagai teman hidupku\n              C\nberjanjilah kasih\n     D        Em\nsetia bersamaku\n\nEm  D  Am  Em\nC D Em\nC D Em\n\n          Em\nbiarlah semua berlalu\n         D\njalani seperti apa adanya\n            C\nbunga kan mekar\n        D          Em\nmeski kemarau melanda\n            D\nbunga kan mekar\n                   B\nmeski kemarau melanda\n\n          Em\nbukan ku ingin memastikan\n             D\nakulah cinta sejatimu\n           Am\nyakinkan hatimu\nakulah takdir yang\n        Em    B\nengkau nantikan\n\n             Em\nku ingin kau merasa tentram\n            D\nbiarlah berada di sampingku\n          Am\nkarna diriku sangat\n           Em\nmenyayangimu\n\n    C           D\nku akan membuktikan cinta\n     Em\ndihatimu\n       C        D         Em\nsatu rasa menggapai bahagia\n     C\nku pinang dirimu\n  D           Em\nsebagai teman hidupku\n              C\nberjanjilah kasih\n     D        Em\nsetia bersamaku\n\nEm  D  Am  Em\nC D Em\nC D Em",
+    "updatedAt": 1798155826852
+  },
+  {
+    "id": "ug_rz_260_h58d",
+    "title": "Hentian Ini",
+    "artist": "XPDC",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=0gd1bRlqTWc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/xpdc/hentian-ini-chords-664052",
+    "content": "[Intro]\nAb Bb\nCm    Ab    Ab Bb x4\n\n[Verse 1]\nCm      Ab     Bb                    Cm\nDi hentian ini    tertinggal dalam kesunyian\nCm      Ab     Bb                    Cm\nDi hentian ini    bermacam bayang menjelma\n\n[Interlude]\nAb    Ab Bb\nCm    Ab    Ab Bb\n\n[Verse 2]\nCm       Ab        Bb                    Cm\nKau nyalakan cinta    terbakar jiwa yang begini\nCm       Ab       Bb                  Cm\nKau curahkan rasa    hanyut di lautan api\n\n[Chorus]\nFm               Ab     Bb              G\n   Sedang aku berkelana    pahit manis aku rindu\nFm              Ab              Bb\n   Hingga aku diasyikkan sejuta mimpi\n     Eb        Dm    Cm   Bb\n   Sebuah mahligai impian\n           Ab              Bb\n   Akan ku turuti walaupun aku\n       Eb     Dm         Cm     Bb\n   Tak tahu lagi ke mana arahnya\n             Ab            Bb           Cm\n   Tak ingin aku hancur sendiri dimakan waktu\n\n[Verse 3]\nCm       Ab     Bb                     Cm\nKau di mana jua    terdamping di dalam hatiku\nCm      Ab       Bb                  Cm\nKau apa pun kita    tetap di hentian ini\n\n[Solo]\nFm Bb Eb G\nFm Bb Eb Fm G Ab Bb Cm\n\n[Chorus]\nFm               Ab     Bb              G\n   Sedang aku berkelana    pahit manis aku rindu\nFm              Ab              Bb\n   Hingga aku diasyikkan sejuta mimpi\n     Eb        Dm    Cm   Bb\n   Sebuah mahligai impian\n           Ab              Bb\n   Akan ku turuti walaupun aku\n       Eb     Dm         Cm     Bb\n   Tak tahu lagi ke mana arahnya\n             Ab            Bb           Cm\n   Tak ingin aku hancur sendiri dimakan waktu\n\nFm               Ab     Bb              G\n   Sedang aku berkelana    pahit manis aku rindu\nFm              Ab              Bb\n   Hingga aku diasyikkan sejuta mimpi\n     Eb        Dm    Cm   Bb\n   Sebuah mahligai impian\n           Ab              Bb\n   Akan ku turuti walaupun aku\n       Eb     Dm         Cm     Bb\n   Tak tahu lagi ke mana arahnya\n             Ab            Bb           Cm\n   Tak ingin aku hancur sendiri dimakan waktu\n\nFm               Ab     Bb              G\n   Sedang aku berkelana    pahit manis aku rindu\nFm              Ab              Bb\n   Hingga aku diasyikkan sejuta mimpi\n     Eb        Dm    Cm   Bb\n   Sebuah mahligai impian\n           Ab              Bb\n   Akan ku turuti walaupun aku\n       Eb     Dm         Cm     Bb\n   Tak tahu lagi ke mana arahnya\n             Ab            Bb           Cm\n   Tak ingin aku hancur sendiri dimakan waktu",
+    "updatedAt": 1798155827540
+  },
+  {
+    "id": "ug_rz_261_n4cv",
+    "title": "Look What Youve Done",
+    "artist": "Jet",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=i77QVCt0D4U",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/jet/look-what-youve-done-chords-202628",
+    "content": "[Verse 1]\n\nC                     G\nTake my photo off the wall\n                 Am      Am/G     F\nIf it just won't sing for you\nC                               G\n'Cause all that's left has gone away\n                    Am        Am/G           D\nAnd there's nothing there for you to prove\n\n[Chorus]\n\nF                    G\nOh, look what you've done\n              C    C/B    Am    Am/G\nYou've made a fool of everyone\nF                            G\nOh well, it seems likes such fun\n          C         C/B      Am   Am/G   D\nUntil you lose what you had won         hoo~\n\n[Verse 2]\n\nC                        G\nGive me back my point of view\n                    Am        Am/G     F\n'Cause I just can't think for you\nC                      G\nI can hardly hear you say\n                  Am   Am/G   D\nWhat should I do, well you choose\n\n[Chorus]\n\nF                    G\nOh, look what you've done\n              C    C/B    Am    Am/G\nYou've made a fool of everyone\nF                            G\nOh well, it seems likes such fun\n          C         C/B      Am   Am/G\nUntil you lose what you had won\n\n[Bridge]\n\nF                    G\nOh, look what you've done you've made a\n   Ab  Bb      F\n  fool of everyone\n   Ab  Bb      F\nA fool of everyone\n   Ab  Bb      C\nA fool of everyone\n\n[Verse 3]\n\nC                     G\nTake my photo off the wall\n                 Am      Am/G     F\nIf it just won't sing for you\nC                               G\n'Cause all that's left has gone away\n                    Am        Am/G         D\nAnd there's nothing there for you to do\n\n[Chorus]\n\nF                    G\nOh, look what you've done\n              C    C/B    Am    Am/G\nYou've made a fool of everyone\nF                            G\nOh well, it seems likes such fun\n          C         C/B      Am   Am/G\nUntil you lose what you had won\n\n[Outro]\n\nF                    G\nOh, look what you've done you've made a\n   Ab  Bb      F\n  fool of everyone\n   Ab  Bb      F\nA fool of everyone\n   Ab  Bb      C\nA fool of everyone",
+    "updatedAt": 1798155827547
+  },
+  {
+    "id": "ug_rz_258_sn0b",
+    "title": "Titian Perjalanan",
+    "artist": "XPDC",
+    "key": "",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=S0dYr-2_T6Y",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/xpdc/titian-perjalanan-chords-1186451",
+    "content": "[Intro]\n\n   Am   C  G  x2\n\ne|----------0---------0--------0-----0---|\nB|--------1----------1-------1-----1-----|\nG|---0-2-2------0-2-2------0-----2-------|\nD|---------------------------------------|\nA|---------------------------------------|\nE|---------------------------------------|\n\n   Am                  G\n   Siulan kedamaian nanti kepulangan\n        C\n   Saat ditunggu hampir luput\n   F                Dm           E\n     Tenang kurindukan bayangan semalam\n   Am                     G\n   Sedetik kita bertemu dalam impianku\n          C\n   Tak pernah luput gambaranku\n   F               Dm        E\n      Bina cinta satu kemari sayangku\n\n         Am        F      G             Am\n   Perjalanan dititian masa kita perlukan\n   F            G\n   Perjalanan masa kita\n\n   Am                    G\n   Seminit kita berlagu ada lagi waktu\n          C\n   Dengan ingatan tulus insan\n   F                 Dm         E\n      Kita makhluk tuhan kita dijadikan\n\n        Am        F      G             Am\n   Perjalanan dititian masa kita perlukan\n   Am           F         G\n   Perjalanan masa kita\n\n         C          F\n   Zaman berzaman teguh ikatan\n         G         C     B        Am\n   Sempurna insan itu harapan padaku\n    F       G\n   Aku harapkan\n         C            F\n   Zaman berzaman tinggal harapan\n        G          C       B           Am\n   Semurni kasih kita dendangkan berlagu\n    F        G\n   Aku nyanyikan\n\n[Solo]\n\nC     G     Dm      E\n\nF     G\n\nC     G     Dm      E\n\nF     G\n\n       Am        F       G            Am\n   Perjalanan dititian masa kita perlukan\n   Am            F          G\n   Perjalanan masa kita\n\n       C          F\n   Zaman berzaman teguh ikatan\n         G         C     B        Am\n   Sempurna insan itu harapan padaku\n    F       G\n   Aku harapkan\n         C            F\n   Zaman berzaman tinggal harapan\n        G          C       B           Am\n   Semurni kasih kita dendangkan berlagu\n    F        G\n   Aku nyanyikan",
+    "updatedAt": 1798155827571
+  },
+  {
+    "id": "ug_rz_262_kkhn",
+    "title": "Bad Day",
+    "artist": "Daniel Powter",
+    "key": "Eb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=gH476CxJxfg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/daniel-powter/bad-day-chords-202343",
+    "content": "Artist: Daniel Powter\nSong: Bad Day\n\nDuring verse:\nD/A     x00235\nGadd9   3x04x5 or 3x0435\nA       x02225\nEmadd9  02x002\nEm      02x003\n\n[Intro]\nD  G  A  Em7\n\n[Verse 1]\nD/A           Gadd9                     A     Emadd9 Em\n  Where is the moment when we need it the most\nD/A                 Gadd9                  A   Emadd9 Em\n  You kick up the leaves and the magic is lost\nBm                    A                    G\n  They tell me your blue sky's faded to grey\n                  D               Em\nThey tell me your passion's gone away\n                              A  Em7 A\nAnd I don't need no carrying on\n\nD/A                   Gadd9                  A  Emadd9 Em\n  You're standing in line just to hit a new low\nD/A                 Gadd9                   A  Emadd9 Em\n  You're faking a smile with the coffee to go\nBm                  A                   G\n  You tell me your life's been way off line\n                   D            Em\nYou're falling to pieces every time\n                             A\nAnd I don't need no carrying on\n\n[Chorus]\n                      D\n'Cause you had a bad day\n                   G\nYou're taking one down\n                Em                    A\nYou sing a sad song just to turn it around\n                    D\nYou say you don't know\n                   G\nYou tell me don't lie\n                Em                    A\nYou work at a smile and you go for a ride\n               Bm\nYou had a bad day\n                  A\nThe camera don't lie\n                    G                         D\nYou're coming back down and you really don't mind\n               Em   A\nYou had a bad day\n              D\nYou had a bad day\n\n[Fill]\n\nD G A Em7\n\nD G A Em7\n\nBm                 A          G\nWell, you need a blue sky holiday\n                   D                 Em\nThe point is they laugh at what you say\n                             A\nAnd I don't need no carrying on\n\n[Chorus]\n                      D\n'Cause you had a bad day\n                   G\nYou're taking one down\n                Em                    A\nYou sing a sad song just to turn it around\n                    D\nYou say you don't know\n                   G\nYou tell me don't lie\n                Em                    A\nYou work at a smile and you go for a ride\n               Bm\nYou had a bad day\n                  A\nThe camera don't lie\n                    G                         D\nYou're coming back down and you really don't mind\n               Em   A\nYou had a bad day\n\n[Bridge]\nF\nSometimes the system goes on the blink\n         Bb\nAnd the whole thing it turns out wrong\n     F\nYou might not make it back and you know\n                Bb\nThat you could be well, oh, that strong\nD                G                 A  Emadd9 Em\nWell, I'm not wrong\n\nD                G                           A\nSo where is the passion when you need it the most\n\nOh, you and I\nD                G                       A\nYou kick up the leaves and the magic is lost\n\n[Final Chorus]\n                      D\n'Cause you had a bad day\n                   G\nYou're taking one down\n                Em                    A\nYou sing a sad song just to turn it around\n                    D\nYou say you don't know\n                   G\nYou tell me don't lie\n                Em                    A\nYou work at a smile and you go for a ride\n               Bm\nYou had a bad day\n                      Bb\nYou've seen what you like\n                D                  E\nAnd how does it feel for one more time\n               G   A\nYou had a bad day\n           D  G  Em  A  x4 (fade out)\nHad a bad day",
+    "updatedAt": 1798155827673
+  },
+  {
+    "id": "ug_rz_259_efdp",
+    "title": "Birds Of A Feather",
+    "artist": "Billie Eilish",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=V9PVRfjEBTI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/billie-eilish/birds-of-a-feather-chords-5270913",
+    "content": "[Intro]\nD\n (I want you to stay)\n\n[Verse 1]\n              D\nI want you to stay\n                Bm\n'Til I'm in the grave\n            Em\n'Til I rot away, dead and buried\n                A\n'Til I'm in the casket you carry\n                     D\nIf you go, I'm goin' too, uh\n                     Bm\n'Cause it was always you (Alright)\n                   Em\nAnd if I'm turnin' blue, please don't save me\n                A\nNothin' left to lose without my baby\n\n[Refrain]\nD                                                    Bm\n Birds of a feather, we should stick together, I know\n\nI said I'd never think I wasn't better alone\nEm\n  Can't change the weather, might not be forever\n       A\nBut if it's forever, it's even better\n\n[Pre-Chorus]\nD                                 Bm\n And I don't know what I'm cryin' for\n                               Em\nI don't think I could love you more\n                                 A\nIt might not be long, but, baby, I\n\n[Chorus]\n                                  D\nI'll love you 'til the day that I die\n                    Bm\n'Til the day that I die\n                         Em\n'Til the light leaves my eyes\n                    A\n'Til the day that I die\n\n[Verse 2]\n              D\nI want you to see, hmm\n                Bm\nHow you look to me, hmm\n               Em\nYou wouldn't believe if I told ya\n                   A\nYou would keep the compliments I throw ya\n                      D\nBut you're so full of shit, uh\n               Bm\nTell me it's a bit, oh\n                  Em\nSay you don't see it, your mind's polluted\n              A\nSay you wanna quit, don't be stupid\n\n[Pre-Chorus]\nD                                 Bm\n And I don't know what I'm cryin' for\n                               Em\nI don't think I could love you more\n                              A\nMight not be long, but, baby, I\n                    D\nDon't wanna say goodbye\n\n[Chorus]\n                                                                          Bm\nBirds of a feather, we should stick together, I know ('Til the day that I die)\n                                                                       Em\nI said I'd never think I wasn't better alone ('Til the light leaves my eyes)\n                                                                    A\nCan't change the weather, might not be forever ('Til the day that I die)\n\nBut if it's forever, it's even better\n\n[Post-Chorus]\nD                      Bm\n I knew you in another life\n                               Em\nYou had that same look in your eyes\n                            A\nI love you, don't act so surprised\n\n[Outro]\nD Bm Em A",
+    "updatedAt": 1798155827685
+  },
+  {
+    "id": "ug_rz_267_dsn8",
+    "title": "Seperti Mati Lampu",
+    "artist": "Nassar",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nassar/seperti-mati-lampu-chords-3255422",
+    "content": "[Intro]\nAm &nbsp;G &nbsp;F &nbsp;E\nAm\nAm G F E &nbsp;(2x)\n\n[Verse]\nAm\nJanganlah kau tanyakan\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; G\nBesarnya cintaku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;F\nKu persembahkan untukmu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; E\nHanya kepadamu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Am\nOh dan janganlah\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;G\nKau ragukan luasnya cintaku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  F\nYang putih tulus untukmu\n&nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; E\nHanya kepadamu\nDm\nLuasnya laut\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Am\nTak seluas cinta yang kupunya\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;B\nTak sedalam cinta yang ku rasa\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;E\nCintaku satu untukmu\n\n[Chorus]\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Am\nSeperti mati lampu ya sayang\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\nSeperti mati lampu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   G\nCintaku tanpamu ya sayang\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp; E\nBagai malam tiada berlalu\n&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;Am\nSeperti mati lampu ya sayang\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp;Dm\nSeperti mati lampu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; G\nCintaku tanpamu ya sayang\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; C &nbsp; &nbsp;&nbsp; &nbsp; E\nBagai malam tiada berlalu\n\n[Verse]\nAm\nJanganlah kau tanyakan\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;G\nBesarnya cintaku\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;F\nKu persembahkan untukmu\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;E\nHanya kepadamu\nDm\nLuasnya laut\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp;Am\nTak seluas cinta yang kupunya\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; B\nTak sedalam cinta yang ku rasa\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;E\nCintaku satu untukmu\n\n[Chorus]\n                 Am\nSeperti mati lampu ya sayang\n                 Dm\nSeperti mati lampu\n              G\nCintaku tanpamu ya sayang\n                C       E\nBagai malam tiada berlalu\n                 Am\nSeperti mati lampu ya sayang\n                 Dm\nSeperti mati lampu\n                        G\nCintaku tanpamu ya sayang\n                C        E\nBagai malam tiada berlalu\n\n[Chorus]\nN.C.\nSeperti mati lampu ya sayang\nN.C.\nSeperti mati lampu\nN.C.\nCintaku tanpamu ya sayang\n                        E\nBagai malam tiada berlalu\n                 Am\nSeperti mati lampu ya sayang\n                 Dm\nSeperti mati lampu\n                        G\nCintaku tanpamu ya sayang\n                C        E\nBagai malam tiada berlalu\n\n                 Am\nSeperti mati lampu ya sayang\n                 Dm\nSeperti mati lampu\n              G\nCintaku tanpamu ya sayang\n                C       E\nBagai malam tiada berlalu\n                 Am\nSeperti mati lampu ya sayang\n                 Dm\nSeperti mati lampu\n                        G\nCintaku tanpamu ya sayang\n                C        E\nBagai malam tiada berlalu",
+    "updatedAt": 1798155829744
+  },
+  {
+    "id": "ug_rz_266_wuam",
+    "title": "Mengapa Kau Berubah",
+    "artist": "Valdy Nyonk",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/valdy-nyonk/mengapa-kau-berubah-chords-5323419",
+    "content": "[Intro]\nF#m  E  Bm  F#m\n\n[Verse 1]\nF#m\nmengapa kau berubah\n              E\ndan mencoba untuk berpaling tadah\n          Bm\ntak kusangka dan tak kuduga\n            C#\nmengapa kau berubah&hellip;\n\nF#m\njika memang aku bersalah\n            E\ntolong jelaskan jangan berkilah\n Bm                     C#\naku   siap untuk segera berubah&hellip;\n\n[Chorus]\n          F#m\n tak ada angin tak ada hujan\n             E\n mengapa dirimu ingin usaikan\n         Bm\n apa dirimu\n                    F#m\n sudah ada penggantiku\n\n            F#m\n bagaikan petir di siang hari\n              E\n kini hati hancur kau sakiti\n             Bm\n mudahnya engkau\n                     F#m\n menghapus semua kenangan ini\n\n   D       E          F#m\n sakit   sakitnya hatiku\n      D         E        F#m C#\n terluka   terluka keranamu&hellip;  hoo  ooo\n\n[Verse 2]\nF#m\njika memang aku bersalah\n            E\ntolong jelaskan jangan berkilah\n Bm                     C#\naku   siap untuk segera berubah&hellip;\n\n[Instrumental]\nD E F#m\nD E F#m  C#\n           hoo\n\n[Chorus]\n          F#m\n tak ada angin tak ada hujan\n             E\n mengapa dirimu ingin usaikan\n         Bm\n apa dirimu\n                    F#m\n sudah ada penggantiku\n\n            F#m\n bagaikan petir di siang hari\n              E\n kini hati hancur kau sakiti\n             Bm\n mudahnya engkau\n                     F#m\n menghapus semua kenangan ini\n\n   D       E          F#m\n sakit   sakitnya hatiku\n      D         E        F#m\n terluka   terluka keranamu\n   D       E          F#m\n sakit   sakitnya hatiku\n      D         E        F#m\n terluka   terluka keranamu&hellip;",
+    "updatedAt": 1798155829744
+  },
+  {
+    "id": "ug_rz_265_vbt1",
+    "title": "Pahit Akan Manis Akhirnya",
+    "artist": "Ukays",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ukays/pahit-akan-manis-akhirnya-chords-3099305",
+    "content": "[Intro]\nDm Gm Bb A Dm\n\n[Verse 1]\nDm\nPuas aku mencuba\nGm\nMenepis semua dugaan\nC\nMalah ada yang anggap\nF\nAku lupa daratan\nBb\nPeritnya aku lalui\nGm\nKemelut yang panjang\n       A\nHingga kesaat ini\n         Dm\nKu tidak ketentuan\n\n[Verse 2]\nDm\nWanita manakah\nGm\nSanggup perkongsikan kasih\nC\nWalau madu bagiku\nF\nTapi hempedu bagimu\nBb\nTerkadang harus terima\nGm\nSuratan darinya\n      A\nTidak salah kalau kasih\n         Dm\nDibahagi seadilnya\n\n[Chorus]\nGm     C\nTelah\n                F\nKu fikir sedalamnya\nBb\nUntuk membuat keputusan\nGm\nHarus aku berterus terang\nA\nJujur dalam perbuatan\n\nGm   C\nDan\n          F\nJatuh air mataku\nBb\nMendengar pengakuan ikhlasmu\nGm\nSanggup persaudarakan dia\nA\nWalau hakikatnya\n       Dm\nHatimu terluka\n\n[Solo]\nDm Gm C F\nBb Gm A Dm\n\n[Chorus]\nGm     C\nTelah\n                F\nKu fikir sedalamnya\nBb\nUntuk membuat keputusan\nGm\nHarus aku berterus terang\nA\nJujur dalam perbuatan\n\nGm   C\nDan\n          F\nJatuh air mataku\nBb\nMendengar pengakuan ikhlasmu\nGm\nSanggup persaudarakan dia\nA\nWalau hakikatnya\n       Dm\nHatimu terluka\n\n[Outro]\nDm         Gm\nMoga suatu hari\nC           F\nSembuhlah luka\nDm          Bb\nDan kembali ceria\n               C\nWalau hati aku ini milik\n           Dm\nEngkau dan dia\nC          Bb\nDan kembali ceria\n               C\nWalau hati aku ini milik\n           Dm\nEngkau dan dia",
+    "updatedAt": 1798155829744
+  },
+  {
+    "id": "ug_rz_263_fpem",
+    "title": "Si Udin Bertanya",
+    "artist": "Wali",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wali/si-udin-bertanya-chords-1514654",
+    "content": "Thxs to Raja D'Cos\nAbdi Subekti\nSuut\nBang Mus\n\n[Intro]\nAm F G Am x2\n\n     Am              Dm\nSi Udin datang kepadaku\n     G                 Am\nSaat itu malam pukul tujuh\n         Am           Dm\nDia bertanya doa bahagia\n      F              E\nKu jawab inilah doanya..\n\n     Am     F       G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F   G      Am\nWa fil akhiroti hassanah Wa qina adza bannar\n     Am      F      G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F      G       Am\nWa fil akhiroti hassanah Wa qina adza bannar\n\n         Am                 Dm\nLalu esoknya si Udin lagi bertanya\n      G               Am\nApa doa agar masuk surga\n          Am                Dm\nDan ku jawab ente banyak tanya\n      F              E\nBaiklah ini pun doanya\n\n     Am     F       G       Am\nRobbana atina fiddunya hasanah\n      Dm              Am     F     G      Am\nWa fil akhiroti hassanah Wa qina adza bannar\n     Am      F      G       Am\nRobbana atina fiddunya hasanah\n      Dm              Am     F    G      Am\nWa fil akhiroti hassanah Wa qina adza bannar\n\n[Interlude]\nF G F E\n\n Am     F       G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F   G      Am\nWa fil akhiroti hassanah Wa qina adza bannar\n     Am      F      G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F      G       Am\nWa fil akhiroti hassanah Wa qina adza bannar\n\n Am     F       G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F   G      Am\nWa fil akhiroti hassanah Wa qina adza bannar\n     Am      F      G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F      G       Am\nWa fil akhiroti hassanah Wa qina adza bannar\n\n Am     F       G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F   G      Am\nWa fil akhiroti hassanah qina adza Wa bannar\n     Am      F      G       Am\nRobbana atina fiddunya hasanah\n       Dm            Am       F      G       Am\nWa fil akhiroti hassanah Wqina aa dza bannar\n    F      G        Am\nWa qina aa dza bannar\n F      G        Am\nWa qina aa dza bannar",
+    "updatedAt": 1798155829745
+  },
+  {
+    "id": "ug_rz_264_i1p2",
+    "title": "Faithfully",
+    "artist": "Journey",
+    "key": "B",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/journey/faithfully-chords-1002682",
+    "content": "[Intro]\nC  Am  G  F\n\n[Verse 1]\n        C\nHighway run\n         Am\nInto the midnight sun\nF\nWheels go round and round\n              C\nYou're on my mind\n         C\nRestless hearts\n        Am\nSleep alone tonight\nF\nSending all my love\n          C G\nAlong the wire\n\n[Chorus 1]\n     F\nThey say that the road\n       Am                   C\nAin't no place to start a family\nF                 Am\n  Right down the line\n                   C\nIt's been you and me\n    F                Am\nAnd lovin' a music man\n                       C\nAin't always what it's supposed to be\n G\nOh, girl, you stand by me\n       Dm        C F\nI'm forever yours\n\nFaithfully\n\n[Interlude]\nC  Am  G  F\n\n[Verse 2]\n        C\nCircus life\n          Am\nUnder the big top world\nF\nWe all need the clowns\n           C\nTo make us smile\n                  C\nThrough space and time\n        Am\nAlways another show\nF\nWondering where I am\n         C   G\nLost without you\n\n[Chorus 2]\n    F\nAnd being apart\n      Am           C\nAin't easy on this love affair\n F                      Am           C\nTwo strangers learn to fall in love again\nF             Am         C\n  I get the joy of rediscovering you\n G\nOh, girl, you stand by me\n       Dm        C F\nI'm forever yours\n\nFaithfully\n\n[Outro]\nC  Am  G  F\n\nC            Am           G                 F\n  Oh oh oh oh, oh oh oh oh, oh oh oh oh, oh oh\n\nC         Am            G   F\n  Faithfully, I'm still yours\n\nC  Am  G  F\n\n       C         Am         G   F\nI'm forever yours, forever yours\n        C  Am  G  F\nFaithfully",
+    "updatedAt": 1798155829745
+  },
+  {
+    "id": "ug_rz_272_bm6i",
+    "title": "Berdua Pasti Lebih Baik",
+    "artist": "Acha Septriasa",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=5QiuEDoFL4E",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/acha-septriasa/berdua-pasti-lebih-baik-chords-2732337",
+    "content": "[Intro :]\nA&nbsp;..\n\n*)&emsp;\nAm\nlihat awan di sana\n&nbsp;&nbsp;Dm\nberarak mengikuti ku\nG&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Am\npasti dia pun tahu\nAm\ningin aku lewati\n&nbsp; &nbsp;Dm\nlembah hidup yang tak indah\nG&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Am\nnamun harus ku jalani\n\n[Reff:]\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;G\n&nbsp; berdua denganmu pasti lebih baik\n&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;C\n&nbsp; aku yakin itu\n&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dm\n&nbsp; bila sendiri hati bagai langit\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;E\n&nbsp; berselimut kabut\n\n#)&emsp;\n&nbsp; &nbsp;F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;A\n&nbsp; berdua denganmu\n\nKembali ke : *), [Reff], #)\n\n[Musik:]\nDm&nbsp;G&nbsp;C&nbsp;F&nbsp;Dm&nbsp;Fm\n\nKembali ke : (*), [Reff] [2x]\n\n[Outro :]\nF&nbsp;A&nbsp;F&nbsp;A&nbsp;F",
+    "updatedAt": 1798155830435
+  },
+  {
+    "id": "ug_rz_269_xtl5",
+    "title": "Warisan Wanita Terakhir",
+    "artist": "Teachers Pet",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=-z4rd0Rzv-c",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/teachers-pet/warisan-wanita-terakhir-chords-419418",
+    "content": "[Intro]\n\nA E D F#m\nBm D E A\n\n[Verse 1]\n\nA E D F#m\n.. Bila kita dalam malam perpisahan\nBm D E A\n.. Namun aku tetap bersamamu\nE D Bm F#m\n.. Ku rasa bagai satu sentuhan\nD A E\nDalam mimpi ku terbayang wajahmu\n\n[Verse 2]\n\nA E D E\n.. Dalam dirimu penuh kelembutan\nF#m Bm A E A\nSemakin hari namun semakin rindu\nA E D E\n.. Tapak tanganmu akan ku genggam\nF#m Bm A E A\nAkan ku sentuh ketika sayu\n\n[Verse 3]\n\nF#m Bm\nUntukmu akan ku semaikan\nE D A\nCinta yang sejati tiada bandingan\nF#m Bm\nDalam kerinduan ku sendiri\nD E\nDalam kesyahduan kita hadapi\n\n[Chorus]\n\nA D E\nWarisan wanita terakhir\nD E A\nJiwa raga ku serah\nD E A\nKau ingin milik segalanya\n\nA D E\n.. Di mana kasihmu\nD E A\nTiada kau memberi\nD\nApa yang ku perlu\nE D E A ( E D E A )\nHanya kau dapat memberi (Hati sucimu ingin ku miliki)\nBm D E A\nHanya satu yang ku pinta.. kasih\nD E A\nKau warisan wanita yang terakhir\n\n[Break]\n\nA - E / D - F#m / Bm - D / E - A //\n\n*Repeat Verse 2,3 n chorus\nchange \"hanya kau dapat..\" with \"hati sucimu...\"",
+    "updatedAt": 1798155830438
+  },
+  {
+    "id": "ug_rz_271_9wb2",
+    "title": "Wildflower",
+    "artist": "Billie Eilish",
+    "key": "F#m",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=l08Zw-RY__Q",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/billie-eilish/wildflower-chords-5270925",
+    "content": "[Intro]\nCmaj7   Bm7   Em\n\n[Verse 1]\nCmaj7             Bm7\n     Things fall apart\n                     Em\nAnd time breaks your heart\n\nI wasn't there but I know\nCmaj7             Bm7\n     She was your girl\n                   Em\nYou showed her the world\n                                   Bm7 Cmaj7\nBut fell out of love and you both let go\n\n[Pre-Chorus]\n                          Bm7\nShe was cryin' on my shoulder\n                        Em\nAll I could do was hold her\n                          D  Cmaj7\nOnly made us closer until July\n                         Bm7\nNow I know that you love me\n                           Em\nYou don't need to remind me\n                               N.C.\nI should put it all behind me, shouldn't I?\n\n[Chorus]\n    Cmaj7            D                   B7     Em D\nBut I see her in the back of my mind all the time\n      Cmaj7        D                       B7   Em\nLike a fever, like I'm burning alive, like a sign\n    D           Cmaj7\nDid I cross the line?\n  Bm7  Em D\n(Mm) Hmm\n\n[Verse 2]\nCmaj7                        Bm7\n     Well, good things don't last\n                  Em\nAnd life moves so fast\n                          Bm7\nI'd never ask who was better\nCmaj7                    Bm7\n     'Cause she couldn't be\n                    Em\nMore different from me\n                     Bm7  Cmaj7\nHappy and free in leather\n\n[Pre-Chorus]\n                         Bm7\nAnd I know that you love me\n                         Em\nYou don't need to remind me\n\nWanna put it all behind me, but baby\n\n[Chorus]\n Cmaj7           D                   B7     Em D\nI see her in the back of my mind all the time\n            Cmaj7           D                    B7   Em\nFeels like a fever, like I'm burning alive, like a sign\n    D    Cmaj7       D\nDid I cross the line?\n\n[Bridge]\n(Cmaj7)        (D)\nYou say no one knows you so well (Oh)\n    B7                              Em             D\nBut every time you touch me, I just wonder how she felt\nCmaj7                   D\nValentine's Day, cryin' in the hotel\n           B7                           Em\nI know you didn't mean to hurt me, so I kept it to myself\n\nAnd I wonder\n    Cmaj7             D                    B7      Em\nDo you see her in the back of your mind in my eyes\n\n[Instrumental]\nCmaj7   D   B7   Em D\n\n[Outro]\nCmaj7             D\n   You say no one knows you so well\n    B7                              Em             D\nBut every time you touch me, I just wonder how she felt\nCmaj7                   D\nValentine's Day, cryin' in the hotel\n           B7                           N.C.\nI know you didn't mean to hurt me, so I kept it to myself",
+    "updatedAt": 1798155830514
+  },
+  {
+    "id": "ug_rz_268_rvd9",
+    "title": "Sweet Child O Mine",
+    "artist": "Sheryl Crow",
+    "key": "D",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=vyr-CtYGfmY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sheryl-crow/sweet-child-o-mine-chords-12649",
+    "content": "[Intro]\n| D   | D   | D7  | D7  |\n\n[Verse]\nD\nHe's got a smile that it seems to me\n  Cadd9\nReminds me of childhood memories\n      G                                         D\nWhere everything was as fresh as a bright blue sky\nD\nNow and then when I see his face\n   Cadd9\nHe takes me away to that special place\n    G                                                 D\nAnd if I stared too long I'd probably break down and cry\n\n[Chorus]\nAm   Cadd9               D\nWhoa oh, Sweet child of mine\nAm            F        C/E      D\nWhoa, oh, oh, oh Sweet love of mine\n\n[Instrumental]\nD   Cadd9   G   D\n\n[Verse]\nD\nHe's got eyes of the bluest skies\n   Cadd9\nAs if they thought of rain\n  G                                D\nI hate to look into those eyes and see an ounce of pain\nD\nHis hair reminds me of a warm safe place\n       Cadd9\nWhere as a child I'd hide\n    G\nAnd pray for the thunder and the rain\n   D\nTo quietly pass me by\n\n[Chorus]\nAm   Cadd9               D\nWhoa oh, Sweet child of mine\nAm            F        C/E      D\nWhoa, oh, oh, oh Sweet love of mine\nAm          Cadd9              D\nOh, oh, oh, oh sweet child of mine\nAm            F        C/E      D\nWhoa, oh, oh, oh Sweet love of mine\n\n[Solo]\nEm   C   Bm7   Am   x2\nEm   G   Am   C   D   x2\n\n[Outro]\nEm             G                  Am              C  D\nWhere do we go, Where do we go now, Where do we go\nEm             G                  Am              C  D\nWhere do we go, Where do we go now, Where do we go\nEm            G             Am                 C  D\nWhere do we go, Sweet child, Where do we go now\nEm                  G                Am                    C  D\nAih, Aih, Aih Aih, Aih, Aih, Aih Aih, where do we gooooooooooooo\nEm              G              Am                C  D\nWhere do we gooo, sweet child, where do we go now\nEm             G        Am                 C  D\nWhere do we goooooooooo, where do we go now\nEm             G    Am                   C           D          Em\nWhere do we go,      where do we go now now-now-now-now-now-now-now\n       G              Am  C  D      Em\nSweet child, sweet chi . . . ld of mine",
+    "updatedAt": 1798155830529
+  },
+  {
+    "id": "ug_rz_270_m5j3",
+    "title": "Waktu Ku Kecil",
+    "artist": "Vita Alvia",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=FD1Gkswbsv0",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/vita-alvia/waktu-ku-kecil-chords-5728796",
+    "content": "[Intro]\nG#m  G#m F#\nF#  E  F# G#m\nG#m  G#m F#\nF#  E  F# G#m G#m F# F# G#m\n\n[Verse]\nG#m\nwaktu ku kecil\n            G#m               F#\naku nggak tahu yang mungil mungil\nF#\nku sentil sentil\n           E            F#  G#m\nku kira pentil nggak taunya pensil\n\nG#m\nwaktu ku tolol\n            G#m              F#\naku nggak tahu yang nongol nongol\nF#\nku senggol senggol\n          E          F#  G#m\nku kira botol tak taunya pestol\n\n              G#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak\n\n[Instrumental]\nG#m  G#m F#\nF#  E  F# G#m\nG#m  G#m F#\nF#  E  F# G#m G#m F# F# G#m\n\n[Verse]\nG#m\nwaktu ku kecil\n            G#m               F#\naku nggak tahu yang mungil mungil\nF#\nku sentil sentil\n           E            F#  G#m\nku kira pentil nggak taunya pensil\n\nG#m\nwaktu ku tolol\n            G#m              F#\naku nggak tahu yang nongol nongol\nF#\nku senggol senggol\n          E          F#  G#m\nku kira botol tak taunya pestol\n\n              G#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak\n\n[Instrumental]\nG#m  G#m F#\nF#  E  F# G#m\nG#m  G#m F#\nF#  E  F# G#m G#m F# F# G#m\n\n[Verse]\nG#m\nwaktu ku kecil\n            G#m               F#\naku nggak tahu yang mungil mungil\nF#\nku sentil sentil\n           E            F#  G#m\nku kira pentil nggak taunya pensil\n\nG#m\nwaktu ku tolol\n            G#m              F#\naku nggak tahu yang nongol nongol\nF#\nku senggol senggol\n          E          F#  G#m\nku kira botol tak taunya pestol\n\n              G#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\nG#m\ntembak tembak dor dor dor dor\n\n[Outro]\nG#m  G#m F#\nF#  E  F# G#m\nG#m  G#m F#\nF#  E  F# G#m G#m F# F# G#m",
+    "updatedAt": 1798155830547
+  },
+  {
+    "id": "ug_rz_276_ehdd",
+    "title": "Big Big World",
+    "artist": "Emilia (Sweden)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/emilia-sweden/big-big-world-chords-513684",
+    "content": "[Intro]\nC   C\n      C                 G\nI'm a big big girl in a big big world\n           F                    C     G\nIt's not a big big thing if you leave me\n      C                 G                   F\nBut I do do feel that I do do will miss you much\nC          G   C\n Miss you much\n\n[Verse 1]\nC               G\n  I can see the first leaves falling\nF          C           G\n  It's all yellow and nice\nAm              G\n   It's so very cold outside\nF                  C          G\n  Like the way I'm feeling inside\n\n[Chorus]\n      C                 G\nI'm a big big girl in a big big world\n           F                    C     G\nIt's not a big big thing if you leave me\n      C                 G                   F\nBut I do do feel that I do do will miss you much\nC          G\n Miss you much\n\n[Interlude]\n| C  G  | F   G |\n\n[Verse 2]\nC          G\n  Outside, it's now raining\nF                       C        G\n  And tears are falling from my eyes\nAm            G\n   Why did it have to happen?\nF                C        G\n  Why did it all have to end?\n\n[Chorus]\n      C                 G\nI'm a big big girl in a big big world\n           F                    C     G\nIt's not a big big thing if you leave me\n      C                 G                   F\nBut I do do feel that I do do will miss you much\nC          G\n Miss you much\n\n[Bridge]\nDm    C         G\n   I have your arms around me\nAm G        F\nWarm like fire, oh\n    Dm     C        G            C   C\nBut when I open my eyes, you're gone\n\n[Chorus]\nA     D                 A\nI'm a big big girl in a big big world\n           G                    D     A\nIt's not a big big thing if you leave me\n      D                 A                   G\nBut I do do feel that I do do will miss you much\nD          A\n Miss you much\n\n[Outro]\n      D                 A\nI'm a big big girl in a big big world\n           G                    D     A\nIt's not a big big thing if you leave me\n      D          A             G\nBut I do feel I will miss you much\nD   A        D\nMi - ss you much\n\n|(D)   | Aadd4  G A | D",
+    "updatedAt": 1798155831903
+  },
+  {
+    "id": "ug_rz_273_2ub5",
+    "title": "Rindu Hatiku Rindu Raya",
+    "artist": "Tantari",
+    "key": "",
+    "capo": "5 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/tantari/rindu-hatiku-rindu-raya-chords-5714534",
+    "content": "[Intro]\nAm E Am E\n\n[Verse]\nAm                 E\nsatu satu yang kusayang\nE                    Am\nkini hilang jadi kenangan\nAm                  E\nsatu satu yang kurindu\nE                     Am\ntelah pergi dari hidupku\n\nAm               E\nsaat saat yang indah\nE                    Am\nkini hanya tinggal sejarah\nAm                E\nsaat saat gembira di hari raya\nE                    Am\nterasa sepi tak bermaya\n\n  G         F                G\nbila hari raya semua bergembira\n              C   G/B          Am\nberkumpul semua sanak dan saudara\n             F                 G\ntapi ku berduka aku sebatang kara\n       E\naku tiada sesiapa\n\n[Chorus]\n  F         G\n ibu   kurindukanmu\n  C     G/B        Am\n ayah kusayang padamu\n   F           G             Am\n kini   engkau tiada di pagi raya\n\n   F        G\n sayu   rasanya hati\n   C         G/B        Am\n lihat kanak kanak berlari\n   F       G        E\n gelak   ria   gembira\n                       Am\n dengan keluarga tercinta\n\n[Instrumental]\n   Dm     G\nhaaha aaa aaaaa\n   C      F\nhaaha aaa aaaaa\n\nDm Bm E\n\n[Verse]\n           F                G\ndi pusara ini kupanjatkan doa\n           C    G/B         Am\nmoga ayah ibu tenanglah disana\n            F                  G\nku merayu Tuhan ampuni semua dosa\n         E\ntempatkanmu di surga\n\n[Chorus]\n  F         G\n ibu   kurindukanmu\n  C     G/B        Am\n ayah kusayang padamu\n   F           G             Am\n kini   engkau tiada di pagi raya\n\n   F        G\n sayu   rasanya hati\n   C         G/B        Am\n lihat kanak kanak berlari\n   F       G        Am\n gelak   ria   gembira\n\n  F         G\n ibu   kurindukanmu\n  C     G/B        Am\n ayah kusayang padamu\n   F           G             Am\n kini   engkau tiada di pagi raya\n\n   F        G\n sayu   rasanya hati\n   C         G/B        Am\n lihat kanak kanak berlari\n   F       G        Am\n gelak   ria   gembira\n\n     F       G      Am\n selamat   hari   raya\n     F       G      Am\n selamat   hari   raya",
+    "updatedAt": 1798155831904
+  },
+  {
+    "id": "ug_rz_274_darr",
+    "title": "Suara Ku Berharap",
+    "artist": "Hijau Daun",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/hijau-daun/suara-ku-berharap-chords-1002169",
+    "content": "[Intro]\nD Bm G A\n\n[Verse 1]\n D\nDisini aku masih sendiri,\n Bm\nmerenungi hari2 sepi\n          G             A\nAku tanpamu, masih tanpamu\n D\nBila esok hari datang lagi,\n  Bm\nkucoba untuk hadapi semua ini\n           G Em            D\nMeski tanpamu, meski tanpamu\n  Bm                      F#m   Em\nBila aku dapat bintang yg berpijar\n  Bm                      F#m   Em\nMentari yg terang bersamaku disini\n  Bm                      F#m   Em\nKudapat tertawa-menangis merenung\n  Bm                  A\nDitempat ini aku bertahan\n\n[Chorus 1]\n  D                 Bm\nSuara dengarkanlah aku,\n         G      D       Em\napa kabarnya pujaan hatiku\n A               Bm\nAku disini menunggunya,\n           G      F#m       Em A\nmasih berharap di dalam hatinya\n\n  D                 Bm\nSuara dengarkanlah aku,\n        G        D        Em\napakah aku s'lalu di hatinya\n A                Bm\nAku disini menunggunya,\n          G       F#m      Em A\nmasih berharap di dalam hatinya\n\n[Verse 2]\n D\nKalau ku masih tetap disini,\n  Bm\nkulewati semua yg terjadi\n          G F#m Em\nAku menunggumu,\n          C\naku menunggu\n\n[Outro]\nBm A G D A G\nEm F#m G A\n\n[Chorus 2]\n D                 Bm\nSuara dengarkanlah aku,\n         G      D       Em\napa kabarnya pujaan hatiku\n A               Bm\nAku disini menunggunya,\n           G      F#m       Em A\nmasih berharap di dalam hatinya\n\n  D                 Bm\nSuara dengarkanlah aku,\n        G        D        Em\napakah aku s'lalu di hatinya\n A                Bm\nAku disini menunggunya,\n          G       F#m      Em A\nmasih berharap di dalam hatinya",
+    "updatedAt": 1798155831904
+  },
+  {
+    "id": "ug_rz_277_oio9",
+    "title": "Easy",
+    "artist": "Commodores",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-chords-829907",
+    "content": "[Intro]\n\nAb Cm7 Bbm7 Bbm7/Eb x2\n\n[Verse 1]\n\nAb                Cm7                    Bbm7             Bbm7/Eb\n   Know it sounds funny but I just can't stand the pain;\nAb              Cm7           Bbm7   Bbm7/Eb\n   girl, I'm leaving you tomorr-------------ow\nAb            Cm7                          Bbm7         Bbm7/Eb\n   Seems to me girl you know I've done all I can.\nAb           Cm7                   Bbm7        Bbm7/Eb\n   You see I begged, stole and I borrowed, yeah\n\n[Chorus]\n\n                        Ab   Cm7   Bbm7\n   Ooh, that's why I'm ea-sy\n       Bbm7/Eb             Ab     Cm7  Bbm7 Bbm7/Eb\n   I'm easy like sunday morni--------ng\n                   Ab   Cm7  Bbm7\n   That's why  I'm ea-------------sy\n       Bbm7/Eb            Gb    Db/Eb    Ab\n   I'm easy like sunday morn-------------ing\n\n[Verse 2]\n\n                  Cm7                      Bbm7        Bbm7/Eb\n   Why in the world would anybody put chains on me?\nAb          Cm7              Bbm7    Bbm7/Eb\n   I've paid my dues to make i--------------t\nAb           Cm7                         Bbm7         Bbm7/Eb\n   ev'rybody wants me to be what they want me to be\nAb           Cm7                   Bbm7    Bbm7/Eb\n   I'm not happy when I try to fake it, no\n\n[Chorus]\n\n                        Ab   Cm7   Bbm7\n   ooh, that's why I'm ea--sy\n       Bbm7/Eb             Ab    Cm7   Bbm7 Bbm7/Eb\n   I'm easy like Sunday morni--------ng\n                    Ab   Cm7   Bbm7\n   that's why I'm ea---------------sy\n       Bbm7/Eb             Gb   Db/Eb  Ab\n   I'm easy like sunday morni----------ng\n\n[Bridge]\n\n           Gbmaj7   Fm7  Ebm7     Ebm7/Ab\nI wanna be high,    so   high\n  Db/F     Gbmaj7              Fm7            Ebm7       Ebm7/Ab\nI wanna be free to know the things I do are right\n       Db/F   Gbmaj7  Fm7       Ebm7       Ebm7/Ab    Cb/Gb   Gb/Db\nI wanna be free,           just me,      oh babe.                   Ooooh\n\n[Solo]\n\nAb Cm7 Bbm7 Bbm7/Eb\nAb Cm7 Bbm7 Bbm7/Eb\n\n[Chorus]\n\n                    Ab   Cm7   Bbm7\n   That's why I'm ea--sy\n       Bbm7/Eb             Ab    Cm7   Bbm7 Bbm7/Eb\n   I'm easy like Sunday morni--------ng\n                    Ab   Cm7   Bbm7\n   That's why I'm ea---------------sy\n       Bbm7/Eb             Ab    Cm7   Bbm B\n   I'm easy like Sunday morni----------ng\n\n(Key Change)\n                   A    C#m7  Bm7\n        Cos I'm ea--------------sy\n       Bm7/E               A     C#m7  Bm7 Bm7/E\n   I'm easy like Sunday morni--------ng\n                    A    C#m7  Bm7\n   that's why I'm ea---------------sy\n       Bm7/E               A     C#m7  Bm7 Bm7/E\n   I'm easy like Sunday morni----------ng\n\n(Fade Out until end)",
+    "updatedAt": 1798155831916
+  },
+  {
+    "id": "ug_rz_275_uo6h",
+    "title": "Ada Apa Denganmu",
+    "artist": "Peterpan",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/peterpan/ada-apa-denganmu-chords-180815",
+    "content": "[Intro]\nD  A  D  A  x2\n\n[Verse 1]\nD                   A\nSudah maafkan aku segala salahku\n    D                      A\nDan bila kau tetap bisu ungkapkan salahmu\n    G               D\nDan aku sifatku dan aku khilafku\n    G               D       A\nDan aku cintaku dan aku rinduku\n\n[Riff]\nD  A  D  A\n\n[Verse 2]\nD                     A\nSudah lupakan semua segala berubah\n    D                A\nDan kita terlupa dan kita terluka\n    G               D\nDan aku sifatku dan aku khilafku\n    G               D      A\nDan aku cintaku dan aku rinduku\n\n[Chorus]\nG\nKutanya malam\n                      D\nDapatkah kau lihatnya perbedaan\n\nYang tak terungkapkan\n  G                Bm\nTapi mengapa kau tlah berubah\n    D          A\nAda apa denganmu\n\nG\nHanya malam\n                 D\nDapat meleburkan segala rasa\n\nYang tak terungkapkan\n  G               Bm\nTapi mengapa kau tlah berubah\nD              A\nAda apa denganmu\n\n[Riff 1]\nD  A  D  A\n\n    G               D\nDan aku sifatku dan aku khilafku\n    G               D      A\nDan aku cintaku dan aku rinduku\n\n[Chorus]\nG\nKutanya malam\n                      D\nDapatkah kau lihatnya perbedaan\n\nYang tak terungkapkan\n  G                Bm\nTapi mengapa kau tlah berubah\n    D          A\nAda apa denganmu\n\nG\nHanya malam\n                 D\nDapat meleburkan segala rasa\n\nYang tak terungkapkan\n  G               Bm\nTapi mengapa kau tlah berubah\nD              A\nAda apa denganmu\n\n[Riff 2]\nG  D\nG  Bm  D  A\n\n[Chorus]\nG\nKutanya malam\n                      D\nDapatkah kau lihatnya perbedaan\n\nYang tak terungkapkan\n  G                Bm\nTapi mengapa kau tlah berubah\n    D          A\nAda apa denganmu\n\n[Outro]\nG  D\nG  Bm  D  A",
+    "updatedAt": 1798155831916
+  },
+  {
+    "id": "ug_rz_280_ggpr",
+    "title": "Madu Tiga",
+    "artist": "Ahmad Dhani",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=z8CJ8p9bDzA",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ahmad-dhani/madu-tiga-chords-1720682",
+    "content": "Dm\nAii.. senangnya dalam hati\nA\nkalau beristri dua\n   Gm      Dm\nOh seperti dunia\nE           A\nAna yang punya\nDm\nKepada istri tua\nA\nKanda sayang padamu\n   Gm          Dm\nOh kepada isteri muda\nA            Dm\nI say i love you\n\nC\nIstri tua merajuk\nGm\nBalik ke rumah istri muda\nA\nKalau dua-dua merajuk\nA\nAna kawin tiga\n\nDm\nMesti pandai pembohong\nA\nMesti pandai temberang\n   Gm         Dm\nOh tetapi jangan sampai\nA              Dm\nHai pecah tembelang\n\n[interlude] Dm A Gm Dm E A\n            Dm A Gm Dm A D\n            Gm Dm A Dm 2x",
+    "updatedAt": 1798155832609
+  },
+  {
+    "id": "ug_rz_281_ct2l",
+    "title": "Halu",
+    "artist": "Maulana Ardiansyah",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=AIhR4hyavrc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/maulana-ardiansyah/halu-chords-5792393",
+    "content": "[Intro]\nC             F            C\n(jika ditakdirkan dia untukku)\n          G              Am\n(akan kujaga seumur hidupku)\n               F            C\n(jika memang dia bukan jodohku)\n                G               C\n(oh Tuhan hapus dia dari ingatanku)\n\n[Instrumental]\nC G F C C Bm\nAm D F G\n\n[Verse]\nC               G\nsaat pertama berjumpa\n Am             Em\naku sudah punya rasa\n F\ningin memiliki\n    C               G  F  G\ndan mendapatkan hatimu\n\nC               G\nbegitu anggun sikapmu\n  Am          Em\nindah paras wajahmu\n   F\nmembuat diriku\n  C               G\njatuh cinta kepadamu\n\n[Chorus]\n              F            C\n jika ditakdirkan dia untukku\n          G              Am\n akan kujaga seumur hidupku\n               F            C\n jika memang dia bukan jodohku\n                G               C  G G\n oh Tuhan hapus dia dari ingatanku\n\n[Verse]\nC                 G\nsenyum manis di bibirmu\n   Am             Em   G\nmembuatku tersipu malu\n  F\nbaru kali ini\n  C              G\nkulihat wanita sepertimu\n\n[Chorus]\n              F            C\n jika ditakdirkan dia untukku\n          G              Am\n akan kujaga seumur hidupku\n               F            C\n jika memang dia bukan jodohku\n                G               C\n oh Tuhan hapus dia dari ingatanku\n\n[Instrumental]\nF C G Am  C\nF C G\n\n[Chorus]\n             (F)          (C)\n jika ditakdirkan dia untukku\n         (G)            (Am)\n akan kujaga seumur hidupku\n              (F)          (C)\n jika memang dia bukan jodohku\n               (G)             (C) C\n oh Tuhan hapus dia dari ingatanku\n\n              F            C\n jika ditakdirkan dia untukku\n          G              Am\n akan kujaga seumur hidupku\n               F            C\n jika memang dia bukan jodohku\n                G               C\n oh Tuhan hapus dia dari ingatanku\n\n             F              C\n tulus hati ini mengharapkanmu\n             G              Am\n menemani sampai di masa tuaku\n             F              C\n tulus hati ini menginginkanmu\n            G              F Fm C\n tapi semua itu hanyalah halu",
+    "updatedAt": 1798155832639
+  },
+  {
+    "id": "ug_rz_279_j65i",
+    "title": "Stecu Stecu",
+    "artist": "Faris Adam",
+    "key": "Ab",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=2e0BMACvymo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/faris-adam/stecu-stecu-chords-5708123",
+    "content": "[Intro]\nC D G  D  G\nC D G   (4x)\n\n[Verse]\n             C        D             G\npandang pertama lia nona langsung suka\n     C              D           G\nnona salting stecu abis buang muka\n               C                   D\nsa mabuk ko pe senyum tiap hari sampe fly\n                G\ndatang dalam mimpi inga nona manis lai\n     C            D       G\nnona stecu stelan cuek aduhai\n\n          C    D            G\nkalo nona suka   jang buang muka\n            C          D         G\njang stelan cuek nanti malu di nona\n           C    D           G\nkan bilang saja   jang pura pura\n           C             D        G\nabang so tarima asal ade nona bicara\n\n[Chorus]\n          C     D          G\n stecu stecu stelan cuek baru malu\n         C            D            G\n adu ade ini mau juga abang yang rayu\n\nC D G   (4x)\n\n[Verse]\n          C    D            G\nkalo nona suka   jang buang muka\n            C          D         G\njang stelan cuek nanti malu di nona\n           C    D           G\nkan bilang saja   jang pura pura\n           C             D        G\nabang so tarima asal ade nona bicara\n\n[Chorus]\n          C     D          G\n stecu stecu stelan cuek baru malu\n         C            D            G\n adu ade ini mau juga abang yang rayu\n          C     D          G\n stecu stecu stelan cuek baru malu\n         C            D            G\n adu ade ini mau juga abang yang maju\n\n[Verse]\n             C        D             G\npandang pertama lia nona langsung suka\n     C              D           G\nnona salting stecu abis buang muka\n               C                   D\nsa mabuk ko pe senyum tiap hari sampe fly\n                G\ndatang dalam mimpi inga nona manis lai\n     C            D       G\nnona stecu stelan cuek aduhai\n\n       C             D         G\n(aduh abang bukan maksudku begitu  )\n         C           D            G\n(masalah stecu bukan brarti tak mau  )\n            C           D\n(jual mahal dikit kan bisa)\n           G\n(coba kase effortnya saja)\n             C          D           G\n(kalo memang cocok bisa datang ka rumah)\n\n[Chorus]\n          C     D          G\n stecu stecu stelan cuek baru malu\n         C            D            G\n adu ade ini mau juga abang yang rayu\n          C     D          G\n stecu stecu stelan cuek baru malu\n         C            D            G\n adu ade ini mau juga abang yang maju\n\n[Outro]\nC D G   (6x)",
+    "updatedAt": 1798155832651
+  },
+  {
+    "id": "ug_rz_278_90dt",
+    "title": "Sandiwara Cinta Semusin",
+    "artist": "Iklim",
+    "key": "Am",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=IzA-COFqMA4",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iklim/sandiwara-cinta-semusin-chords-3185870",
+    "content": "[Intro]\n\nEm Am Dm G C Am G F G E\nAm Dm G Am G F G E\n\n[Verse]\nAm\nBila debunga cinta\nAm\nGugur layu terkulai\n     G\nSepi menyelubungi\n    Am\nHatiku yang kini melara\n    G\nPudar bersama masa\n    F\nCinta semusim kita\n            Dm\nYang tak bisa\n        E\nBertaut kembali\n\nAm\nTelah aku menduga\nAm\nTiada indah mewangi\n      G\nHanya bersanding dikau\n     Am\nBerpura cinta dan berbudi\n      G\nBukan membalas cinta\n         F\nYang lahir dari hati\n          Dm\nMu yang suci\n              E\nCinta yang abadi\n\n[Chorus]\n          Am\nOh tak ku menduga mengapa\n                   Dm\nBisa terjadi sebegini\n         G\nKu fikir selama-selama\n               Am\nIni cinta kita hati ke hati\nE           Am\nDimana janjimu katamu\n               Dm\nAkulah milikmu abadi\n             G\nOh tak mingkin ini hanyalah\n                   Am\nSemata-mata sandiwara\n\n      Dm         Am\nJika itu kehendakmu\n            E\nMungkin nanti\n         F\nSatu waktu\n            B\nKau kan sesal\n                      E\nHingga ke akhir hayatmu",
+    "updatedAt": 1798155832659
+  },
+  {
+    "id": "ug_rz_282_gzgg",
+    "title": "Englishman In New York",
+    "artist": "Sting",
+    "key": "Bm",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=d27gTrPPAyk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/sting/englishman-in-new-york-chords-2220",
+    "content": "[Verse 1]\nEm               A          Bm          A\nI don't drink coffee I take tea my dear\nEm            A               Bm   A\nI like my toast done on one side\nEm          A               Bm\nAnd you can hear it in my accent when I talk\nA       Em            A     Bm   A\nI'm an Englishman in New  York\n\nEm       A            Bm         A\nSee me walking down Fifth Avenue\nEm         A               Bm   A\nA walking cane here at my side\nEm         A               Bm   A\nI take it everywhere I walk\nEm                A       Bm   A\nI'm an Englishman in New York  Woo-ooh\n\n[Chorus]\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A        Bm  A\nI'm an Englishman  in New York  Woo-ooh\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A      Bm   A\nI'm an Englishman in New York\n\n[Verse 2]\nEm                A                 Bm   A\nIf, \"Manners maketh man\" as someone said\nEm            A           Bm   A\nThen he's the hero of the day\nEm                A             Bm\nIt takes a man to suffer ignorance and smile\nA       Em         A             Bm   A\nBe yourself no matter what they say   Woo-ooh\n\n[Chorus]\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A        Bm   A\nI'm an Englishman  in New York   Woo-ooh\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A      Bm   A\nI'm an Englishman in New York\n\n[Bridge]\nD                       A\nModesty, propriety can lead to notoriety\nBm                             F#\nYou could end up as the only one\n G                        A\nGentleness, sobriety are rare in this society\n  A#dim7                             Bm\nAt night a candle's brighter than the sun\n\n[Instrumental]\nEm   A   Bm  A  x4\n\n[Verse 3]\nEm                A                   Bm   A\nTakes more than combat gear to make a man\nEm                A             Bm   A\nTakes more than a license for a gun\nEm                A                Bm\nConfront your enemies, avoid them when you can\nA       Em         A             Bm   A\nA gentleman will walk but never run\n\nEm                A                 Bm   A\nIf, \"Manners maketh man\" as someone said\nEm            A           Bm   A\nThen he's the hero of the day\nEm                A            Bm\nIt takes a man to suffer ignorance and smile\nA       Em         A             Bm   A\nBe yourself no matter what they say   Woo-ooh\n\n[Chorus]\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A        Bm   A\nI'm an Englishman  in New York   Woo-ooh\nEm      A    Bm\nI'm an alien   I'm a legal alien\nA        Em        A      Bm   A\nI'm an Englishman in New York",
+    "updatedAt": 1798155832672
+  },
+  {
+    "id": "ug_rz_287_pv9h",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "key": "Bm",
+    "capo": "2 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=-xKM3mGt2pE",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/a-ha/take-on-me-chords-1842621",
+    "content": "MTV Unplugged version\nhttps://www.youtube.com/watch?v=-xKM3mGt2pE\n\n[Intro]\nAm   D/F#   G   C G/B\nAm   D/F#   G   C Gmaj7/B\n\n[Verse 1]\nAm         D/F#\nTalking away\n      Em\nWell, I don't know what I'm to say\n     Am          D/F#\nI'll say it anyway\n  Em\nToday's another day to find you\nAm         D/F#\n  Shying away\nEm                        C\n  I'll be coming for your love, ok?\n\n[Chorus]\nG      D    Em     D/F#\nTake   on   me\nG      Bm   Em   C\nTake   me   on\nG      B7   Em   C\nI'll   be   gone\n           G   D/F#   C   D\nIn a day or two...\n\n[Verse 2]\n   Am           D/F#\nSo needless to say\n    Em\nI'm odds and ends, but that's me,\n    Am            D/F#\nI'm stumbling away\nEm\nSlowly learning that life is ok and\nAm           D/F#\n  Say after me\nEm                    C\n It's no better to be safe than sorry and\n\n[Chorus]\nG      D    Em     D/F#\n Take  on   me\nG      Bm    Em   C\nTake   me   on\nG      B7   Em   C\nI'll   be   gone\n           G    D/F#   C   D\nIn a day or two...\n\n[Bridge]\nAm   D   G   C G/B\nAm   D   G   C Gmaj7/B\nAm   D   Am   D\n\n[Verse 3]\n        Am                 D/F#\nAnd all things that you say\nEm\nIs it life or just to play\n   Am          D/F#\nMy worries away?\n       Em\nYou're all the things I've got to remember\n      Am        D/F#\nYou're shying away\nEm                     C\n  I'll be coming for you anyway\n\n[Chorus]\nG      D    Em     D/F#\nTake   on   me\nG      Bm   Em   C\nTake   me   on\nG      B7   Em   C\nI'll   be   gone\n           G    Bm   Em   C\nIn a day or two...\n\n[Outro]\nG      B7   Em   C\nI'll   be   gone\n           G    D/F#   Em   C\nIn a day or two...\n           G    D/F#   C\nIn a day or two...",
+    "updatedAt": 1798155833007
+  },
+  {
+    "id": "ug_rz_286_3o9u",
+    "title": "All Of Me",
+    "artist": "John Legend",
+    "key": "Fm",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/john-legend/all-of-me-chords-1248578",
+    "content": "[Intro]\nEm  C  G  D  x2\n\n[Verse 1]\nEm           Cmaj7                  G\nWhat would I do without your smart mouth\n           D                      Em\nDrawing me in, and you kicking me out\n          C            G               D          Em\nGot my head spinning, no kidding, I can't pin you down\n             Cmaj7                 G\nWhat's going on in that beautiful mind\n                D             Em\nI'm on your magical mystery ride\n        Cadd9             G                     D         Amadd9\nAnd I'm so   dizzy, don't know what hit me, but I'll be alright\n\n[Pre-Chorus A]\n   Am             G\nMy head's under water\n    D              Amadd9\nBut I'm breathing fine\n                 G              D\nYou're crazy and I'm out of my mind\n\n[Chorus]\n       G\nCause all of me\n       Emadd9\nLoves all of you\n          Am/C\nLove your curves and all your edges\n           C/D        D\nAll your perfect imperfections\n           G\nGive your all to me\n             Emadd9\nI'll give my all to you\n          Am/C\nYou're my end and my beginning\n     C/D             D\nEven when I lose I'm winning\n                  Em   C      G   Dadd9\nCause I give you all, all of me\n                 Em   C      G    Dadd9\nAnd you give me all, all of you, oh\n\n[Verse 2]\nEm       C                       G\nHow many times do I have to tell you\n                 D                       Em\nEven when you're crying you&rsquo;re beautiful too\n              C           G          D                  Em\nThe world is beating you down, I'm around through every mood\n             C                 G\nYou're my downfall, you're my muse\n             D                        Em\nMy worst distraction, my rhythm and blues\n                C             G        D            Am\nI can't stop singing, it's ringing, in my head for you\n\n[Pre-Chorus A]\n   Am             G\nMy head's under water\n    D              Amadd9\nBut I'm breathing fine\n                 G              D\nYou're crazy and I'm out of my mind\n\n[Chorus]\n       G\nCause all of me\n       Emadd9\nLoves all of you\n          Am/C\nLove your curves and all your edges\n           C/D        D\nAll your perfect imperfections\n           G\nGive your all to me\n             Emadd9\nI'll give my all to you\n          Am/C\nYou're my end and my beginning\n     C/D             D\nEven when I lose I'm winning\n                  Em   C      G   Dadd9\nCause I give you all, all of me\n                 Em   C      G    Dadd9\nAnd you give me all, all of you, oh\n                Am\nGive me all of you\n\n[Pre-Chorus B]\n(Am)          G\nCards on the table\n       D             Amadd9\nWe're both showing hearts\nAm          G                D\nRisking it all, though it's hard\n\n[Chorus]\n       G\nCause all of me\n       Emadd9\nLoves all of you\n          Am/C\nLove your curves and all your edges\n           C/D        D\nAll your perfect imperfections\n           G\nGive your all to me\n             Emadd9\nI'll give my all to you\n          Am/C\nYou're my end and my beginning\n     C/D             D\nEven when I lose I'm winning\n                  Em   C      G   Dadd9\nCause I give you all, all of me\n                 Em   C      G    Dadd9\nAnd you give me all, all of you\n\n[Outro]\n            Em   C      G   D\nI give you all, all of me\n                 Em   C      G    D\nAnd you give me all, all of you, oh",
+    "updatedAt": 1798155834950
+  },
+  {
+    "id": "ug_rz_288_ffjn",
+    "title": "Keris Tak Bersarung",
+    "artist": "Wings (Malaysia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/wings-malaysia/keris-tak-bersarung-chords-5119159",
+    "content": "[Intro]\nDm Am Bb F Am Dm (x2)\n\nDm           Am\nTunjukkanlah aku\nBb        F\nJiwa yang mulia\nBb        F\nDia yang bergelar\nBb              C\nNamanya di pari purna\nDm           Am\nAkan ku tunjukan\nBb            F\nWajahmu yang bersinar\nBb           F\nCermin yang menyuluh\nBb        C\nDi rimba nestapa\n\nDm                    Am\nBagi yang mendambakan cinta\nBb                 F\nAkan hilang segala resah\nBb                    F\nBagi yang mendambakan makna\nBb            C\nAkan terlerai rahsia\nDm              Am\nSeorang pun tak akan hampa\nBb                     F\nYang suci ataupun yang durja\nBb                 F\nYang datang berbau tanah\nBb                C\nYang sampai dalam cahaya\n\nD5\nSatu\nD5\nSatupun tak tertinggal\nD5\nAtau diabaikan seperti\nD5\nKeris tak bersarung\n\nD5\nBarang yang tak berharga\nD5\nUsang ditelan usia\nD5\nLangsunglah tidak berguna\nD5\nKalau dulu hiasan\nD5\nIa ditayang-tayangkan\nD5\nKini hanya tersimpan\n\nD5\nSatu\nD5\nSatu pun tak tertinggal\nD5\nAtau diabaikan seperti\nD5\nKeris tak bersarung\n\nD5                  A5\nBagi yg mendambakan cinta\n(Seorang pun tak akan hampa)\nBbm                F5\nAkan hilang segala resah\n(Yang suci ataupun yang durja)\nBbm              F5\nBagi yg dambakan makna\n(Yang datang berbau tanah)\nBbm           C5\nAkan terlerai rahsia\n(Yang sampai dalam cahaya)\n\nD5\nBarang yang tak berharga\nD5\nUsang ditelan usia\nD5\nLangsunglah tidak berguna\nD5\nKalau dulu hiasan\nD5\nIa ditayang-tayangkan\nD5\nKini hanya tersimpan\n\nD5\nDalam kain berlipat\nD5\nBukan Lagi azimat\nD5\nTapi karatnya\nD5\nKian tebal menebal",
+    "updatedAt": 1798155834950
+  },
+  {
+    "id": "ug_rz_284_4k25",
+    "title": "Talking To The Moon",
+    "artist": "Bruno Mars",
+    "key": "C",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bruno-mars/talking-to-the-moon-chords-971346",
+    "content": "[Intro]\n\n| C   | C   |\n\n[Verse 1]\n\nC\n  I know you're somewhere out there\nE7\nSomewhere far away\n  Am           G\nI want you back\n  F\nI want you back\n\nC\n  My neighbors think I'm crazy\n    E7\nBut they don't understand\n       Am        G\nYou're all I had\n       F\nYou're all I had\n\n[Pre-Chorus]\n\nDm                      G\n   At night when the stars\n               Dm\nlight up my room\n            G\nI sit by myself\n\n[Chorus]\n\n               F G Am\nTalking to the moon\n              F G Am\nTryna get to you\n   F                    G         C       G/B   Am\nIn hopes you're on the other side talking to me too\n   G      F              G\nOr am I a fool who sits alone\n                Am  G\nTalking to the moon\n     D\nOhhhhhhhhhhhhhhhhhhhhhh\n\n[Verse 2]\n\nC\n  I'm feelin' like I'm famous\n    E7\nThe talk of the town\n         Am           G\nThey say I've gone mad\n      F\nYeah, I've gone mad\n\nC\n  But they don't know what I know\n      E7\nCause when the sun goes down\n          Am           G\nSomeone's talkin' back\n              F\nYeah, they're talkin' back, ohhh\n\n[Pre-Chorus]\n\nDm                      G\n   At night when the stars\n               Dm\nlight up my room\n            G\nI sit by myself\n\n[Chorus]\n\n               F G Am\nTalking to the moon\n              F G Am\nTryna get to you\n   F                    G         C       G/B   Am\nIn hopes you're on the other side talking to me too\n   G      F              G\nOr am I a fool who sits alone\n\nTalking to the moon\n\n[Interlude]\n\nDm      C      Dm\n  Ahh... ahh... ahh...\nG\nDo you ever hear me calling?\nDm      C      Dm\n  (Ahh... ahh... ahh...)\n\n[Chorus]\n\n      G                              F G Am\nCause every night I'm talking to the moon\n                       F G Am\nStill tryna to get to you\n   F                    G         C       G/B   Am\nIn hopes you're on the other side talking to me too\n   G      F              G                     Am   G    D\nOr am I a fool who sits alone talking to the moon?     Ohoooo...\n\n[Outro]\n\nC\n  I know you're somewhere out there\n  E7\nSomewhere far away",
+    "updatedAt": 1798155834950
+  },
+  {
+    "id": "ug_rz_283_wgua",
+    "title": "Ill Be There For You",
+    "artist": "Bon Jovi",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/bon-jovi/ill-be-there-for-you-chords-817813",
+    "content": "[Intro]\n(On the G string) 5-7-9-12-11 (This is the intro and the fill\nthroughout the song... I just hammer on each note.)\n\n[Verse 1]\n                                 Em\nI guess this time you're really leavin'\nG                             D Dsus Dsus2 D\nI heard your suitcase say goodbye\n                             Em\nWell, as my broken heart lies bleeding\nG                          D Dsus Dsus2 D\nYou say true love, it's suicide\n\n                                 Em\nYou say you've cried a thousand rivers\nG                            D Dsus Dsus2 D\nand now you're swimmin' for the shore\n                           Em\nYou left me drownin' in my tears\nG                        A\nand you won't save me anymore\nN.C.\nI'm praying to God you'll give me one more chance, girl\n\n[Chorus]\nD\n  I'll be there for you\nBm\nThese five words I swear to you\n         G\nWhen you breathe I wanna be the air for you\nA       C     G   D\nI'll be there for you\n\nI'd live and I'd die for you\nBm\nI'll steal the sun from the sky for you\nG\nWords can't say what love can do\nA       C     G   D\nI'll be there for you\n\n[Verse 2]\n                                Em\nI know you know we've had some good times\nG                              D Dsus Dsus2\nNow they have their own hiding place\n                          Em\nWell, I can promise you tomorrow\nG                          A\nbut I can't buy back yesterday\n\n                                 G\nAnd baby, you know my hands are dirty\nA                            D    D/C# Bm\nbut I wanted to be your valenti - i -  ine\n                               G\nI'll be the water when you get thirsty, baby\n                                A\nWhen you get drunk I'll be the wineeeeeeeeeee, oh\n\n[Chorus]\nD\n  I'll be there for you\nBm\nThese five words I swear to you\n         G\nWhen you breathe I wanna be the air for you\nA       C     G   D\nI'll be there for you\n\nI'd live and I'd die for you\nBm\nI'll steal the sun from the sky for you\nG\nWords can't say what love can do\nA       C     G   D\nI'll be there for you\n\n[Solo]\nD Bm G A C G D (x2)\n\n[Bridge]\nA                            G\nI wasn't there when you were happy\nA                                D     D/C#  Bm\nand I wasn't there when you were dow - own, down\n                         G\nDidn't mean to miss your birthday, baby\n                                       A\nI wish I'd seen you blow those candles out\nN.C.\nHHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAAAOOOOOOOOOOOOHHHHHHHH\n\n[Chorus]\nD\n  I'll be there for you\nBm\nThese five words I swear to you\n         G\nWhen you breathe I wanna be the air for you\nA       C     G   D\nI'll be there for you\n\nI'd live and I'd die for you\nBm\nI'll steal the sun from the sky for you\nG\nWords can't say what love can do\nA       C     G\nI'll be there for\n\n[Chorus] (Key change)\nE\n  I'll be there for you\nC#m\nThese five words I swear to you\n         A\nWhen you breathe I wanna be the air for you\nB       D     A   E\nI'll be there for you\n\nI'd live and I'd die for you\nC#m\n   Steal the sun from the sky for you\nA\nWords can't say what love can do\n\nB       D     A   E\nI'll be there for you\n\n[Outro]\nE      C#m     A      B   D A x2\nE",
+    "updatedAt": 1798155834951
+  },
+  {
+    "id": "ug_rz_285_l886",
+    "title": "Rindu Dirimu Yang Dulu",
+    "artist": "Valdy Nyonk",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/valdy-nyonk/rindu-dirimu-yang-dulu-chords-5485308",
+    "content": "[Intro]\nAm  Em  Dm  Am E  Am\n\n[Verse]\n                  Am\ncobalah kau renungkan\nDm                Am\n apa yang kau lakukan\nDm              Am\n membuat aku tertekan\n    F        E      Am\nsungguh aku tertekan\n\n                Am\nandai kau merasakan\nDm            Am\n apa yang kurasakan\nDm             Am\n selama ini bertahan\n    F      E\nmenahan kesakitan\n\nC            G\n kuharap kau berubah\nDm         Am\n kembali ramah tamah\nC           G\n tidak lagi pemarah\nF            E\n kuharap kau berubah\n\n[Chorus]\n  Am\n aku   rindu dirimu yang\n   Em\n dulu lemah lembut kepadaku\n     Dm\n s'lalu mengerti, s'lalu pahami\n F           E\n  semua keinginanku\n\n     Am\n dan ku   mau dirimu\n      Em\n kembali   seperti dulu\n    Dm\n perhatianmu kasih sayangmu\n F                E\n  hanyalah untuk diriku\n\n[Instrumental]\nF     C  Dm  E\nwoo   oooo\n\n[Verse]\nC            G\n kuharap kau berubah\nDm         Am\n kembali ramah tamah\nC           G\n tidak lagi pemarah\nF            E\n kuharap kau berubah\n\n[Chorus]\n  Am\n aku   rindu dirimu yang\n   Em\n dulu lemah lembut kepadaku\n     Dm\n s'lalu mengerti, s'lalu pahami\n F           E\n  semua keinginanku\n\n     Am\n dan ku   mau dirimu\n      Em\n kembali   seperti dulu\n Dm\n   kasih sayangmu\n F                E\n  hanyalah untuk diriku\n                  Am\n hanyalah untuk diriku",
+    "updatedAt": 1798155834951
+  },
+  {
+    "id": "ug_rz_290_xa0a",
+    "title": "Santai Saja",
+    "artist": "NonaRia",
+    "key": "F",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=cJC2DhAP_8U",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nonaria/santai-saja-chords-2939228",
+    "content": "Youtube: https://www.youtube.com/watch?v=cJC2DhAP_8U\n\n[Intro]\nBbmaj7 Bbm7 Am7 D7\n  G7  C7  Fmaj7\nLalalalalala...\n\n[Verse 1]\n         Fmaj7               Gm7 C7\nSantai saja Pak, santai saja\n           Fmaj7           Am7 D7\nDuduk dulu Pak, lepas lelah\n   Bbmaj7     Bbm7\nHari sudah semakin senja\n     Am7        D7\nBersantailah lepas kaca\n  G7                C7\nTakkan Dia lari si esok hari\n\n[Chorus]\n         Fmaj7         Gm7 C7\nKopi dulu Pak, santai saja\n           Fmaj7         Am7 D7\nPisang goreng Pak, gula jawa\n   Bbmaj7     Bbm7\nMatahari telah berjanji\n     Am7        D7\nDia kan datang esok pagi\n  G7                  F\nTersenyumlah santai saja\n\n[interlude]\nFmaj7  Gm7   C7\nFmaj7  Am7   D7\nBbmaj7 Bbm7  Am7\nD7     G7    C7\n\nFmaj7  Gm7   C7\nFmaj7  Am7   D7\nBbmaj7 Bbm7  Am7\nD7     G7    F\n\n          Fmaj7\nLalalalalala...\n          Gm7\nLalalalalala...\n          C7      Am7     Fmaj7\nLalalalalala  la  la  la  la\n\n[Verse 2]\n         Fmaj7               Gm7 C7\nSantai saja Pak, santai saja\n           Fmaj7           Am7 D7\nDuduk dulu Pak, lepas lelah\n   Bbmaj7     Bbm7\nHari sudah semakin senja\n     Am7        D7\nBersantailah lepas kaca\n  G7                C7\nTakkan Dia lari si esok hari\n\n[Chorus]\n         Fmaj7         Gm7 C7\nKopi dulu Pak, santai saja\n           Fmaj7         Am7 D7\nPisang goreng Pak, gula jawa\n   Bbmaj7     Bbm7\nMatahari telah berjanji\n     Am7        D7\nDia kan datang esok pagi\n  G7        C7          Am7\nTersenyumlah santai saja\n\n[Outro]\nD7\nOh...\n  G7        C7          Am7  D7\nTersenyumlah santai saja\n  G7        C7         Fmaj7   Cmaj7  Fmaj7\nTersenyumlah santai saja",
+    "updatedAt": 1798155835384
+  },
+  {
+    "id": "ug_rz_292_a2sk",
+    "title": "Hard To Say Im Sorry",
+    "artist": "Chicago",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=ZeikjewYjAg",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/chicago/hard-to-say-im-sorry-chords-1423583",
+    "content": "[Verse 1]\nE                                 G#m7\n   Everybody needs a little time away\n            A\nI heard her say\nA    B    C#m B\nFrom each o - ther\nE                        G#m7\n  Even lovers need a holiday\nA           A    B    C#m B\n   Far away from each o - ther\n\n[Pre-Chorus 1]\nC#m     F#m\nHold me now\n     Bsus4          B       E\nIt's hard for me to say I'm sorry\nC#m        F#m         Bsus4  B\n    I just want you to stay\n\n[Chorus]\nE        A                   B\n   After all that we've been through\nG#             C#m\nI will make it up to you\nF#    B\n   I promise to\n\nE            A               B\n   And after all that's been said and done\nG#         C#m              F#\n    You're just the part of me\n            Bsus4  B       Bsus4  B\nI can't let go       oo-oo-ooh\n\n[Verse 2]\nE                             G#m7\n   Couldn't stand to be kept away\n             A\nJust for the day\nA    B    C#m  B\nFrom your bo - dy\nE                           G#m7\n   Wouldn't wanna be swept away\nA           A    B   C#m        B\n   Far away from the one that I love\n\n[Pre-Chorus 2]\nC#m     F#m\nHold me now\n     Bsus4          B       E\nIt's hard for me to say I'm sorry\nC#m        F#m         Bsus4  B\n    I just want you to know\n\nC#m     F#m\nHold me now\n  Bsus4          B            E\nI really want to tell you I'm sorry\nC#m         F#m           Bsus4  B\n    I could never let you go\n\n[Chorus]\nE        A                   B\n   After all that we've been through\nG#             C#m\nI will make it up to you\nF#     Bsus4     B\n    I promise to\n\nE            A               B\n   And after all that's been said and done\nG#         C#m              F#\n    You're just the part of me\n            B    A\nI can't let go\n\nG        C                   D\n   After all that we've been through\nB              Em\nI will make it up to you\nA     Dsus4     D\n   I promise to\n\n[Instrumental]\nG C D B Em A D (repeat)",
+    "updatedAt": 1798155835680
+  },
+  {
+    "id": "ug_rz_291_wwxn",
+    "title": "Youre The Inspiration",
+    "artist": "Chicago",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=MA7OioRqgHw",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/chicago/youre-the-inspiration-chords-823704",
+    "content": "D#* is a D# major chord with the major 3rd in the bass = D#/F##\nA#* is an A# major chord with the major 3rd in the bass = A#/C##\n\n[Intro]\n\nG# A# G#/B# A# G#   C#  D#  G#\nG# A# G#/B# A# G#   C#  D#\n\n[Verse 1]\n\nB                                F#/D#\n  You know our love was meant to be\nG#m           G#m/F#          E     F#\n  The kind of love to last forever\nB                          F#/D#\n  And I want you here with me\nG#m      F#              E\n  From tonight until the end of time\nF#/A#        B\nYou should know\nE/G#         A\nEverywhere I go\nD#*          G#m\nAlways on my mind\nC#/E#   F#\nIn my heart\nD#*     G#  A#*\nIn my soul, baby\n\n[Chorus]\n\nD#                 D#*\nYou're the meaning in my life\nG#              D#/A# A#\nYou're the inspira -  tion\nD#                  D#*\n  You bring feeling to my life\nG#              D#/A# A#\nYou're the inspira -  tion\nF#               C#/F#\n  Wanna have you near me\n  B/F#                   Bm6/F#\nI wanna have you hear me saying,\nF#/C#                     C#sus4 C#\n \"No one needs you more than I need you\n\n[Instrumental]\n\nF#sus4/E   F#sus4   B\n\nB C# B/E# C# B   F#sus4/E   F#sus4\n\n[Verse 2]\n\n      B\nAnd I know (And I know)\n                                F#/D#\nYes, I know that it's plain to see\nG#m     G#m/F#            E\n  So in love when we're together\nF#     B\n Now I know (Now I know)\n                   F#/D#\nThat I need you here with me\nG#m      G#m/F#          E\n  From tonight until the end of time\nF#/A#       B\nYou should know (Yes, you need to know)\nE/G#         A\nEverywhere I go\n       D#*          G#m\nYou're always on my mind\n       C#/E#   F#\nYou're in my heart\nD#*     G#   A#*\nIn my soul\n\n[Chorus]\n\nD#                 D#*\nYou're the meaning in my life\nG#              D#/A# A#\nYou're the inspira -  tion\nD#                  D#*\n  You bring feeling to my life\nG#              D#/A# A#\nYou're the inspira -  tion\nF#               C#/F#\n  Wanna have you near me\n  B/F#                   Bm6/F#\nI wanna have you hear me saying,\nF#/C#                    C#sus4 A#* D#\n \"No one needs you more than I need you\n\n[Instrumental]\n\n(D#)  D#*   G#   D#/A# A#\n D#   D#*   G#   D#/A# A#\n\n[Bridge]\n\nF#               C#/F#\n  Wanna have you near me\n  B/F#                   Bm6/F#\nI wanna have you hear me saying,\nF#/C#                     C#sus4  C#\n \"No one needs you more than I need you\n\n[Chorus]\n\nF                  F/A\nYou're the meaning in my life\nBb              F/C  C\nYou're the inspira - tion\nF                   F/A\n  You bring feeling to my life\nBb              F/C  C\nYou're the inspira - tion\n\n         F\nWhen you love somebody\nF/A           Bb    F/C  C\nTo the end of time\n         F\nWhen you love somebody\n             Bb\nAlways on my mind\n              F         C\nNo one needs you more than I\n\n(Repeat till fade)",
+    "updatedAt": 1798155835687
+  },
+  {
+    "id": "ug_rz_289_r19x",
+    "title": "Perfect",
+    "artist": "Simple Plan",
+    "key": "Eb",
+    "capo": "1 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=ouHJ0ntR4TI",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/simple-plan/perfect-chords-512954",
+    "content": "\"Perfect-acoustic\"\n\n[Verse 1]\n\nD\nHey dad look at me\nG\nThink back and talk to me\n      D                      G\nDid I grow up according to plan?\n           D                        G\nAnd do you think I'm wasting my time doing things I wanna do?\n       D                               G\nBut it hurts when you disapprove all along\n        Em\nAnd now I try hard to make it\nG                       D\nI just want to make you proud\nD                                  Em\nI'm never gonna be good enough for you\n                            G\nI can't pretend that I'm alright\nA\nAnd you can't change me\n\n[Chorus]\n\n        D\n'Cuz we lost it all\n        A\nNothing lasts forever\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n         D\nNow it's just too late\n       A\nAnd we can't go back\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n\n[Verse 2]\n\nD\nI try not to think\nG\nAbout the pain I feel inside\nD                               G\nDid you know you used to be my hero?\n        D                     G\nAll the days you spent with me now seem so far away\n       D                         G\nAnd it feels like you don't care anymore\n        Em\nAnd now I try hard to make it\nG                      D\nI just want to make you proud\nD                                  Em\nI'm never gonna be good enough for you\n                        G\nI can't stand another fight\nA\nAnd nothing's alright\n\n[Chorus]\n\n        D\n'Cuz we lost it all\n        A\nNothing lasts forever\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n         D\nNow it's just too late\n       A\nAnd we can't go back\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n\n[Bridge]\n\nG                            A               D\nNothing's gonna change the things that you said\nG                        A       D\nNothing's gonna make this right again\nBm\nPlease don't turn your back\n   A\nI can't believe it's hard\nG\nJust to talk to you\n\nBut you don't understand\n\n[Chorus]\n\n        D\n'Cuz we lost it all\n        A\nNothing lasts forever\n     Bm\nI'm sorry\n           G\nI can't be perfect\n         D\nNow it's just too late\n       A\nAnd we can't go back\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n\n        D\n'Cuz we lost it all\n        A\nNothing lasts forever\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect\n         D\nNow it's just too late\n       A\nAnd we can't go back\n     Bm\nI'm sorry\n  A/B      G\nI can't be perfect",
+    "updatedAt": 1798155835701
+  },
+  {
+    "id": "ug_rz_293_5k6a",
+    "title": "Tinggal Kenangan",
+    "artist": "Saleem (Malaysia)",
+    "key": "G",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=GoQlYs_CqGQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/saleem-malaysia/tinggal-kenangan-chords-1400620",
+    "content": "[intro] : G D Em D C G Am D\n\n[Verse]\n    G      D   Em     D    C     G\n   Pernah ada rasa cinta antara kita\n        Am           D\n   Kini tinggal kenangan\n     G           D            Em       D\n   Ingin ku lupakan semua tentang dirimu\n      C         G        Am        D\n   Namun tak lagi kan seperti dirimu\n              G\n   Oh bintangku\n\n[Chorus]\n   G           D            Em       D\n   Jauh kau pergi meninggalkan diriku\n    C       G        Am        D\n   Di sini aku merindukan dirimu\n    G        D       Em           D\n   Kini ku coba mencari penggantimu\n   C            G        Am        D\n   Namun tak lagi kan seperti dirimu\n           G\n   Oh kekasih\n\n[Verse]\n   G      D   Em     D    C     G\n   Pernah ada rasa cinta antara kita\n        Am           D\n   Kini tinggal kenangan\n     G           D            Em       D\n   Ingin ku lupakan semua tentang dirimu\n      C         G        Am        D\n   Namun tak lagi kan seperti dirimu\n              G\n   Oh bintangku\n\n [Ulang Chorus #] 2X\n\n    G      D   Em     D    C     G\n   Pernah ada rasa cinta antara kita\n        Am           D          G\n   Kini tinggal kenangan",
+    "updatedAt": 1798155835727
+  },
+  {
+    "id": "ug_rz_294_9ni3",
+    "title": "Thats Why You Go Away",
+    "artist": "Michael Learns to Rock",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=abVYMO_z8qc",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/michael-learns-to-rock/thats-why-you-go-away-chords-765272",
+    "content": "[Intro]\n\nC D G\n\n[Verse]\n\nAm                     D            G\nBaby won't you tell me why there is sadness in your eyes\nAm                    B7        Em\nI don't wanna say goodbye to you\nAm                 D                      G\nLove is one big illusion I should try to forget\n    Am                 D          G\nBut there is something left in my head\n\nAm                        D      G\nYou're the one who set it up now you're the one to make it stop\nAm                        B7            Em\nI'm the one who's feeling lost right now\nAm                 D                             G\nNow you want me to forget every little thing you said\n    Am                 D          G\nbut there is something left in my head\n\n[Refrain]\n\nG       C          D          G\nI won't forget the way you're kissing\n                Am         D                G\nThe feelings so strong were lasting for so long\nG               C        D        Em\nBut I'm not the man your heart is missing\n               Am   D    G\nThat's why you go away I know\n\n[Verse]\n\nAm                  D                    G\nYou were never satisfied no matter how I tried\nAm                    B7     Em\nNow you wanna say goodbye to me\nAm                 D                     G\nLove is one big illusion I should try to forget\n    Am                 D          G\nbut there is something left in my head\n\n[Refrain]\n\nG       C          D          G\nI won't forget the way you're kissing\n                Am         D                G\nThe feelings so strong were lasting for so long\nG               C        D        Em\nBut I'm not the man your heart is missing\n               Am   D    G\nThat's why you go away I know\n\n[Bridge]\n\nEb                F                     Bb\nSitting here all alone in the middle of nowhere\nCm               D       Gm\nDon't know which way to go\n      Eb              F         Bb\nThere ain't so much to say now between us\n      Cm                D\nThere ain't so much for you\n      Gm               C      F\nThere ain't so much for me anymore\n\n[Solo]\n\nC D G Em Am D  G\n\n[Refrain]\n\nG       C          D          G\nI won't forget the way you're kissing\n                Am         D                G\nThe feelings so strong were lasting for so long\nG               C        D        Em\nBut I'm not the man your heart is missing\n               Am   D    G\nThat's why you go away I know",
+    "updatedAt": 1798155836044
+  },
+  {
+    "id": "ug_rz_299_k0n4",
+    "title": "Satu Kesan Abadi",
+    "artist": "Iklim",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iklim/satu-kesan-abadi-chords-3244364",
+    "content": "[Intro]\nAm F Dm E\n\n[Verse]\nA    E\nJalan terang\nG               Bsus\nLuas menCari aku\nAm     E\nDengan dendang\nF     G\nIrama hidup baru\nAm\nDibelai cintamu\n\nAm     E\nHilang dendam\nG         C     Bsus\nLenyap ia sendiri\nAm     E\nDatang tenang\nG         C\nMakin aku hayati\nF            C\nMakin lapang dadaku\n        G\nKu rasa sentosa\n\nAm\nSendiri meminta\nF\nDicantum padanya\nDm          E\nTak gelisah lara\nAm\nCerita yang punah\nF\nBiarpun meronta\nDm            E\nTidak menjadi ngeri\nAm\nKu yakin disana\nF\nGelap yang tiada\nDm         E\nKesan satu cinta\nAm\nTerpancar cahaya\nF\njelas segalanya\nDm          E\nHanya sinarmu\n\nYang mampu Memberi\nAm\ncinta itu\nAm     E\nDengan aman\nG         C       Bsus\nSenyumlah sepuasnya\nAm   E\nJauh berbeza\nF          G\nBagai yang dirasakan\nAm\nRasa yang disini\nF        G\nItu satu rahsia\nAm\nHanya tersendiri\nF        G\nItu satu iringan\nAm\nNyanyian mimpi",
+    "updatedAt": 1798155837846
+  },
+  {
+    "id": "ug_rz_298_yo6a",
+    "title": "Aku Terjatuh",
+    "artist": "ST12",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/st12/aku-terjatuh-chords-1720276",
+    "content": "[Intro] A# A Dm\n\n A#\nAku terjatuh\n Gm                  Dm\nAku terjatuh lagi di pelukanmu\n A#\nAku terjatuh\n Gm                  A\nAku terjatuh lagi di pelukanmu\n\n[Intro] A# A Dm (2x)\n\nA#         A                  Dm\nKu sadar diri tiada lagi rasa cinta\nA#      A                      Dm\nDan diriku tak ingin engkau terluka\n\n A#\nAku terjatuh\n Gm                  Dm\nAku terjatuh lagi di pelukanmu\n A#\nAku terjatuh\n Gm                  A\nAku terjatuh lagi di pelukanmu\n\n[Chorus]\n           Dm               Gm\nSudah ku bilang hapus air mata\n             C           F\nCinta ku hilang meninggalkanmu\n               A#            Gm\nKamu tlah berbeda setengah gila\n          E              A\nHidupku terasa terasa hampa\n\n           Dm               Gm\nSudah ku bilang hapus air mata\n             C           F\nCinta ku hilang meninggalkanmu\n               A#            Gm\nKamu tlah berbeda setengah gila\n          E              A\nHidupku terasa terasa hampa\n\n[Interlude] Gm Dm Gm A Dm\n            A# G A# G\n            C  A7 C#m Am\n\n A#\nAku terjatuh\n Gm                  Dm\nAku terjatuh lagi di pelukanmu\n A#\nAku terjatuh\n Gm                  A\nAku terjatuh lagi di pelukanmu\n\n[Chorus]\n           Dm               Gm\nSudah ku bilang hapus air mata\n             C           F\nCinta ku hilang meninggalkanmu\n               A#            Gm\nKamu tlah berbeda setengah gila\n          E              A\nHidupku terasa terasa hampa\n\n           Dm               Gm\nSudah ku bilang hapus air mata\n             C           F\nCinta ku hilang meninggalkanmu\n               A#            Gm\nKamu tlah berbeda setengah gila\n          E              A\nHidupku terasa terasa hampa\n\n           Dm               Gm\nSudah ku bilang hapus air mata\n             C           F\nCinta ku hilang meninggalkanmu\n               A#            Gm\nKamu tlah berbeda setengah gila\n          E              A\nHidupku terasa terasa hampa\n\n[Outro] Dm Gm Dm\n        Gm A# A\n        Dm",
+    "updatedAt": 1798155837846
+  },
+  {
+    "id": "ug_rz_295_s2ym",
+    "title": "Zahir Tak Terucap",
+    "artist": "Nash",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/nash/zahir-tak-terucap-chords-1405922",
+    "content": "Em    Am    Em\nNyata bukan khayalan\nAm           Em\nApa yang aku alami\nEm           Am      Em\nKau menjelma setelah menghilang\nB            Em\nKini berdiri di lamanku\n\nB             Em\nTeramat getir keadaan ini\nAm                Em\nNak kubiarkan tak sampai rasa di hati\nB              Em\nAndai kusambut itu bererti\nAm                B\nBerdosanya diriku ini\n\nEm  Am       Em\nAku terpaksa kuburkan\nB             Em\nWalaupun kasihku ada\nEm    Am       Em\nHarus kuterima hakikat\nB         Em\nDia masih memerlukanmu\n\nEm    Am    Em\nNyata bukannya khayalan\nAm           Em\nApa yang aku alami\nEm           Am      Em\nKau menjelma setelah menghilang\nB                    Em\nMengharap suatu yang tak mungkin\n\nB\nTerbongkar kini\nEm\nYang dulu terkunci\nAm\nNamun semua itu\n       Em\nSudah tak bererti\nB             Em\nSilapnya kita saling memendam\nAm            B\nSukar meramal perasaan\n\nEm  Am          Em\nAku sememangnya ada\nB               Em\nMenyimpan kasih padamu\nEm   Am    Em\nCuma zahir tak terucap\nB                   Em\nKerna dibayang rasa sangsi\n\n Em  Am       Em\nAku terpaksa kuburkan\nB             Em\nWalaupun kasihku ada\nEm    Am       Em\nHarus kuterima hakikat\nB         Em\nDia masih memerlukanmu\n\n Em  Am          Em\nAku sememangnya ada\nB               Em\nMenyimpan kasih padamu\nEm   Am    Em\nCuma zahir tak terucap\nB                   Em\nKerna dibayang rasa sangsi",
+    "updatedAt": 1798155837846
+  },
+  {
+    "id": "ug_rz_296_k360",
+    "title": "Sakit",
+    "artist": "iamNEETA",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/iamneeta/sakit-chords-1886144",
+    "content": "[Intro]\nD#m G#m C# A#\n\n[VERSE]\n\nD#m         G#m\nSakit yang ku rasakan,\nC#         A#\nmengaburi jiwa ini,\nD#m         G#m\ndendam yang kau berikan,\n  A#\ncukup di sini.\n\n[CHORUS]\n\n G#m\nMengapa mudahnya,\n C#\nkau sakiti,\n F#\nmengapa mudahnya,\n B\nkau lukai,\n G#m\nmengapa kejamnya,\n   A#  B          D#sus     A#\nkau menghancurkan hati perasaan ini.\n\n[VERSE 2]\n\nD#m         G#m\nPutih bersih cintaku,\nC#         A#\nkau racuni hingga mati,\nD#m         G#m\ncinta yang kau berikan,\n  A#\ncukup di sini.\n\n[CHORUS]\n\n G#m\nMengapa mudahnya,\n C#\nkau sakiti,\n F#\nmengapa mudahnya,\n B\nkau lukai,\n G#m\nmengapa kejamnya,\n   A#  B          D#sus     A#\nkau menghancurkan hati perasaan ini.\n\n[BRIDGE]\n\n G#m\nSiksanya hati ini,\n C#\nkau slalu sakiti,\n F#\nkau membukakan pintu ini,\n B\nnamun engkau menusuk ke dalam,\n G#m\nhingga dasar hati,\n A#  B      D#sus     A#\nkau mencabut nadi cinta ini.\n\n[CHORUS]\n\n G#m\nMengapa mudahnya,\n C#\nkau sakiti,\n F#\nmengapa mudahnya,\n B\nkau lukai,\n G#m\nmengapa kejamnya,\n   A#  B          D#sus     A#\nkau menghancurkan hati perasaan ini.",
+    "updatedAt": 1798155837846
+  },
+  {
+    "id": "ug_rz_297_efaf",
+    "title": "Aku Dah Lupa",
+    "artist": "Zia & Mikky",
+    "key": "",
+    "capo": "4 fret",
+    "speed": 3,
+    "youtube": "",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/zia-mikky/aku-dah-lupa-chords-5707871",
+    "content": "[Intro]\nF Am G Dm\n\n[Verse]\n          F\naku dah lupa tentangmu\nAm                     G    Dm\n bayangmu hilang dalam waktu..\n        F\njanji dulu dah berlalu\nAm                      G  Dm\n kini aku bebas, aku mampu..\n\n       F\ndulu sakit sekarang lega\n         Am\ncerita lama aku dah reda\n          G\ntak nak pusing, tak nak tanya\n    Dm\naku kuat tanpa drama\n\n       F\ndulu sakit sekarang lega\n         Am\ncerita lama aku dah reda\n          G\ntak nak pusing, tak nak tanya\n    Dm\naku kuat tanpa drama\n\n[Chorus]\n          F\n aku dah lupa tak ingat lagi\n          Am\n nama kau pun hilang dari hati\n          G\n aku move on hidup sendiri\n           Dm\n tak perlu kau aku happy\n\n          F\n aku dah lupa tak ingat lagi\n          Am\n nama kau pun hilang dari hati\n          G\n aku move on hidup sendiri\n           Dm\n tak perlu kau aku happy\n\n[Instrumental]\nF Am G Dm\n\n[Verse]\n       F\nmasa lalu pernah dengan luka\n        Am\nkisah kita hanya sandiwara\n             G\nkini aku bangkit, aku cari bahagia\n            Dm\nselamat tinggal aku bebas akhirnya\n\n        F                 Am\nlepas semua.. ku senyum saja..\n       G\nhari cerah tanpa derita\nDm\nouh.. ouh.. ouh..\n          F         Am\naku dah tahu siapa aku..\n          G\nkau dah jauh ku tak perlu..\n\n[Chorus]\n          F\n aku dah lupa tak ingat lagi\n          Am\n nama kau pun hilang dari hati\n          G\n aku move on hidup sendiri\n           Dm\n tak perlu kau aku happy\n\n          F\n aku dah lupa tak ingat lagi\n          Am\n nama kau pun hilang dari hati\n          G\n aku move on hidup sendiri\n           Dm\n tak perlu kau aku happy\n\n          F   Am            G Dm\n aku dah lupa.. tak ingat lagi..\n          F                 Am\n nama kau pun hilang dari hati\n                   G      Dm\n aku move on hidup sendiri..\n\n[Outro]\nF Am G Dm\nF Am G Dm (Am)",
+    "updatedAt": 1798155837846
+  },
+  {
+    "id": "ug_rz_300_7j2i",
+    "title": "Kau Ilhamku",
+    "artist": "Man Bai",
+    "key": "C",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=f0kQl40oZEo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/man-bai/kau-ilhamku-chords-557028",
+    "content": "-Kau Ilhamku\n\n[Verse]\n\n    C          G/B       Am       G\nBeribu bintang di langit kini menghilang\nF            G\nMeraba aku dalam kelam\n     C         G/B       Am      G\nRambulan mengambang kini makin suram\nF       G         C\nPudar ilhamku tanpa arah\n\n    C        G/B       Am      G\nSedetik wajahmu muncul dalam diam\nF             G\nAda kerdipan ada sinar\n   C      G/B      Am       G\nItukah bintang ataupun rambulan\n  F      G       C\nTerima kasih ku ucapkan\n\n[Chorus]\n\nC      G/B       Am     G           F    G\n   Izinkan ku mencuri bayangan wajahmu\nC      G/B       Am      G           F   G\n   Izinkan ku mencuri khayalan denganmu\n\n[Verse]\n\n            C  G/B Am  G\nMaafkanlah ohhh....\n      F                                G\nAndai lagu ini mengganggu ruangan hidupmu\n               C  G/B  Am  G\nKau senyumlah ohhh...\n    F                         G\nSekadar memori kita di arena ini\n\n      C    G/B  Am  G  F  G\nKau ilham ku ....           )ulang....",
+    "updatedAt": 1798155838473
+  },
+  {
+    "id": "ug_rz_304_wg2d",
+    "title": "Mungkin Nanti",
+    "artist": "NOAH (Indonesia)",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=8LF0dj0Awkk",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/noah-indonesia/mungkin-nanti-chords-1399941",
+    "content": "A                C#m\n Saatnya tuk berkata\nD                        A\n Mungkin yang terakhir kalinya\nA                    C#m\n Sudahlah lepaskan semua\nD                 A\n Kuyakin inilah waktunya\n\n            E                       D\n   Chorus : Mungkin saja kau bukan yang dulu lagi\n            E                 D\n            Mungkin saja rasa itu telah pergi..\n\n                         A\n   Reff : Dan mungkin bila nanti\n                         C#m\n          Kita kan bertemu lagi\n                         D\n          Satu pintaku jangan\n              E              A\n          Kau coba tanyakan kembali\n                            C#m\n          Rasa yang ku tinggal mati\n                          D\n          Seperti hari kemarin\n                      E\n          Saat semua disini......\n\nINTRO : A C#m D E\n\nA                   C#m\n Dan bila hatimu terbangun\nD                   A\n Bangun dari mimpi-mimpimu\nA                   C#m\n Membuka hatimu yg dulu\nD                   A\n Cerita saat bersamaku\n\nback to chorus\nback to reff 1x\n\n                             A\n         Tak usah kau tanyakan lagi\n                         C#m\n         Simpan untuk sendiri\n                             D\n         Semua sesal yang kau cari\n                            E\n         Semua rasa yang kau beri......\n\nINTRO : A C#m D E",
+    "updatedAt": 1798155838489
+  },
+  {
+    "id": "ug_rz_303_7ew2",
+    "title": "Tabola Bale",
+    "artist": "Silet Open Up",
+    "key": "Eb",
+    "capo": "3 fret",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=F0d8JJUNkqo",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/silet-open-up/tabola-bale-chords-5761049",
+    "content": "[Verse]\nC              G               Em\n(kaka tabola bale lia ade nona e)\n                  D\n(su makin manyala e kaka hati susah e)\nC                 G                  Em\n(dulu denai lah suko mancaliak uda bakawan)\n              D                 G\n(raso rao ko ado tapi denai diamkan)\n\n                   C\nlia ade nona makin gaga\n                G\nbikin kaka jadi suka\n                      Em\ndulu ade rambu kepang dua\n                    D\nsekarang rambu mera mera\n\n                    C\nkaka lia ade tambah manis\n                  G\npulang ranto dari mana\n                    Em\nadu ade nona jang talalu\n                  D\npasang gaya depan kaka\n               (C)\nkaka jadi jatoh e\n\n[Chorus]\n C              G               Em\n  kaka tabola bale lia ade nona e\n                  D\n su makin manyala e kaka hati susah e\n C                 G                     Em\n  ade bikin kaka mete tidur malam bola bale\n                 D                   G\n sejak kaka lia ade aduh Tuhan ampun e\n\nC G Em D\nC G Em D\n\nC\n ade lewat lorong depan rumah\nG\nkaka jadi salting sampe mood berubah\nEm\nsemangat tiba tiba gara gara ade nona\nD\nini bidadari timur siapa yang punya\n\nC\n kaka lacak ko pu nama\nG\n barang itu tra pake lama\nEm\n langsung tanya di ko pu mama\nD\nternyata ade nona ko pu nama maimuna\n\nC                   G\n eh maimuna ehh lucunya\n                       Em\nkaka harap bisa satu rumah\n                    D\nkalo trima sa pu cinta\n                           G\nkaka janji kita langsung nikah\n\nG    G\nC G Em D\n\n[Verse]\nC                      G\n ondeh uda jan baitu bana\n                              Em\ndenai ko indaklah nan sarupo itu\n                            D\ndek hanyo takuik mancaliak uda\n                 C\nacok mabuak mabuakan\n\n                 G                  Em\ndulu denai lah suko mancaliak uda bakawan\n              D                 G\nraso raso ko ado tapi denai diamkan\n\n                  C\na wadaw wadaw ini ana gaga law\n                   G\nsu bale jawa tamba bening aja la\n               Em\ngaya semakin beda bibir mera mera\n      D                       (C)\nado mama mama ini siapa punya ana\n\n     C\ndulu masi kici kici kici (nona  )\n         G\nsekarang bale jawa makin cantik (nona  )\n   Em                      D\nko perfect sekali asli bidadari\njatu dari langit\n\n  C\nkalo jadi dengan ade kaka pasti stop bamabo\nG\nto su pasti kaka ni ade pu jodo\nEm                        D\nsumpa ni jao sodho iwa mbodho\n\n                   C\nlia ade nona makin gaga\n                G\nbikin kaka jadi suka\n                      Em\ndulu ade rambu kepang dua\n                    D\nsekarang rambu mera mera\n\n                    C\nkaka lia ade tambah manis\n                  G\npulang ranto dari mana\n                    Em\nadu ade nona jang talalu\n                  D\npasang gaya depan kaka\n               (C)\nkaka jadi jatoh e\n\n[Chorus]\n C              G               Em\n  kaka tabola bale lia ade nona e\n                  D\n su makin manyala e kaka hati susah e\n C                 G                     Em\n  ade bikin kaka mete tidur malam bola bale\n                 D                  (C)\n sejak kaka lia ade aduh Tuhan ampun e\n C                 G                     Em\n  ade bikin kaka mete tidur malam bola bale\n                 D                   G\n sejak kaka lia ade aduh Tuhan ampun e\n\n[Outro]\nG    G",
+    "updatedAt": 1798155838523
+  },
+  {
+    "id": "ug_rz_301_qxdc",
+    "title": "Dont Speak",
+    "artist": "No Doubt",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=TR3Vdo5etCQ",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/no-doubt/dont-speak-tabs-28312",
+    "content": "This song was tabt by Jur\n\nTuning Info\n#####################\n\nnormal tuning\n\nDon't Speak\nNo Doubt\n\n    1  2  3  4\ne|------------------------------------------------------|\nB|--4--4--4--4------------------------------------------|\nG|--5--5--5--5------------------------------------------|\nD|---5--5--5--5-----------------------------------------|\nA|------------------------------------------------------|\nE|------------------------------------------------------|\n  Repeat 2x\n\n      1  2  3  4    1  2  3  4     1  2  3  4    1  2  3  4\ne|------------- ------------- ------------- --------------|\nB|--4--4--4--4- --3--3--1--1- --3--3--3--3- --1--1--3--3--|\nG|--5--5--4--4- --3--3--1--1- --3--3--3--3- --1--1--3--3--|\nD|---5--5--5--5 ---5--5--3--3 ---3--3--5--5 ---3--3--3--3-|\nA|------------- ------------- ------------- --------------|\nE|------------- ------------- ------------- --------------|\n    1  2  3  4    1  2  3  4    1  2  3  4\ne|------------- ------------- ------------- --------------|\nB|--4--4--3--3- --1--1--3--3- --3--3--4--4- --1--1--3--3--|\nG|--5--5--3--3- --1--1--3--3- --3--3--5--5- --1--1--3--3--|\nD|---5--5--5--5 ---3--3--3--3 ---5--5--5--5 ---3--3--3--3-|\nA|------------- ------------- ------------- --------------|\nE|------------- ------------- ------------- --------------|\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|------------- ------------- ------------- -------------|\nB|--4--4--3--3- --1--1--3--3- --8--8--3--3- --3/5--------|\nG|--5--5--3--3- --1--1--3--3- --8--8--3--3- --3/5--------|\nD|---5--5--5--5 ---3--3--3--3 ---8--8--3--3 --3/5--------|\nA|------------- ------------- ------------- -------------|\nE|------------- ------------- ------------- -------------|\n\n  refrein\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- --6--8---------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --6--9---------|\nD|--8---8-8-8-- --10--101010- --10--101010- --8--10--------|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--10--------|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--6-------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- --6--8-------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --6--8-------|\nD|--8---8-8-8-- --10--101010- --10--101010- --8--8-------|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--6-------|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--6-------|\n\n      1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|------------- ------------- ------------- --------------|\nB|--4--4--4--4- --3--3--1--1- --3--3--3--3- --1--1--3--3--|\nG|--5--5--5--5- --3--3--1--1- --3--3--3--3- --1--1--3--3--|\nD|---5--5--5--5 ---5--5--3--3 ---3--3--5--5 ---3--3--3--3-|\nA|------------- ------------- ------------- --------------|\nE|------------- ------------- ------------- --------------|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--3--3--3-3-- --1--1--1-1-- --6--6--1-1-- --3----------|\nB|--3--3--3-3-- --1--1--1-1-- --6--6--1-1-- --3----------|\nG|--5--5--3-3-- --1--1--3-3-- --8--8--3-3-- --5----------|\nD|--5--5--5-5-- --3--3--3-3-- --8--8--3-3-- --5----------|\nA|--3--3--5-5-- --3--3--1-1-- --6--6--1-1-- --3----------|\nE|--3--3--3-3-- --1--1--1-1-- --6--6--1-1-- --3----------|\n  overdrive on                                overdrive off\n\n     1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- --6--8---------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --6--9---------|\nD|--8---8-8-8-- --10--101010- --10--101010- --8--10--------|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--10--------|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- -------------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- -------------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --10-8--5----|\nD|--8---8-8-8-- --10--101010- --10--101010- --10-8--5--6-|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--6--3--6-|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- -----------4-|\n\n    1  2  3  4    1  2  3  4    1  2  3  4\ne|--44-44-22-22- -5--4--6---- ----------4--|\nB|--66-44-44-22- -5--6--8---- ----------4--|\nG|--66-55-44-33- -6--6--8---- --6/8-8-8-5--|\nD|--66-66-44-44- -7--6--8---- --6/8-8-8-6--|\nA|--44-66-22-44- -7--4--6---- --4/6-6-6-6--|\nE|-----44----22- -5---------- ----------4--|\n\n[solo]\n\ne|------1-3-1---------------3-1-3-------1-3-1-------------|\nB|-1--4--------3-------1--4---------1--4--------3---------|\nG|---------------3-0-1----------------------------3-0--1--|\nD|--------------------------------------------------------|\nA|--------------------------------------------------------|\nE|--------------------------------------------------------|\n\ne|----------------------8-----10-11-10-11-8-10----8-------|\nB|-8-9-8h9-11-9p8-------8----------------------11---8--11-|\nG|----------------10*---8---------------------------------|\nD|--------------------------------------------------------|\nA|--------------------------------------------------------|\nE|--------------------------------------------------------|\n\ne|--------------------------------------------------------|\nB|----8------8-9-11-9p11h9--------------------------------|\nG|-10---8-10---------------------------------3-5-3--------|\nD|--------------------------------3-5--3-5-6-------6-5p6h5|\nA|--------------------------3p5/6-----6-------------------|\nE|--------------------------------------------------------|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|------------- ------------- ------------- -------------|\nB|--4--4--3--3- --1--1--3--3- ------------- -------------|\nG|--5--5--3--3- --1--1--3--3- ------------- -------------|\nD|---5--5--5--5 ---3--3--3--3 ---333333333- ---888888888-|\nA|------------- ------------- ---333333333- ---888888888-|\nE|------------- ------------- ---111111111- ---666666666-|\n\n  End\n\n   1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- --6--8---------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --6--9---------|\nD|--8---8-8-8-- --10--101010- --10--101010- --8--10--------|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--10--------|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--8---------|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\nB|--9---9-9-9-- --6---6-6-6-- --8---8-8-8-- --8---8-8-8--|\nG|--10--101010- --6---6-6-6-- --8---8-8-8-- --9---9-9-9--|\nD|--10--101010- --8---8-8-8-- --8---8-8-8-- --10--101010-|\nA|--8---8-8-8-  --8---8-8-8-- --6---6-6-6-- --10--101010-|\nE|--8---8-8-8-- --6---6-6-6-- --6---6-6-6-- --8---8-8-8--|\n\n    1  2  3  4    1  2  3  4    1  2  3  4    1  2  3  4\ne|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--6---------|\nB|--6---6-6-6-- --8---8-8-8-- --9---9-9-9-- --6--6---------|\nG|--6---6-6-6-- --9---9-9-9-- --10--101010- --6--8---------|\nD|--8---8-8-8-- --10--101010- --10--101010- --8--8---------|\nA|--8---8-8-8-- --10--101010- --8---8-8-8-- --8--8---------|\nE|--6---6-6-6-- --8---8-8-8-- --8---8-8-8-- --6--6---------|\n   Play end 4x",
+    "updatedAt": 1798155838544
+  },
+  {
+    "id": "ug_rz_302_47qp",
+    "title": "Sik Asik",
+    "artist": "Ayu Ting Ting",
+    "key": "",
+    "capo": "",
+    "speed": 3,
+    "youtube": "https://www.youtube.com/watch?v=lnL73iYo-sY",
+    "favorite": true,
+    "tags": [
+      "Ultimate Guitar",
+      "Favorites",
+      "Verified"
+    ],
+    "url": "https://tabs.ultimate-guitar.com/tab/ayu-ting-ting/sik-asik-chords-1719038",
+    "content": "[Intro] Bm\n\n    Bm\nasiknya asiknya sik asik asik\nsik asik sik asik sik asik sik asik\n    G                Em      F#\nasiknya asiknya sik asik asik\n\n     Bm                   Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                Em         F#\nterasa di hati berbunga-bunga setiap bertemu\n\n     Bm                    Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                  Em\nah aku berharap semoga kamulah\n     F#                      Bm\nyang akan menjadi, jadi pacarku\n\nBm\nawal pertama jumpa denganmu\n                Em\nmembuat hatiku melayang\nA\nkau panah aku dengan pesonamu\n                 Bm\nsehingga tercuri hatiku\n\nBm\nkau buat aku jadi salah tingkah\n                     Em\nsaat kau tanya siapa namaku\nA\ndan tak asing kah, dan secepat itu\n                     Bm\nku bisa dekat dengan dirimu\n\n       A           D\ntapi malu untuk ku akui\n  A                 D\nini cinta yang pertama\n       A              D\nku rasakan indahnya jatuh cinta\n        G                    F#\ndan hatiku jadi deg-degan i`m falling in love\n\n     Bm                   Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                Em         F#\nterasa di hati berbunga-bunga setiap bertemu\n\n     Bm                    Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                  Em\nah aku berharap semoga kamulah\n     F#                      Bm\nyang akan menjadi, jadi pacarku\n\n    Bm\nasiknya asiknya sik asik asik\n    Bm\nasiknya asiknya sik asik asik (i&rsquo;m falling in love)\n\n       A           D\ntapi malu untuk ku akui\n  A                 D\nini cinta yang pertama\n       A              D\nku rasakan indahnya jatuh cinta\n        G                    F#\ndan hatiku jadi deg-degan i`m falling in love\n\n     Bm                   Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                Em         F#\nterasa di hati berbunga-bunga setiap bertemu\n\n     Bm                    Em\nsik asik sik asik kenal dirimu\n     A                  D\nsik asik sik asik dekat denganmu\n    G                  Em\nah aku berharap semoga kamulah\n     F#\nyang akan menjadi, jadi pacarku\n\n[Interlude] F#m G A G\n\n     Cm                   Fm\nsik asik sik asik kenal dirimu\n     A#                  D#\nsik asik sik asik dekat denganmu\n    G#                Fm         G\nterasa di hati berbunga-bunga setiap bertemu\n\n     Cm                    Fm\nsik asik sik asik kenal dirimu\n     A#                  D#\nsik asik sik asik dekat denganmu\n    G#                 Fm\nah aku berharap semoga kamulah\n     G                      Cm\nyang akan menjadi, jadi pacarku",
+    "updatedAt": 1798155838595
   }
 ];

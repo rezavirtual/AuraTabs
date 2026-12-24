@@ -141,19 +141,38 @@ class CloudSyncManager {
       const songsCol = collection(db, 'users', user.uid, 'songs');
       const metaRef = doc(db, 'users', user.uid, 'meta', 'sync');
 
-      // Check if user's cloud library has been seeded yet
+      const CLOUD_SEED_VERSION = 'v20_merged_rz666';
       const metaSnap = await getDoc(metaRef);
       const existingSnap = await getDocs(songsCol);
 
+      const normKey = (t, a) =>
+        `${String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '')}|${String(a || '').toLowerCase().replace(/[^a-z0-9]/g, '')}`;
+
       if (!metaSnap.exists() && existingSnap.empty) {
-        // Seed cloud from local AuraTabs library
+        // First-time seed: upload entire local library
         const localSongs = (window.AuraTabs && Array.isArray(window.AuraTabs.songs))
           ? window.AuraTabs.songs
           : (window.UG_DEFAULT_SONGS || []);
 
         if (localSongs.length > 0) {
           this.setStatus('syncing', `Uploading ${localSongs.length} songs...`);
-          await this.uploadBatchSongs(user.uid, localSongs);
+          await this.uploadBatchSongs(user.uid, localSongs, CLOUD_SEED_VERSION);
+        }
+      } else if (metaSnap.data()?.version !== CLOUD_SEED_VERSION) {
+        // One-time incremental merge of newly imported songs (e.g. from rz666@yahoo.com) into existing Cloud Sync account
+        const existingKeys = new Set();
+        existingSnap.forEach((d) => {
+          const s = d.data();
+          existingKeys.add(normKey(s.title, s.artist));
+        });
+        const defaultSongs = window.UG_DEFAULT_SONGS || [];
+        const missingSongs = defaultSongs.filter((s) => !existingKeys.has(normKey(s.title, s.artist)));
+
+        if (missingSongs.length > 0) {
+          this.setStatus('syncing', `Syncing ${missingSongs.length} new songs to cloud...`);
+          await this.uploadBatchSongs(user.uid, missingSongs, CLOUD_SEED_VERSION, existingSnap.size + missingSongs.length);
+        } else {
+          await setDoc(metaRef, { version: CLOUD_SEED_VERSION, lastSyncedAt: Date.now() }, { merge: true });
         }
       }
 
@@ -186,7 +205,7 @@ class CloudSyncManager {
     }
   }
 
-  async uploadBatchSongs(uid, songs) {
+  async uploadBatchSongs(uid, songs, version = 'v20_merged_rz666', totalCountOverride = null) {
     const CHUNK_SIZE = 400; // Firestore writeBatch limit is 500
     for (let i = 0; i < songs.length; i += CHUNK_SIZE) {
       const chunk = songs.slice(i, i + CHUNK_SIZE);
@@ -203,8 +222,8 @@ class CloudSyncManager {
     await setDoc(metaRef, {
       seeded: true,
       lastSyncedAt: Date.now(),
-      songCount: songs.length,
-      version: 'v11_cloud_sync'
+      songCount: totalCountOverride !== null ? totalCountOverride : songs.length,
+      version
     }, { merge: true });
   }
 
