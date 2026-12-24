@@ -1284,6 +1284,29 @@ class AuraTabsApp {
     return window.AURATABS_API_BASE || 'https://auratabs-rezavirtual-2633.vercel.app';
   }
 
+  normalizeForMatch(str) {
+    return String(str || '')
+      .toLowerCase()
+      .replace(/\(ver\s*\d+\)/gi, '')
+      .replace(/\(malaysia\)/gi, '')
+      .replace(/[^a-z0-9\s]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  findSavedSongMatch(title, artist) {
+    const normTitle = this.normalizeForMatch(title);
+    const normArtist = this.normalizeForMatch(artist);
+    if (!normTitle) return null;
+    return this.songs.find((s) => {
+      const sTitle = this.normalizeForMatch(s.title);
+      const sArtist = this.normalizeForMatch(s.artist);
+      if (sTitle !== normTitle) return false;
+      if (!normArtist || !sArtist) return true;
+      return sArtist === normArtist || sArtist.includes(normArtist) || normArtist.includes(sArtist);
+    }) || null;
+  }
+
   async searchOnline(query) {
     if (!query || query.length < 2) {
       this.showToast('Enter at least 2 characters to search online');
@@ -1291,45 +1314,101 @@ class AuraTabsApp {
     }
     if (!this.onlineResultsContainer || !this.onlineSearchStatus) return;
 
-    this.onlineSearchStatus.innerHTML = `<span class="text-indigo-400">Searching Ultimate Guitar &amp; E-Chords for "${query}"...</span>`;
+    this.onlineSearchStatus.innerHTML = `<span class="text-indigo-400">Checking your saved list &amp; searching Ultimate Guitar / E-Chords for "${query}"...</span>`;
     this.onlineResultsContainer.innerHTML = '';
+
+    // 1. Immediately check if matching songs already exist in the user's saved library
+    const qNorm = this.normalizeForMatch(query);
+    const qTokens = qNorm.split(' ').filter(t => t.length >= 2);
+    const localMatches = this.songs.filter((s) => {
+      const combined = this.normalizeForMatch(`${s.title} ${s.artist}`);
+      if (combined.includes(qNorm)) return true;
+      return qTokens.length > 0 && qTokens.every(tok => combined.includes(tok));
+    }).slice(0, 6);
+
+    const renderLocalMatchesBanner = () => {
+      if (localMatches.length === 0) return;
+      const banner = document.createElement('div');
+      banner.className = 'md:col-span-2 bg-emerald-500/10 border border-emerald-500/35 rounded-xl p-3.5 space-y-2';
+      banner.innerHTML = `
+        <div class="flex items-center gap-2 text-xs font-semibold text-emerald-300">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+          <span>Already available in your saved list (${localMatches.length} ${localMatches.length === 1 ? 'song' : 'songs'}):</span>
+        </div>
+        <div class="flex flex-wrap gap-2" id="online-local-matches-list"></div>
+      `;
+      const list = banner.querySelector('#online-local-matches-list');
+      localMatches.forEach((savedSong) => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'px-2.5 py-1.5 rounded-lg bg-slate-900/90 hover:bg-emerald-600/25 border border-emerald-500/40 text-xs text-slate-100 flex items-center gap-1.5 transition-colors';
+        pill.innerHTML = `<span class="font-semibold">${savedSong.title}</span> <span class="text-slate-400">· ${savedSong.artist}</span>`;
+        pill.addEventListener('click', () => this.openSong(savedSong));
+        list.appendChild(pill);
+      });
+      this.onlineResultsContainer.appendChild(banner);
+      lucide.createIcons({ root: banner });
+    };
 
     try {
       const resp = await fetch(`${this.getApiBase()}/api/search?q=${encodeURIComponent(query)}`);
       const data = await resp.json();
       if (!resp.ok) throw new Error(data.error || 'Search failed');
 
+      renderLocalMatchesBanner();
+
       const results = data.results || [];
       if (results.length === 0) {
-        this.onlineSearchStatus.textContent = `No chord sheets found for "${query}". Try a different song title or artist.`;
+        this.onlineSearchStatus.textContent = localMatches.length > 0
+          ? `Found ${localMatches.length} matching song(s) in your saved list (no additional online results).`
+          : `No chord sheets found for "${query}". Try a different song title or artist.`;
         return;
       }
 
-      this.onlineSearchStatus.innerHTML = `Found <b>${results.length}</b> verified chord sheets from ${(data.sources || ['Internet']).join(', ')}. Click <b>Import &amp; Verify</b> to save to your database.`;
+      const savedNote = localMatches.length > 0
+        ? ` <span class="text-emerald-400 font-semibold">• Already available in your saved list!</span>`
+        : '';
+      this.onlineSearchStatus.innerHTML = `Found <b>${results.length}</b> chord sheets from ${(data.sources || ['Internet']).join(', ')}.${savedNote}`;
 
       results.forEach((item) => {
+        const existingSaved = this.findSavedSongMatch(item.title, item.artist);
         const card = document.createElement('div');
-        card.className = 'bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 flex items-center justify-between gap-3 transition-all';
+        card.className = existingSaved
+          ? 'bg-slate-900 border border-emerald-500/40 hover:border-emerald-400/70 rounded-xl p-4 flex items-center justify-between gap-3 transition-all'
+          : 'bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-4 flex items-center justify-between gap-3 transition-all';
         const ratingStr = item.rating ? `★ ${item.rating.toFixed(1)} (${item.votes || 0})` : '';
         card.innerHTML = `
           <div class="min-w-0">
-            <h4 class="font-bold text-slate-100 text-sm truncate">${item.title}</h4>
-            <p class="text-xs text-indigo-400 truncate">${item.artist}</p>
-            <div class="flex items-center gap-2 mt-1 text-[10px] text-slate-400">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h4 class="font-bold text-slate-100 text-sm truncate">${item.title}</h4>
+              ${existingSaved ? `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-[10px] font-semibold whitespace-nowrap">✓ Available in Saved List</span>` : ''}
+            </div>
+            <p class="text-xs text-indigo-400 truncate mt-0.5">${item.artist}</p>
+            <div class="flex items-center gap-2 mt-1 text-[10px] text-slate-400 flex-wrap">
               <span class="px-1.5 py-0.5 rounded bg-slate-800 text-amber-300 font-semibold">${item.source}</span>
               ${item.tonality ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-indigo-300 font-mono">Key: ${item.tonality}</span>` : ''}
               ${ratingStr ? `<span>${ratingStr}</span>` : ''}
             </div>
           </div>
-          <button class="btn-import-online-item px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold whitespace-nowrap shadow-sm transition-colors">
-            Import &amp; Verify
-          </button>
+          <div class="flex items-center gap-1.5 flex-shrink-0">
+            ${existingSaved
+              ? `<button class="btn-open-saved-item px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold whitespace-nowrap shadow-sm transition-colors">Open Saved</button>
+                 <button class="btn-import-online-item px-2.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold whitespace-nowrap transition-colors" title="Replace saved chords with this version">Update</button>`
+              : `<button class="btn-import-online-item px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold whitespace-nowrap shadow-sm transition-colors">Import &amp; Verify</button>`}
+          </div>
         `;
-        const btn = card.querySelector('.btn-import-online-item');
-        btn.addEventListener('click', () => this.importFromUrl(item.url, btn));
+        const openBtn = card.querySelector('.btn-open-saved-item');
+        if (openBtn && existingSaved) {
+          openBtn.addEventListener('click', () => this.openSong(existingSaved));
+        }
+        const importBtn = card.querySelector('.btn-import-online-item');
+        if (importBtn) {
+          importBtn.addEventListener('click', () => this.importFromUrl(item.url, importBtn));
+        }
         this.onlineResultsContainer.appendChild(card);
       });
     } catch (err) {
+      renderLocalMatchesBanner();
       this.onlineSearchStatus.innerHTML = `<span class="text-red-400">Online search error: ${err.message}</span>`;
     }
   }
