@@ -17,9 +17,11 @@ html, body {
   scroll-behavior: auto !important; /* smooth behavior interferes with frame-by-frame auto-scrolling */
 }
 
-/* Top lead-in buffer space so top chords & lyrics stay visible while starting to play */
+/* Top lead-in buffer space (adjustable by user via -/+ buttons) */
 .chord-top-buffer {
-  height: clamp(140px, 28vh, 240px);
+  min-height: 36px;
+  height: 200px;
+  transition: height 0.18s ease;
 }
 
 .safe-top {
@@ -60,12 +62,13 @@ html, body {
   color: #818cf8;
   font-weight: 700;
   cursor: pointer;
-  padding: 1px 4px;
+  padding: 0px 4px;
+  line-height: 1.2;
   border-radius: 4px;
   background-color: rgba(99, 102, 241, 0.12);
   border: 1px solid rgba(129, 140, 248, 0.25);
   transition: all 0.15s ease-in-out;
-  margin-right: 2px;
+  margin-right: 1px;
 }
 
 .chord-badge:hover, .chord-badge:active {
@@ -109,17 +112,30 @@ html, body {
   }
 }
 
-/* Smooth line spacing for guitar tabs */
+/* Tight, Ultimate-Guitar-style spacing between chords and lyrics */
 .tab-line {
   white-space: pre-wrap;
   word-break: break-word;
-  line-height: 1.65;
+  line-height: 1.35;
+  margin: 0;
 }
 
 .tab-line.chord-line {
   white-space: pre;
   overflow-x: auto;
-  line-height: 1.8;
+  line-height: 1.2;
+  margin-top: 0.5em;
+  margin-bottom: 1px;
+}
+
+.tab-line.lyric-line {
+  line-height: 1.35;
+  margin-top: 0;
+  margin-bottom: 0.15em;
+}
+
+.tab-line.blank-line {
+  height: 0.65em;
 }
 
 /* Desktop Mouseover Floating Chord Diagram Tooltip (Ultimate Guitar Style) */

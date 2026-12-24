@@ -228,6 +228,13 @@ class AuraTabsApp {
     this.songChordsStripList = document.getElementById('song-chords-strip-list');
     this.chordContainer = document.getElementById('chord-sheet-container');
     this.chordContent = document.getElementById('chord-sheet-content');
+    this.chordTopBuffer = document.getElementById('chord-top-buffer');
+    this.bufferSizeLabel = document.getElementById('buffer-size-label');
+    this.btnBufferDecrease = document.getElementById('btn-buffer-decrease');
+    this.btnBufferIncrease = document.getElementById('btn-buffer-increase');
+    const savedBuf = parseInt(localStorage.getItem('auratabs_buffer_px'), 10);
+    this.bufferPx = Number.isFinite(savedBuf) ? Math.min(500, Math.max(0, savedBuf)) : 200;
+    this.applyBufferHeight();
 
     // Floating Hover Chord Tooltip (Desktop Mouseover)
     this.chordHoverTooltip = document.getElementById('chord-hover-tooltip');
@@ -533,6 +540,20 @@ class AuraTabsApp {
     if (this.btnToggleChordsStrip && this.songChordsStrip) {
       this.btnToggleChordsStrip.addEventListener('click', () => {
         this.songChordsStrip.classList.toggle('hidden');
+      });
+    }
+
+    // Expand / Reduce Top Auto-Scroll Buffer Space
+    if (this.btnBufferDecrease) {
+      this.btnBufferDecrease.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.adjustBufferHeight(-40);
+      });
+    }
+    if (this.btnBufferIncrease) {
+      this.btnBufferIncrease.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.adjustBufferHeight(40);
       });
     }
 
@@ -1148,12 +1169,14 @@ class AuraTabsApp {
         return;
       }
 
-      // Check if line contains chords (standard chord detector)
-      if (this.isChordLine(line)) {
+      // Check if line is blank, chords, or lyrics
+      if (!trimmed) {
+        html += `<div class="tab-line blank-line"></div>\n`;
+      } else if (this.isChordLine(line)) {
         chordLineCount++;
         html += `<div class="tab-line chord-line">${this.formatChordLine(line, uniqueChords)}</div>\n`;
       } else {
-        html += `<div class="tab-line text-slate-200">${line || '&nbsp;'}</div>\n`;
+        html += `<div class="tab-line lyric-line text-slate-200">${line}</div>\n`;
       }
     });
 
@@ -1464,6 +1487,21 @@ class AuraTabsApp {
 
   applyFontSize() {
     this.chordContainer.style.fontSize = `${this.fontSize}px`;
+  }
+
+  adjustBufferHeight(deltaPx) {
+    this.bufferPx = Math.min(500, Math.max(0, this.bufferPx + deltaPx));
+    localStorage.setItem('auratabs_buffer_px', String(this.bufferPx));
+    this.applyBufferHeight();
+  }
+
+  applyBufferHeight() {
+    if (this.chordTopBuffer) {
+      this.chordTopBuffer.style.height = `${Math.max(36, this.bufferPx)}px`;
+    }
+    if (this.bufferSizeLabel) {
+      this.bufferSizeLabel.textContent = `${this.bufferPx}px`;
+    }
   }
 
   // --- CHORD DIAGRAM POPUP ---
