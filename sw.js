@@ -1,4 +1,4 @@
-const CACHE_NAME = 'auratabs-v20';
+const CACHE_NAME = 'auratabs-v_202612242350';
 const APP_SHELL = [
   './',
   './index.html',

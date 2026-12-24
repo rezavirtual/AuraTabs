@@ -1,0 +1,7 @@
+# AuraTabs Daily Sync — Custom Tab URLs
+# Paste any Ultimate Guitar or E-Chords tab URL below (one per line).
+# The daily PC sync (08:30 AM) will automatically fetch, verify, match YouTube,
+# deduplicate, and deploy any new URLs listed here to AuraTabs + Cloud Sync!
+#
+# Example:
+# https://tabs.ultimate-guitar.com/tab/feminin/untukmu-chords-123456
