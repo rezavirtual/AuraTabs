@@ -1937,7 +1937,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "",
     "capo": "",
     "speed": 3,
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=53Odfdp14Ac",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
@@ -1955,7 +1955,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "",
     "capo": "7 fret",
     "speed": 3,
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=E0oyglKjbFQ",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
@@ -1973,7 +1973,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "F#m",
     "capo": "",
     "speed": 3,
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=uCGyra8VDY4",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
@@ -1991,7 +1991,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "E",
     "capo": "",
     "speed": 3,
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=BnQHWMr9QWI",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
@@ -2009,7 +2009,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "Am",
     "capo": "3 fret",
     "speed": 3,
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=HQL-Kh12FZQ",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
