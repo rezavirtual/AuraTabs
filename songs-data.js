@@ -1991,7 +1991,7 @@ window.UG_DEFAULT_SONGS = [
     "key": "E",
     "capo": "",
     "speed": 3,
-    "youtube": "https://www.youtube.com/watch?v=BnQHWMr9QWI",
+    "youtube": "https://www.youtube.com/watch?v=TQ4Ilj4ByUs",
     "favorite": true,
     "tags": [
       "Ultimate Guitar",
