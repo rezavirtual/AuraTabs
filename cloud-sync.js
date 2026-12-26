@@ -141,7 +141,7 @@ class CloudSyncManager {
       const songsCol = collection(db, 'users', user.uid, 'songs');
       const metaRef = doc(db, 'users', user.uid, 'meta', 'sync');
 
-      const CLOUD_SEED_VERSION = 'v_202612250043';
+      const CLOUD_SEED_VERSION = 'v_202612260054';
       const metaSnap = await getDoc(metaRef);
       const existingSnap = await getDocs(songsCol);
 
